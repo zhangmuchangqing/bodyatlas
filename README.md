@@ -1,28 +1,28 @@
-# BodyAtlas
+# 身体指南 BodyAtlas
 
-BodyAtlas is an original, single-page anatomy field guide for browsing everyday body signals by region. It provides plain-language starting points for head and neck, chest and core, back and hips, and arms and legs, with a search shortcut and visible safety notes.
+身体指南是一个原创的中文单页身体信息入口：用户可以从头部、颈部、胸部、腹部、下背部和腿部开始，查看适合记录的问题，并通过中文搜索快速打开对应指南。
 
-## Live site
+## 在线访问
 
-- GitHub Pages: https://zhangmuchangqing.github.io/bodyatlas/
-- Repository: https://github.com/zhangmuchangqing/bodyatlas
+- GitHub Pages：https://zhangmuchangqing.github.io/bodyatlas/
+- 仓库：https://github.com/zhangmuchangqing/bodyatlas
 
-## Original work and reference
+## 原创与参考说明
 
-This project is **self-created and original**. The layout, copy, visual system, CSS anatomy illustration, and interaction code were written for BodyAtlas and are not copied from another site's source code or media.
+本项目是**自制原创实现**。页面结构、中文文案、配色、CSS 人体示意图和交互代码均为本仓库独立编写，没有复制其他网站的源码或图片。
 
-The public site [bodyguide.tech](https://bodyguide.tech/) was consulted only as a product/IA reference for the general idea of an anatomy lookup guide. `bodyguide.tech` is not the author of this implementation, and this repository does not claim ownership of that site's brand, content, or assets.
+公开网站 [bodyguide.tech](https://bodyguide.tech/) 仅被用作“身体部位查询”这一信息架构方向的参考。`bodyguide.tech` 不是本项目的作者，本仓库不主张拥有其品牌、内容或素材。
 
-## Run locally
+用户提供的截图只用于理解中文页面的视觉语境；本项目没有直接使用截图中的 3D 人体模型或其他外部素材。
 
-Serve this folder with any static HTTP server, for example:
+## 本地运行
 
 ```bash
 python -m http.server 4173
 ```
 
-Then open `http://127.0.0.1:4173/`.
+然后打开 `http://127.0.0.1:4173/`。
 
-## Scope
+## 使用范围
 
-This is educational UI content, not medical advice or a diagnostic tool. Sudden, severe, or life-threatening symptoms require urgent local medical care.
+这是健康教育界面，不是医疗建议或诊断工具。突发、剧烈或危及生命的症状，请及时联系当地急救服务。

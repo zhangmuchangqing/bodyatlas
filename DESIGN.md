@@ -1,8 +1,8 @@
-# BodyAtlas design notes
+# 身体指南设计说明
 
-- Reference direction: bodyguide.tech public information architecture (anatomy lookup with pain/muscle/organ categories), observed 2026-12-30.
-- Intentional differences: new name, new copy, dark graphite/acid-lime palette, editorial split layout, CSS-only anatomical silhouette, and no copied media or source code.
-- Primary action: choose a body region or search a symptom to open a focused guide panel.
-- Tokens: background `#111411`, surface `#1a1f1b`, ink `#f2f4ed`, muted `#9da69e`, accent `#d8ff52`, line `#313830`, danger `#ff8d70`.
-- Responsive breakpoints: 1024px desktop split; 760px tablet stacked; 390px mobile single column.
-- Guardrails: one accent color, no gradients, no fake testimonials or medical claims, visible disclaimer, and all interactions work without hover.
+- 参考方向：`bodyguide.tech` 的身体部位查询信息架构；用户提供的截图用于理解中文视觉语境。
+- 有意差异：使用“身体指南”新名称、中文内容、浅蓝灰纸面与红色强调、CSS 人体示意图，不复制 3D 模型、商标、源码或图片。
+- 核心动作：点击部位或搜索中文关键词，展开对应的实用指南；可以收起结果并回到部位入口。
+- 令牌：纸面 `#e8eef1`、墨色 `#111820`、辅助色 `#53616d`、强调红 `#df2c24`、白卡 `#ffffff`。
+- 响应式：950px 以下双栏变为上下布局；620px 以下单栏，部位按钮保持两列且可触控。
+- 保底：所有关键信息不依赖 hover；有键盘焦点样式、跳过导航、减动效声明和医疗安全说明。
