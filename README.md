@@ -2,9 +2,9 @@
 
 这是 [BodyGuide](https://bodyguide.tech/) 的非官方中文改编。通过三维人体、部位列表或搜索直接阅读 15 条疼痛指南、18 组肌肉训练和 23 个器官与系统的介绍。无需登录、关注或粘贴链接。
 
-第四阶段：按原始 ID 关联正文、解剖位置、参考出处和 89 个练习。练习可按居家、哑铃和健身房筛选。键盘左右键可以转动聚焦的模型，Esc 关闭搜索或返回人体。未支持 WebGL 的浏览器仍可使用列表和搜索。
+第四至第五阶段：按原始 ID 关联正文、解剖位置、参考出处和 89 个练习；完成搜索、关联阅读、动作筛选、移动抽屉、键盘 Esc/方向键、触屏和 WebGL 降级。练习可按居家、哑铃和健身房筛选。未支持 WebGL 的浏览器仍可使用列表和搜索。
 
-## 既有线上版本（不含本地未发布改动）
+## 在线版本
 
 - GitHub Pages：https://zhangmuchangqing.github.io/bodyatlas/
 - 仓库：https://github.com/zhangmuchangqing/bodyatlas
