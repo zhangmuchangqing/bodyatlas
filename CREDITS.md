@@ -10,6 +10,16 @@
 - 字体：原站使用 Archivo，OFL-1.1；当前页面优先使用系统 Arial/中文字体以保证中文可读，未随产品重新分发 Archivo 字体文件。
 - Three.js：使用 [Three.js](https://threejs.org/) 核心与模块构建，保留原始文件头。许可如下。
 
+## 首页摄影
+
+首页摄影缓存来自 Pexels；Pexels 说明其上传照片可依 Pexels License 免费个人/商业使用。保留来源链接以便复核：
+
+- [Mike Jones — muscular back](https://www.pexels.com/photo/man-in-bending-position-with-muscular-body-8875088/)
+- [Ketut Subiyanto — back view](https://www.pexels.com/photo/back-view-of-a-shirtless-man-4804318/)
+- [Pexels License](https://www.pexels.com/license/)
+
+首页仅使用这些摄影作视觉引导，不把照片中的人物、动作或形体当作医学结论；本地 `editorial/` 中的 WebP 是从 Pexels 原图压缩的响应式版本。
+
 ## Three.js — MIT
 
 Copyright © 2010-2025 Three.js Authors
