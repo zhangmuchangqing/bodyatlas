@@ -7,6 +7,7 @@
 - 人体：[Z-Anatomy](https://www.z-anatomy.com/)（CC BY-SA 4.0），基于 BodyParts3D，The Database Center for Life Science（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。上游简化、修复、重新着色、重建部分器官。此处使用原二进制文件，未修改几何。模型解码、着色器、可见性遮罩从 BodyGuide `app.js` 6ef8ac7 提取、拆分并调整接口；另接中文选区和镜头控制。
 - 动作：[Everkinetic](https://github.com/everkinetic/data)，Greg Priday，CC BY-SA 4.0。原站裁切及重着色。本项目选用其 89 张已引用的双帧 WebP，配中文动作提示，编号对应 [上游版本](https://cdn.jsdelivr.net/gh/GalianoAI/bodyguide@6ef8ac721a41c05a4d579177af356dc1c6347d54/)。
 - 指南：根据 BodyGuide 的 `places.js`、`guides.js` 和其公开的结构关系表翻译、缩写、重排。紧急提示优先，部分用药及具体用量建议删减，全文无需解锁。各指南列出上游引用的 NHS、NHS inform、NEI 或 CSP 页面，不表示这些机构审校或认可此改编。仅供科普，不能作为诊断或治疗方案。
+- 字体：原站使用 Archivo，OFL-1.1；当前页面优先使用系统 Arial/中文字体以保证中文可读，未随产品重新分发 Archivo 字体文件。
 - Three.js：使用 [Three.js](https://threejs.org/) 核心与模块构建，保留原始文件头。许可如下。
 
 ## Three.js — MIT
