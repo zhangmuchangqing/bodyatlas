@@ -2,6 +2,9 @@
 const index = document.querySelector('.ba-atlas-index');
 const expand = document.querySelector('#ba-all');
 const chips = document.querySelector('#chips');
+const labels = {p:'疼痛部位索引',m:'肌肉系统索引',o:'器官系统索引'};
+const selectedMode = () => document.querySelector('[data-mode][aria-pressed=true]').dataset.mode;
+
 function toggle(on) {
   index.classList.toggle('ba-expanded',on);
   expand.setAttribute('aria-expanded',String(on));
@@ -12,8 +15,9 @@ function toggle(on) {
   }
 }
 expand.onclick=()=>toggle(!index.classList.contains('ba-expanded'));
+matchMedia('(max-width:820px)').addEventListener('change',()=>toggle(false));
 document.addEventListener('keydown',event=>{
-  if(event.key==='Escape' && index.classList.contains('ba-expanded')) {
+  if(event.key==='Escape' && !event.defaultPrevented && !event.isComposing && index.classList.contains('ba-expanded')) {
     toggle(false);
     expand.focus({preventScroll:true});
   }
@@ -26,13 +30,23 @@ chips.addEventListener('click', event=>{
   toggle(false);
 });
 document.querySelector('.mode-tabs').addEventListener('click',()=>toggle(false));
+const prompt=document.querySelector('#prompt');
+function updateLabel(){
+  prompt.textContent=labels[selectedMode()];
+}
+new MutationObserver(updateLabel).observe(chips,{childList:true});
+updateLabel();
+
 if (window.parent!==window) {
-  document.querySelector('.ba-home').addEventListener('click',event=>{
-    if(event.ctrlKey||event.metaKey||event.shiftKey) return;
-    event.preventDefault();
-    window.parent.location.hash='home';
-  });
-  document.querySelector('.ba-atlas-jump a').onclick=event=>{
-    event.preventDefault();window.parent.location.hash='explore';
-  };
+  for (const link of document.querySelectorAll('.ba-home,.ba-atlas-jump a')) {
+    link.addEventListener('click',event=>{
+      if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey) return;
+      const target=parent.document.getElementById(link.hash.slice(1));
+      if(!target)return;
+      event.preventDefault();
+      if(parent.location.hash!==link.hash)parent.location.hash=link.hash;
+      target.scrollIntoView({block:'start'});
+      (target.querySelector('a,button,[tabindex]')||target).focus({preventScroll:true});
+    });
+  }
 }

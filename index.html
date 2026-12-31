@@ -7,6 +7,7 @@
   <meta name="description" content="通过交互式人体图谱、动作演示与运动科学读物，认识身体结构，理解训练和恢复。">
   <link rel="icon" href="editorial/symbol.svg">
   <link rel="preload" as="font" href="editorial/serif.woff" crossorigin>
+  <link rel="stylesheet" href="editorial/system.css">
   <link rel="stylesheet" href="editorial/home.css">
   <script type="module" src="editorial/home.js"></script>
 </head>
@@ -20,7 +21,7 @@
         <a href="#home" aria-current="page">首页</a><a href="#atlas">人体图谱</a><a href="#movement">动作百科</a><a href="#science">运动科学</a><a href="#plans">训练计划</a><a href="#recovery">恢复与营养</a>
       </nav>
       <div class="ba-tools">
-        <button data-open="lookup" aria-label="搜索全站" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#search-icon"/></svg><span>搜索</span></button>
+        <button data-open="lookup" aria-label="搜索全站" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#search-icon"/></svg><span>搜索指南</span></button>
         <button id="ba-toggle" aria-label="打开导航" aria-expanded="false" aria-controls="ba-nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 8h22M1 16h22"/></svg></button>
       </div>
     </div>
@@ -31,23 +32,26 @@
         <p class="ba-signature" lang="en">ANATOMY · MOVEMENT · PERFORMANCE</p>
         <h1 id="ba-title">理解身体，<br>探索运动。</h1>
         <p class="ba-deck">从人体结构到运动表现，认识身体如何运作，理解科学训练的依据。</p>
-        <a class="ba-action" href="#atlas">探索人体图谱 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="ba-actions"><a class="ba-action" href="#atlas">探索三维人体 <svg aria-hidden="true"><use href="#arrow"/></svg></a><a href="#explore">浏览运动知识</a></div>
       </div>
       <div class="ba-plates">
-        <figure class="ba-print"><img src="editorial/shoulder-1040.webp" srcset="editorial/shoulder-520.webp 520w, editorial/shoulder-1040.webp 1040w" sizes="(max-width:760px) 66vw, 440px" width="1040" height="1300" fetchpriority="high" alt="运动者俯身向前伸展，侧光勾勒出肩背与上臂的轮廓"></figure>
-        <figure class="ba-inset"><img src="editorial/motion-400.webp" srcset="editorial/motion-400.webp 400w, editorial/motion-800.webp 800w" sizes="(max-width:760px) 38vw, 260px" width="400" height="267" alt="运动者在训练垫上做登山跑"></figure>
-        <figure class="ba-study"><img src="editorial/arm.webp" width="550" height="523" alt="格雷解剖学肩胛骨与上臂后侧肌肉线稿"><figcaption lang="en">Fig. 412 <i></i> Gray’s Anatomy</figcaption></figure>
+        <figure class="ba-print">
+          <img src="editorial/shoulder-1040.webp" srcset="editorial/shoulder-520.webp 520w, editorial/shoulder-1040.webp 1040w" sizes="(max-width:760px) 70vw, (max-width:1300px) 34vw, 436px" width="1040" height="1300" fetchpriority="high" alt="运动者俯身向前伸展，侧光勾勒出肩背与上臂的轮廓">
+          <a class="ba-pin" href="#atlas" data-guide="m_shoulders" aria-label="打开肩部肌群指南"><svg viewBox="0 0 150 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80 64 16H150"/></svg><span>三角肌<small lang="en">Deltoid</small></span></a>
+        </figure>
+        <figure class="ba-study"><img src="editorial/arm.webp" width="550" height="523" alt="格雷解剖学肩胛骨与上臂后侧肌肉线稿"><figcaption><i lang="en">Fig. 412</i> 肩胛与上臂</figcaption></figure>
+        <figure class="ba-inset"><img src="editorial/motion-400.webp" srcset="editorial/motion-400.webp 400w, editorial/motion-800.webp 800w" sizes="(max-width:760px) 42vw, 268px" width="400" height="267" alt="运动者在训练垫上做登山跑"></figure>
       </div>
     </section>
     <section class="ba-intro" id="about">
-      <div class="ba-wrap"><h2>身体，是一套值得理解的系统。</h2><p>从肌肉、骨骼和器官，到动作模式、训练原理与身体恢复。我们以科学知识为基础，将人体认知与日常运动实践连接起来。</p></div>
+      <div class="ba-wrap"><h2>身体，是一套<br>值得理解的系统。</h2><div><p>从肌肉、骨骼和器官，到动作模式、训练原理与身体恢复。我们以科学知识为基础，将人体认知与日常运动实践连接起来。</p><a href="#atlas" data-guide="m_shoulders">从肩部肌群开始 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div></div>
     </section>
     <section id="atlas" aria-label="人体交互图谱">
-      <iframe id="atlas-frame" src="./atlas.html" title="探索人体图谱：疼痛、肌肉与器官" allow="fullscreen"></iframe>
+      <iframe id="atlas-frame" src="./atlas.html" title="探索人体图谱：疼痛、肌肉与器官" allow="fullscreen" loading="lazy"></iframe>
       <noscript>请启用 JavaScript 以查看三维人体和中文指南。</noscript>
     </section>
     <section class="ba-wrap ba-explore" id="explore">
-      <h2>探索运动知识</h2>
+      <div class="ba-heading"><h2>探索运动知识</h2><a href="#featured">精选内容 ↓</a></div>
       <div class="ba-grid">
         <a class="ba-anatomy" href="#atlas"><figure><img src="editorial/back.webp" width="733" height="1156" loading="lazy" alt="格雷解剖学背部肌群后视图"></figure><h3>人体图谱 <svg aria-hidden="true"><use href="#arrow"/></svg></h3><p>从体表位置找到肌肉、器官与疼痛指南。</p></a>
         <a class="ba-move" id="movement" href="#atlas" data-category="m"><figure><img src="editorial/lift-1080.webp" srcset="editorial/lift-540.webp 540w, editorial/lift-1080.webp 1080w" sizes="(max-width:760px) 95vw, 520px" width="1080" height="720" loading="lazy" alt="训练者手持杠铃做前蹲"></figure><h3>动作百科 <svg aria-hidden="true"><use href="#arrow"/></svg></h3><p>按肌群查找练习，查看动作示范和训练要点。</p></a>
@@ -74,12 +78,12 @@
         <nav aria-label="网站信息"><a href="#about">关于我们</a><button data-open="about" aria-haspopup="dialog">使用说明</button><a href="./CREDITS.md">内容来源与许可</a><a href="#home">回到顶部 ↑</a></nav>
       </div>
       <p>健康与运动科学教育资料，不构成医学诊断或个体化医疗建议。如遇急症、严重疼痛或明显异常，请及时寻求专业医疗帮助。</p>
-      <p>中文图谱改编自 <a href="https://bodyguide.tech/">BodyGuide</a>。人体：Z-Anatomy 与 BodyParts3D。改编内容适用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>，摄影与第三方材料按各自许可使用。</p>
+      <p>人体：Z-Anatomy 与 BodyParts3D。改编内容适用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>，摄影与第三方材料按各自许可使用。</p>
     </div>
   </footer>
-  <dialog id="ba-lookup" aria-labelledby="ba-label">
-    <form role="search"><label id="ba-label" for="ba-query">搜索指南</label><button class="ba-dismiss" type="button" aria-label="关闭搜索">×</button><div><input id="ba-query" type="search" placeholder="试试腰痛、肱二头肌或深蹲" autocomplete="off" autofocus><button type="submit">搜索</button></div></form>
-    <p id="ba-status" role="status"></p><div id="ba-results"></div>
+  <dialog class="ba-dialog" id="ba-lookup" aria-labelledby="ba-label">
+    <form role="search"><label id="ba-label" for="ba-query">搜索指南</label><button class="ba-dismiss dismiss" type="button" aria-label="关闭搜索">×</button><div class="field"><svg aria-hidden="true"><use href="#search-icon"/></svg><input id="ba-query" type="search" placeholder="腰痛、肱二头肌或深蹲" autocomplete="off" autofocus><button type="submit" aria-label="搜索"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div></form>
+    <p id="ba-status" role="status"></p><div class="ba-results" id="ba-results"></div>
   </dialog>
   <p role="alert" id="ba-error" hidden>暂时无法打开图谱。<a href="./atlas.html">单独打开人体图谱</a></p>
 </body>

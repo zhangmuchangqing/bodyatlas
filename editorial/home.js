@@ -15,19 +15,28 @@ function setMenu(open) {
   toggle.setAttribute('aria-expanded',String(open));
   toggle.setAttribute('aria-label',open?'关闭导航':'打开导航');
 }
-toggle.onclick=()=>setMenu(!menu.classList.contains('is-open'));
+toggle.onclick=()=>{
+  const open=!menu.classList.contains('is-open');
+  setMenu(open);
+  if(open) (menu.querySelector('[aria-current]')||menu.querySelector('a')).focus();
+};
 document.addEventListener('keydown',event=>{
   if(event.key!=='Escape'||event.isComposing)return;
   if(lookup.open){event.preventDefault();lookup.close()}
   else if(menu.classList.contains('is-open')){setMenu(false);toggle.focus()}
 });
-document.addEventListener('click',e=>{if(!toggle.contains(e.target))setMenu(false)});
-menu.addEventListener('focusout',e=>{if(e.relatedTarget&&!menu.contains(e.relatedTarget)&&e.relatedTarget!==toggle)setMenu(false)});
+document.addEventListener('click',e=>{
+  if(!menu.classList.contains('is-open')||toggle.contains(e.target))return;
+  const focusedInMenu=menu.contains(document.activeElement);
+  setMenu(false);
+  if(focusedInMenu&&document.activeElement===document.body)toggle.focus({preventScroll:true});
+});
+menu.addEventListener('focusout',e=>{if(e.relatedTarget&&!menu.contains(e.relatedTarget)&&!$('.ba-tools').contains(e.relatedTarget))setMenu(false)});
 const narrow=matchMedia('(max-width:960px)');
 narrow.onchange=()=>setMenu(false);
 function mark() {
   const hash=location.hash || '#home';
-  for(const a of menu.links||menu.querySelectorAll('a')) {
+  for(const a of menu.querySelectorAll('a')) {
     if(a.hash===hash)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
   }
 }
@@ -37,11 +46,18 @@ async function go(mode,id,about=false) {
   const ticket=++request;
   $('#ba-error').hidden=true;
   if(location.hash!=='#atlas')location.hash='atlas';
+  // A deliberate visit must not depend on the browser's lazy-loading threshold.
+  frame.loading='eager';
   frame.scrollIntoView({block:'start'});
   frame.focus({preventScroll:true});
-  if (!frame.contentDocument?.querySelector('#chips button')) {
-    await Promise.race([new Promise(resolve=>frame.addEventListener('load',resolve,{once:true})),new Promise(resolve=>setTimeout(resolve,10000))]);
-  }
+  if (!frame.contentDocument?.querySelector('#chips button')) await new Promise(resolve=>{
+    let probe;
+    const stop=()=>{clearInterval(probe);clearTimeout(deadline);resolve()};
+    const deadline=setTimeout(stop,10000);
+    probe=setInterval(()=>{
+      if(ticket!==request||frame.contentDocument?.querySelector('#chips button'))stop();
+    },80);
+  });
   if(ticket!==request)return;
   const doc=frame.contentDocument;
   if(!doc?.querySelector('#chips button')){$('#ba-error').hidden=false;return}
@@ -81,7 +97,24 @@ function updateResults() {
 $('[data-open="lookup"]').onclick=()=>{input.value='';updateResults();lookup.showModal();input.focus()};
 $('.ba-dismiss').onclick=()=>lookup.close();
 input.oninput=updateResults;
-lookup.querySelector('form').onsubmit=e=>{
+const searchForm=lookup.querySelector('form');
+// Finish the input's keystroke before moving focus into the iframe.
+// Otherwise Enter delivery can also activate the new detail's Back button.
+let enterPending=false;
+input.addEventListener('keydown',e=>{
+  if(e.key!=='Enter'||e.isComposing||e.keyCode===229)return;
+  e.preventDefault();
+  enterPending=true;
+});
+input.addEventListener('keyup',e=>{
+  if(e.key!=='Enter'||!enterPending)return;
+  enterPending=false;
+  if(e.isComposing)return;
+  e.preventDefault();
+  requestAnimationFrame(()=>{if(lookup.open&&document.activeElement===input)searchForm.requestSubmit()});
+});
+input.addEventListener('blur',()=>{enterPending=false});
+searchForm.onsubmit=e=>{
   e.preventDefault();const [first]=updateResults();
   if(first){lookup.close();showGuide(first.id)}else input.focus();
 };
