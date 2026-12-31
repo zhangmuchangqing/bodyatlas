@@ -2,43 +2,59 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="身体指南：用简单的方式了解身体部位、常见疼痛与何时需要就医。">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="在三维人体上查找常见疼痛、肌群训练、器官功能和需要及时就医的信号。">
   <title>身体指南｜了解你的身体</title>
-  <style>
-    :root{--paper:#e8eef1;--ink:#111820;--muted:#53616d;--red:#df2c24;--card:#fff;--line:#cdd7dc;--radius:16px;--sans:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.5}button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
-    .skip{position:absolute;left:-10000px;top:12px;background:var(--ink);color:white;padding:10px 14px;border-radius:8px}.skip:focus{left:12px;z-index:5}
-    .site-header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,64px);border-bottom:1px solid rgba(17,24,32,.12);background:rgba(232,238,241,.94);position:sticky;top:0;z-index:3}.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:800;letter-spacing:-.08em}.brand-mark{display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--red);color:white;font-size:16px}.nav{display:flex;gap:8px;align-items:center}.nav a,.nav button{border:0;background:transparent;color:var(--ink);padding:10px 14px;border-radius:10px;font-weight:700;font-size:14px}.nav a:hover,.nav button:hover,.nav button:focus-visible{background:white;outline:0}.nav .nav-active{background:var(--red);color:white}
-    .hero{min-height:calc(100vh - 78px);display:grid;grid-template-columns:1fr minmax(280px,420px) 1fr;align-items:center;gap:24px;padding:50px clamp(20px,5vw,80px) 64px;overflow:hidden}.hero-copy{align-self:center}.hero-kicker{font-size:14px;font-weight:700;color:var(--muted);margin:0 0 18px}.hero h1{font-size:clamp(52px,7.8vw,126px);line-height:.88;letter-spacing:-.11em;margin:0;max-width:6ch}.hero h1 span{color:var(--red);display:block}.hero-sub{font-size:18px;font-weight:600;color:var(--muted);max-width:32ch;margin:30px 0 0}.hero-note{font-size:12px;color:var(--muted);margin-top:24px}
-    .model-stage{position:relative;min-height:600px;display:grid;place-items:center}.model-stage:before{content:"";position:absolute;inset:10% 5%;border:1px solid rgba(17,24,32,.1);border-radius:45% 45% 10% 10%;transform:rotate(2deg)}.model-label{position:absolute;top:3%;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.14em;color:var(--muted);white-space:nowrap}.human{position:relative;width:200px;height:520px;filter:drop-shadow(14px 18px 14px rgba(34,48,58,.16))}.head{position:absolute;top:0;left:70px;width:61px;height:75px;background:linear-gradient(110deg,#fff,#d9e0e4);border-radius:48% 48% 45% 45%}.neck{position:absolute;top:65px;left:90px;width:22px;height:42px;background:#e3e8ea}.torso{position:absolute;top:92px;left:49px;width:104px;height:185px;background:linear-gradient(100deg,#f9fbfb,#cbd4d8);border-radius:44% 44% 30% 30%}.shoulder{position:absolute;top:101px;width:50px;height:70px;background:#e6ebed;border-radius:50%}.shoulder.l{left:17px;transform:rotate(14deg)}.shoulder.r{right:17px;transform:rotate(-14deg)}.arm{position:absolute;top:140px;width:30px;height:205px;background:linear-gradient(90deg,#f7f9f9,#c9d2d6);border-radius:18px}.arm.l{left:8px;transform:rotate(5deg)}.arm.r{right:8px;transform:rotate(-5deg)}.hand{position:absolute;top:329px;width:35px;height:70px;background:#dce3e6;border-radius:45% 45% 35% 35%}.hand.l{left:0;transform:rotate(10deg)}.hand.r{right:0;transform:rotate(-10deg)}.leg{position:absolute;top:253px;width:47px;height:250px;background:linear-gradient(90deg,#f6f8f8,#c8d1d5);border-radius:25px}.leg.l{left:45px;transform:rotate(2deg)}.leg.r{right:45px;transform:rotate(-2deg)}.foot{position:absolute;bottom:0;width:65px;height:27px;background:#d5dde0;border-radius:50% 50% 18px 18px}.foot.l{left:22px;transform:rotate(5deg)}.foot.r{right:22px;transform:rotate(-5deg)}.cutaway{position:absolute;top:150px;left:62px;width:78px;height:160px;border-radius:50% 45% 30% 30%;background:repeating-linear-gradient(135deg,#9f2e27 0 8px,#742822 8px 15px);clip-path:polygon(0 0,100% 0,92% 80%,60% 100%,0 90%);opacity:.96}.organ{position:absolute;z-index:2;border-radius:50%;background:#dfc5a3;box-shadow:inset 5px -3px 0 #a7735f}.organ.one{width:31px;height:21px;top:198px;left:82px;transform:rotate(22deg)}.organ.two{width:24px;height:16px;top:227px;left:93px;transform:rotate(-20deg)}.organ.three{width:19px;height:11px;top:247px;left:72px}
-    .hero-actions{align-self:end;display:flex;flex-direction:column;gap:12px;max-width:280px}.hint{font-size:15px;font-weight:700;margin:0 0 6px}.quick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.quick{border:0;background:var(--card);border-radius:12px;padding:12px 14px;text-align:left;font-weight:800;color:var(--ink);box-shadow:0 5px 0 rgba(17,24,32,.05);transition:transform .16s,background .16s}.quick:hover,.quick:focus-visible{background:var(--red);color:#fff;transform:translateY(-2px);outline:0}.quick small{display:block;font-size:11px;font-weight:600;color:var(--muted);margin-top:2px}.quick:hover small,.quick:focus-visible small{color:#ffe3e0}.search{display:flex;gap:8px;background:white;border-radius:12px;padding:6px;margin-top:10px}.search input{min-width:0;flex:1;border:0;outline:0;padding:8px;background:transparent;color:var(--ink)}.search input:focus-visible{outline:2px solid var(--red);outline-offset:-2px;border-radius:8px}.search button{border:0;background:var(--ink);color:white;border-radius:9px;padding:8px 12px;font-weight:700}.search button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-    .results{display:none;max-width:920px;margin:0 auto 70px;padding:0 24px}.results.visible{display:block}.result-card{background:white;border-radius:var(--radius);padding:28px;box-shadow:0 8px 0 rgba(17,24,32,.06)}.result-top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}.result-card h2{font-size:34px;letter-spacing:-.06em;margin:0}.result-card p{color:var(--muted);max-width:65ch;margin:10px 0 0}.result-tag{color:var(--red);font-size:12px;font-weight:800;white-space:nowrap}.result-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}.result-list div{border-top:2px solid var(--line);padding-top:10px;font-weight:700;font-size:14px}.close{margin-top:22px;border:1px solid var(--line);background:transparent;border-radius:9px;padding:9px 14px;font-weight:700}.close:hover{border-color:var(--red);color:var(--red)}
-    .footer{padding:28px clamp(20px,5vw,80px);border-top:1px solid rgba(17,24,32,.12);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:20px}.footer strong{color:var(--ink)}
-    @media(max-width:950px){.hero{grid-template-columns:1fr minmax(250px,330px);grid-template-areas:"copy model" "actions actions"}.hero-copy{grid-area:copy}.model-stage{grid-area:model;min-height:500px}.hero-actions{grid-area:actions;max-width:none}.quick-grid{grid-template-columns:repeat(4,1fr)}}
-    @media(max-width:620px){.site-header{height:auto;min-height:68px;padding:12px 16px}.brand{font-size:19px}.nav a{display:none}.nav .nav-active{display:block;padding:8px 10px;font-size:12px}.hero{display:flex;flex-direction:column;align-items:stretch;min-height:auto;padding:48px 18px 36px;gap:22px}.hero-copy{order:1}.model-stage{order:2;min-height:420px}.hero-actions{order:3}.hero h1{font-size:64px}.hero-sub{font-size:16px;margin-top:20px}.human{transform:scale(.78)}.quick-grid{grid-template-columns:repeat(2,1fr)}.result-list{grid-template-columns:1fr}.result-card{padding:22px}.result-top{display:block}.result-tag{display:block;margin-top:8px}.footer{display:block}.footer span{display:block;margin-top:8px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.quick{transition:none}}
-  </style>
+  <link rel="icon" href="./public/mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preload" href="./public/body.bin" as="fetch" crossorigin>
+  <script type="module" src="./app.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">跳到主要内容</a>
-  <header class="site-header"><a class="brand" href="#main" aria-label="身体指南首页"><span class="brand-mark">身</span><span>身体指南</span></a><nav class="nav" aria-label="主导航"><a href="#main">首页</a><a class="nav-active" href="#explore">查找疼痛</a></nav></header>
-  <main id="main">
-    <section class="hero" aria-labelledby="title">
-      <div class="hero-copy"><p class="hero-kicker">一个简单、清楚的身体入门指南</p><h1 id="title">你的<br><span>身体。</span></h1><p class="hero-sub">了解身体部位、常见疼痛模式，以及什么时候应该去看医生。</p><p class="hero-note">免费浏览 · 内容仅供健康教育参考</p></div>
-      <div class="model-stage" aria-label="人体示意图"><span class="model-label">BODY ATLAS / 01</span><div class="human" aria-hidden="true"><i class="head"></i><i class="neck"></i><i class="shoulder l"></i><i class="shoulder r"></i><i class="torso"></i><i class="arm l"></i><i class="arm r"></i><i class="hand l"></i><i class="hand r"></i><i class="cutaway"></i><i class="organ one"></i><i class="organ two"></i><i class="organ three"></i><i class="leg l"></i><i class="leg r"></i><i class="foot l"></i><i class="foot r"></i></div></div>
-      <div class="hero-actions" id="explore"><p class="hint">哪里不舒服？先从这里开始。</p><div class="quick-grid"><button class="quick" data-topic="head">头<small>头痛、下颌、眼睛</small></button><button class="quick" data-topic="neck">颈部<small>僵硬、肩颈</small></button><button class="quick" data-topic="chest">胸部<small>呼吸、肋骨</small></button><button class="quick" data-topic="abdomen">腹部<small>消化、腹痛</small></button><button class="quick" data-topic="back">下背部<small>腰背、坐姿</small></button><button class="quick" data-topic="legs">腿部<small>膝盖、肌肉</small></button></div><form class="search" id="search-form"><label class="skip" for="search">搜索身体部位</label><input id="search" placeholder="搜索：头痛、腰背、腹部" autocomplete="off"><button type="submit">搜索</button></form></div>
-    </section>
-    <section class="results" id="results" aria-live="polite"><div class="result-card"><div class="result-top"><div><h2 id="result-title">选择一个部位</h2><p id="result-copy">点击上方按钮，查看这个部位需要留意的信号和可以记录的问题。</p></div><span class="result-tag" id="result-tag">BODY GUIDE</span></div><div class="result-list" id="result-list"></div><button class="close" id="close-result" type="button">收起指南</button></div></section>
+  <a class="skip" href="#chips">跳到部位列表</a>
+  <header>
+    <button id="about-btn" aria-label="身体指南，使用说明"><img src="./public/mark.svg" width="36" height="36" alt="">身体指南</button>
+    <nav class="mode-tabs" aria-label="内容分类">
+      <button data-mode="p" aria-pressed="true">哪里疼？</button>
+      <button data-mode="m" aria-pressed="false">肌肉</button>
+      <button data-mode="o" aria-pressed="false">器官</button>
+    </nav>
+    <button id="find" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>搜索指南</button>
+  </header>
+  <main>
+    <h1><span>了解你的</span><span>身体。</span></h1>
+    <div id="body-stage">
+      <canvas id="body-canvas" tabindex="0" aria-label="三维人体。拖动或按左右键旋转，也可用部位列表选择。"></canvas>
+      <div id="model-loading" role="status">正在加载人体模型…</div>
+      <div id="model-error" hidden role="status">三维模型暂不可用，仍可用部位列表阅读。<button id="retry">重新加载</button></div>
+      <div id="tip" hidden aria-hidden="true"></div>
+    </div>
+    <footer class="intro">
+      <strong>怎么锻炼，什么会伤害身体，什么时候该去看医生？</strong>
+      <p id="counts"></p>
+      <p>仅供科普，不能替代诊断。紧急时请拨打当地急救电话。</p>
+      <p>人体：<a href="https://www.z-anatomy.com/" target="_blank" rel="noopener">Z-Anatomy</a> 和 BodyParts3D，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
+    </footer>
+    <section class="selection-area" aria-labelledby="prompt"><p id="prompt"></p><div id="chips" tabindex="-1"></div></section>
+    <noscript>请启用 JavaScript 以使用人体图谱与中文指南。</noscript>
   </main>
-  <footer class="footer"><span><strong>身体指南</strong> 是一个原创的教育型网页。</span><span>突发、剧烈或危及生命的症状，请及时联系当地急救服务。</span></footer>
-  <script>
-    const topics={head:{title:'头部',tag:'头部与面部',copy:'记录疼痛开始的时间、持续多久，以及睡眠、饮水、屏幕使用和视力变化。突然出现的剧烈头痛、说话困难或一侧无力需要尽快就医。',items:['头痛出现的时间与频率','是否伴随视力或说话变化','睡眠、饮水和屏幕使用情况']},neck:{title:'颈部',tag:'颈部与肩颈',copy:'观察僵硬是否与姿势、运动或长时间伏案有关，同时记录活动范围是否变小。外伤后的严重疼痛或手臂无力不应只靠自我观察。',items:['疼痛是否向肩膀或手臂放射','转头时活动范围是否改变','是否有麻木、无力或外伤']},chest:{title:'胸部',tag:'胸部与呼吸',copy:'胸口不适可能与多种情况有关。若出现持续胸部压迫感、呼吸困难、晕厥或冷汗，请优先寻求当地急救帮助。',items:['不适与呼吸或运动的关系','是否伴随气短、晕厥或冷汗','症状开始的时间与持续时长']},abdomen:{title:'腹部',tag:'腹部与消化',copy:'记录不适的位置、进食关系和排便变化。持续加重的腹痛、呕吐、黑便或明显发热需要专业评估。',items:['疼痛位置与范围是否变化','进食后是否加重或缓解','排便、呕吐和发热情况']},back:{title:'下背部',tag:'背部与腰部',copy:'把疼痛描述为一侧或中央、锐痛或酸胀，并观察它是否随坐姿和活动改变。伴随腿部无力、会阴麻木或排尿变化时应尽快就医。',items:['活动、坐姿与疼痛的关系','是否向臀部或腿部放射','是否有麻木、无力或排尿变化']},legs:{title:'腿部',tag:'腿部与关节',copy:'注意肿胀、发热、颜色、活动范围和疼痛变化。突然出现一侧腿部肿胀或无力时，不要只依赖网页信息。',items:['肿胀、发热或颜色变化','关节活动范围是否受限','是否有突然的单侧无力']}};
-    const results=document.querySelector('#results'),title=document.querySelector('#result-title'),copy=document.querySelector('#result-copy'),tag=document.querySelector('#result-tag'),list=document.querySelector('#result-list');
-    function showTopic(key){const item=topics[key];if(!item)return;title.textContent=item.title;copy.textContent=item.copy;tag.textContent=item.tag;list.innerHTML=item.items.map(text=>`<div>${text}</div>`).join('');results.classList.add('visible');results.scrollIntoView({behavior:'smooth',block:'start'});document.querySelectorAll('.quick').forEach(button=>button.setAttribute('aria-pressed',button.dataset.topic===key?'true':'false'));}
-    document.querySelectorAll('.quick').forEach(button=>{button.setAttribute('aria-pressed','false');button.addEventListener('click',()=>showTopic(button.dataset.topic))});
-    document.querySelector('#search-form').addEventListener('submit',event=>{event.preventDefault();const value=document.querySelector('#search').value.trim().toLowerCase();const key=value.includes('头')||value.includes('眼')?'head':value.includes('颈')||value.includes('肩')?'neck':value.includes('胸')||value.includes('呼吸')?'chest':value.includes('腹')||value.includes('肚')||value.includes('胃')?'abdomen':value.includes('腰')||value.includes('背')?'back':value.includes('腿')||value.includes('膝')||value.includes('脚')?'legs':null;if(key)showTopic(key);else{title.textContent='没有找到对应部位';copy.textContent='试试搜索“头痛”“颈部”“胸部”“腹部”“腰背”或“腿部”。';tag.textContent='换个关键词';list.innerHTML='';results.classList.add('visible');results.scrollIntoView({behavior:'smooth',block:'start'})}});
-    document.querySelector('#close-result').addEventListener('click',()=>{results.classList.remove('visible');document.querySelector('.quick').focus()});
-  </script>
+  <aside id="detail" aria-labelledby="detail-title" inert>
+    <div class="detail-back"><button id="back">返回人体</button><span id="category"></span></div>
+    <article id="article"></article>
+  </aside>
+  <dialog id="lookup" aria-labelledby="search-label">
+    <form id="search-form">
+      <label for="search" id="search-label">搜索指南</label>
+      <button class="dismiss" type="button" aria-label="关闭搜索">×</button>
+      <div class="field"><input type="search" id="search" autocomplete="off" placeholder="试试腰痛、肱二头肌、心脏" autofocus><button>搜索</button></div>
+    </form>
+    <p role="status" id="status"></p><div id="results"></div>
+  </dialog>
+  <dialog id="about" aria-labelledby="about-title">
+    <button class="dismiss" aria-label="关闭说明">×</button><h2 id="about-title">身体指南</h2>
+    <p>选择疼痛、肌肉或器官，点人体或部位名称，直接阅读。左右拖动可以查看背面。手机上横滑底部列表可查看更多部位。</p>
+    <p>这是健康教育资料，不提供诊断。突发胸痛、呼吸困难、意识改变等紧急情况，请立即联系当地急救服务（中国大陆 120，美国 911，欧盟 112）。</p>
+    <p>中文整理自 <a href="https://bodyguide.tech/" target="_blank" rel="noopener">BodyGuide</a>。人体来自 Z-Anatomy 和 BodyParts3D，训练图来自 Greg Priday 的 Everkinetic。<a href="./CREDITS.md" target="_blank" rel="noopener">来源与许可</a></p>
+  </dialog>
 </body>
 </html>

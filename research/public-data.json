@@ -1,0 +1,7796 @@
+{
+  "PLACES": {
+    "back": {
+      "x": [
+        -0.19,
+        0.19
+      ],
+      "n": "Lower back",
+      "l": "It holds you up all day. You pay it back with a chair.",
+      "yaw": 160,
+      "z": 0.4,
+      "r": "Lumbar region|Sacral region",
+      "at": [
+        0,
+        1.09
+      ],
+      "s": [
+        [
+          "Longissimus thoracis|Iliocostalis lumborum|Multifidus lumborum",
+          "The long back muscles",
+          "They hold you up. Most sore backs start here."
+        ],
+        [
+          "Intervertebral disc L",
+          "The discs",
+          "Soft pads between the bones."
+        ],
+        [
+          "Sciatic nerve|root of spinal|Cauda equina",
+          "The big nerve",
+          "When it is pressed, the pain runs down the leg."
+        ]
+      ],
+      "g": "p"
+    },
+    "neck": {
+      "n": "Neck",
+      "l": "Your head is a bowling ball. Your phone keeps tilting it.",
+      "yaw": 155,
+      "z": 0.34,
+      "r": "region of neck|Sternocleidomastoid|Carotid triangle|Muscular triangle|supraclavicular|Submandibular|Submental",
+      "at": [
+        0,
+        1.46
+      ],
+      "s": [
+        [
+          "Ascending part of trapezius",
+          "Upper trapezius",
+          "The one that turns to stone."
+        ],
+        [
+          "Levator scapulae|Splenius c",
+          "Levator and splenius",
+          "They hold your head when you look down."
+        ],
+        [
+          "Intervertebral disc C|brachial plexus",
+          "Discs and arm nerves",
+          "Why a neck can hurt in the arm."
+        ]
+      ],
+      "g": "p"
+    },
+    "head": {
+      "n": "Head",
+      "l": "Your brain cannot feel pain. The muscles around it can.",
+      "yaw": -38,
+      "z": 0.36,
+      "r": "Frontal region|Parietal region|Temporal region|Occipital region|Orbital|Infra-orbital|Nasal|Eyebrow|Eyelash|Mastoid|auric|helix|concha|tragus|scapha|Helix|Lobule|Triangular fossa|Zygomatic",
+      "at": [
+        0,
+        1.61
+      ],
+      "s": [
+        [
+          "Temporalis muscle",
+          "Temporalis",
+          "Clench your teeth. Feel it move."
+        ],
+        [
+          "Frontalis muscle|Occipitalis",
+          "Forehead muscles",
+          "Tight after a day at a screen."
+        ],
+        [
+          "gyrus|lobule",
+          "Brain",
+          "It has no pain sensors at all."
+        ]
+      ],
+      "g": "p"
+    },
+    "jaw": {
+      "n": "Jaw",
+      "l": "It works nights. You just do not know it.",
+      "yaw": -42,
+      "z": 0.28,
+      "r": "Parotideomasseteric|Buccal|Oral|Mental|Nasolabial|Mentolabial|lip|Philtrum|mouth|commissure",
+      "at": [
+        0,
+        1.535
+      ],
+      "s": [
+        [
+          "Superficial part of masseter|Deep part of masseter",
+          "Masseter",
+          "The muscle you clench with."
+        ],
+        [
+          "Temporalis muscle",
+          "Temporalis",
+          "Why a tight jaw becomes a headache."
+        ],
+        [
+          "Articular disc of temporo|Mandible",
+          "Jaw joint",
+          "The click you hear."
+        ]
+      ],
+      "g": "p"
+    },
+    "shoulder": {
+      "n": "Shoulder",
+      "l": "Four tiny muscles run the whole joint. One of them is angry.",
+      "yaw": 140,
+      "z": 0.36,
+      "r": "Deltoid|Scapular region|Greater supraclavicular|Lateral bicipital",
+      "at": [
+        0.155,
+        1.34
+      ],
+      "s": [
+        [
+          "Supraspinatus muscle",
+          "Supraspinatus",
+          "Lifts your arm. The one that hurts most often."
+        ],
+        [
+          "Infraspinatus muscle|Teres minor",
+          "Infraspinatus",
+          "Turns your arm out."
+        ],
+        [
+          "Scapula|Humerus",
+          "The joint",
+          "A ball on a very small plate."
+        ]
+      ],
+      "g": "p"
+    },
+    "chest": {
+      "n": "Chest",
+      "l": "Tight, heavy or new pain here? Close this site and call 911 or 112 now.",
+      "yaw": 0,
+      "z": 0.42,
+      "hot": 1,
+      "r": "Pectoral|Mammary|Presternal|Inframammary|Infraclavicular|Deltopectoral|Lateral region of thorax",
+      "at": [
+        0.01,
+        1.26
+      ],
+      "s": [
+        [
+          "Left ventricle|Right ventricle|Left atrium|Right atrium|coronary|interventricular|Ascending aorta|Aortic arch|Pulmonary trunk|pulmonary trunk",
+          "Heart",
+          "Do not guess with this one."
+        ],
+        [
+          "!lobe of left lung",
+          "Lungs",
+          "Sharp pain when you breathe in? Get help today."
+        ],
+        [
+          "!^[A-Z][a-z]+ rib",
+          "Ribs",
+          "They hurt when you press them."
+        ]
+      ],
+      "g": "p"
+    },
+    "upback": {
+      "n": "Between the shoulders",
+      "l": "You are shaped like your laptop now.",
+      "yaw": 165,
+      "z": 0.4,
+      "r": "Interscapular|Infrascapular|Vertebral region|Triangle of auscultation",
+      "at": [
+        0,
+        1.32
+      ],
+      "s": [
+        [
+          "Rhomboid",
+          "Rhomboids",
+          "Pull your shoulders back. If you let them."
+        ],
+        [
+          "Transverse part of trapezius|Descending part of trapezius",
+          "Middle trapezius",
+          "Stretched all day over a desk."
+        ],
+        [
+          "Intervertebral disc T",
+          "Upper spine",
+          "It wants to turn. You never let it."
+        ]
+      ],
+      "g": "p"
+    },
+    "belly": {
+      "x": [
+        -0.19,
+        0.19
+      ],
+      "n": "Belly",
+      "l": "Half your organs live here, and none of them send a clear message.",
+      "yaw": 0,
+      "z": 0.42,
+      "r": "Epigastric|Umbilic|Hypogastric|Hypochondriac|Lateral region of abdomen|Inguinal",
+      "at": [
+        0,
+        1.06
+      ],
+      "s": [
+        [
+          "Stomach|Duodenum",
+          "Stomach",
+          "Burns after coffee, stress and late food."
+        ],
+        [
+          "!Jejunum",
+          "Bowel",
+          "Cramps that move around."
+        ],
+        [
+          "appendix",
+          "Appendix",
+          "Pain that moves to the lower right needs a doctor today."
+        ]
+      ],
+      "g": "p"
+    },
+    "elbow": {
+      "x": [
+        0.18,
+        1
+      ],
+      "n": "Elbow",
+      "l": "Tennis elbow. No racket needed, a mouse will do.",
+      "yaw": -28,
+      "z": 0.32,
+      "r": "elbow|Cubital|Anterior region of arm|Posterior region of arm|Medial bicipital|Posterior region of forearm|Anterior region of forearm|border of forearm",
+      "at": [
+        0.225,
+        1.07
+      ],
+      "s": [
+        [
+          "Extensor carpi radialis brevis|Extensor carpi radialis longus",
+          "Wrist lifters",
+          "They work with every click."
+        ],
+        [
+          "Extensor digitorum\\.|Extensor digitorum$",
+          "Finger lifters",
+          "Every scroll goes through here."
+        ],
+        [
+          "Ulnar nerve|Radial nerve",
+          "The nerves",
+          "That electric feeling."
+        ]
+      ],
+      "g": "p"
+    },
+    "wrist": {
+      "x": [
+        0.2,
+        1
+      ],
+      "n": "Wrist and hand",
+      "l": "One nerve, one narrow tunnel, and your phone.",
+      "yaw": 0,
+      "z": 0.28,
+      "r": "wrist|Palm|hand|Perionyx\\.|Nail plate\\.|Radial foveola",
+      "at": [
+        0.31,
+        0.84
+      ],
+      "s": [
+        [
+          "Median nerve|branches of median nerve",
+          "Median nerve",
+          "Tingling thumb and fingers start here."
+        ],
+        [
+          "Flexor digitorum superficialis|head of flexor digitorum|Flexor digitorum profundus",
+          "Finger tendons",
+          "They share the tunnel with the nerve."
+        ],
+        [
+          "Scaphoid|Lunate|Capitate|Trapez|Hamate|Triquetr|Pisiform",
+          "Wrist bones",
+          "Eight small stones make the tunnel."
+        ]
+      ],
+      "g": "p"
+    },
+    "hip": {
+      "x": [
+        -0.2,
+        0.2
+      ],
+      "n": "Hip and glutes",
+      "l": "The biggest muscle you own is asleep under you right now.",
+      "yaw": 155,
+      "z": 0.42,
+      "r": "Gluteal|Hip region|Anal|Urogenital",
+      "at": [
+        0.09,
+        0.9
+      ],
+      "s": [
+        [
+          "Gluteus medius muscle|Gluteus minimus",
+          "Gluteus medius",
+          "Keeps you level when you walk."
+        ],
+        [
+          "Piriformis",
+          "Piriformis",
+          "Sits right on top of the big nerve."
+        ],
+        [
+          "Sciatic nerve",
+          "Sciatic nerve",
+          "As thick as your finger."
+        ]
+      ],
+      "g": "p"
+    },
+    "thigh": {
+      "x": [
+        -0.2,
+        0.2
+      ],
+      "n": "Thigh",
+      "l": "It pulls when you sprint once a year.",
+      "yaw": -20,
+      "z": 0.46,
+      "r": "thigh|Femoral triangle|Gluteal fold",
+      "at": [
+        0.1,
+        0.66
+      ],
+      "s": [
+        [
+          "Rectus femoris|Vastus lat|Vastus med",
+          "Quads",
+          "Stairs, squats and every chair."
+        ],
+        [
+          "Adductor longus|Adductor magnus|Gracilis",
+          "Inner thigh",
+          "The classic football pain."
+        ],
+        [
+          "Sartorius",
+          "Sartorius",
+          "The longest muscle you have."
+        ]
+      ],
+      "g": "p"
+    },
+    "knee": {
+      "x": [
+        0.005,
+        1
+      ],
+      "n": "Knee",
+      "l": "It only bends. You keep asking it to do more.",
+      "yaw": -24,
+      "z": 0.3,
+      "r": "knee|Popliteal",
+      "at": [
+        0.095,
+        0.455
+      ],
+      "s": [
+        [
+          "Patella\\.",
+          "Kneecap",
+          "Pain in front, worse on stairs."
+        ],
+        [
+          "meniscus",
+          "Meniscus",
+          "Two soft pads. They hate twisting."
+        ],
+        [
+          "cruciate|collateral ligament",
+          "Ligaments",
+          "Four ropes hold it all together."
+        ]
+      ],
+      "g": "p"
+    },
+    "calf": {
+      "x": [
+        0.005,
+        1
+      ],
+      "n": "Calf and shin",
+      "l": "Your second heart. It pushes blood back up with every step.",
+      "yaw": 160,
+      "z": 0.36,
+      "r": "region of leg",
+      "at": [
+        0.1,
+        0.29
+      ],
+      "s": [
+        [
+          "Medial head of gastrocnemius",
+          "Gastrocnemius",
+          "The one that cramps at 3 am."
+        ],
+        [
+          "Soleus muscle",
+          "Soleus",
+          "Works every time you stand."
+        ],
+        [
+          "Tibialis posterior",
+          "Tibialis posterior",
+          "Holds the arch of your foot."
+        ]
+      ],
+      "g": "p"
+    },
+    "foot": {
+      "x": [
+        0.005,
+        1
+      ],
+      "n": "Foot and ankle",
+      "l": "26 bones, and you put them in bad shoes.",
+      "yaw": -55,
+      "z": 0.27,
+      "r": "foot|Heel|Sole|ankle|malleol|Metatarsal|Hallucial",
+      "at": [
+        0.115,
+        0.05
+      ],
+      "s": [
+        [
+          "Calcaneal tendon",
+          "Achilles tendon",
+          "Stiff in the morning? This one."
+        ],
+        [
+          "Plantar aponeurosis",
+          "Plantar fascia",
+          "The first step out of bed hurts here."
+        ],
+        [
+          "Talus|Navicular|Cuboid|Calcaneus\\.",
+          "Foot bones",
+          "They carry everything you eat."
+        ]
+      ],
+      "g": "p"
+    },
+    "m_neck": {
+      "g": "m",
+      "n": "Neck muscles",
+      "l": "They carry 5 kilos of head all day and never get a gym day.",
+      "yaw": -38,
+      "z": 0.32,
+      "at": [
+        0,
+        1.46
+      ],
+      "s": [
+        [
+          "Sternocleidomastoid",
+          "Sternocleidomastoid",
+          "Turns your head. You can grab it with two fingers."
+        ],
+        [
+          "Splenius|Semispinalis",
+          "Back of the neck",
+          "Keeps your head from falling on the phone."
+        ],
+        [
+          "Scalenus",
+          "Scalenes",
+          "Side to side."
+        ]
+      ],
+      "w": "They hold, turn and tilt your head. Weak ones tire fast, and by evening your neck is stone.",
+      "ex": [
+        "001",
+        "002",
+        "005",
+        "030"
+      ],
+      "st": [
+        "Side stretch",
+        "Sit tall, bring one ear to its shoulder, breathe for 20 seconds. Then the other side."
+      ],
+      "no": [
+        [
+          "Fast circles",
+          "Slow turns are enough."
+        ],
+        [
+          "Sit-ups with hands pulling",
+          "Your neck pays for your abs."
+        ],
+        [
+          "Heavy weight",
+          "Your own hand is enough resistance here."
+        ]
+      ],
+      "p": "neck",
+      "ids": [
+        [
+          1,
+          285
+        ],
+        [
+          1,
+          286
+        ],
+        [
+          1,
+          287
+        ],
+        [
+          1,
+          288
+        ],
+        [
+          1,
+          289
+        ],
+        [
+          1,
+          290
+        ],
+        [
+          1,
+          293
+        ],
+        [
+          1,
+          294
+        ],
+        [
+          1,
+          295
+        ],
+        [
+          1,
+          322
+        ],
+        [
+          1,
+          329
+        ],
+        [
+          1,
+          330
+        ],
+        [
+          1,
+          331
+        ],
+        [
+          1,
+          332
+        ],
+        [
+          1,
+          333
+        ],
+        [
+          1,
+          334
+        ]
+      ],
+      "mid": {
+        "x": 0.025287990426094635,
+        "y": 0.5636102359684809,
+        "z": -0.04307177059336631
+      }
+    },
+    "m_traps": {
+      "g": "m",
+      "n": "Traps",
+      "l": "Where your stress lives.",
+      "yaw": 165,
+      "z": 0.46,
+      "at": [
+        0,
+        1.35
+      ],
+      "s": [
+        [
+          "Ascending part of trapezius",
+          "Upper traps",
+          "Lift your shoulders. Usually up by your ears."
+        ],
+        [
+          "Transverse part of trapezius",
+          "Middle traps",
+          "Pull your shoulders back."
+        ],
+        [
+          "Descending part of trapezius",
+          "Lower traps",
+          "Pull them down. Almost nobody trains them."
+        ]
+      ],
+      "w": "One big kite from your skull to the middle of your back. The top lifts your shoulders, the middle and bottom keep you from slouching.",
+      "ex": [
+        "005",
+        "030",
+        "028",
+        "025",
+        "032",
+        "020"
+      ],
+      "st": [
+        "Hug yourself",
+        "Hands on opposite shoulders, round your upper back, 20 seconds."
+      ],
+      "no": [
+        [
+          "Rolling your shoulders in a shrug",
+          "Straight up, straight down."
+        ],
+        [
+          "Only training the top",
+          "Rows do the other two thirds."
+        ],
+        [
+          "Shrugging at your desk",
+          "Drop your shoulders. Yes, now."
+        ]
+      ],
+      "p": "upback",
+      "ids": [
+        [
+          1,
+          28
+        ],
+        [
+          1,
+          29
+        ],
+        [
+          1,
+          60
+        ],
+        [
+          1,
+          61
+        ],
+        [
+          1,
+          383
+        ],
+        [
+          1,
+          384
+        ]
+      ],
+      "mid": {
+        "x": 0.0393234794539862,
+        "y": 0.5253413771622933,
+        "z": -0.08621531500937746
+      }
+    },
+    "m_shoulders": {
+      "g": "m",
+      "n": "Shoulders",
+      "l": "Three muscles in one. Most people train a third of it.",
+      "yaw": -28,
+      "z": 0.44,
+      "at": [
+        0,
+        1.36
+      ],
+      "s": [
+        [
+          "Clavicular part of deltoid",
+          "Front",
+          "Already works in every push-up."
+        ],
+        [
+          "Acromial part of deltoid",
+          "Side",
+          "This one makes you look wider."
+        ],
+        [
+          "Scapular spinal part of deltoid",
+          "Back",
+          "The one everyone forgets."
+        ]
+      ],
+      "w": "It lifts your arm to the front, the side and the back. Each direction needs its own exercise.",
+      "ex": [
+        "018",
+        "033",
+        "032",
+        "037",
+        "020",
+        "019",
+        "035",
+        "077"
+      ],
+      "st": [
+        "Arm across",
+        "Pull one straight arm across your chest with the other, 20 seconds."
+      ],
+      "no": [
+        [
+          "Swinging the weight",
+          "Take half of it and go slower."
+        ],
+        [
+          "Lifting above your shoulders on side raises",
+          "Shoulder height is enough."
+        ],
+        [
+          "Skipping the back part",
+          "Two pulls for every push keeps the joint happy."
+        ]
+      ],
+      "p": "shoulder",
+      "ids": [
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          40
+        ],
+        [
+          1,
+          41
+        ],
+        [
+          1,
+          320
+        ],
+        [
+          1,
+          321
+        ]
+      ],
+      "mid": {
+        "x": 0.18246277205854933,
+        "y": 0.49810486906599777,
+        "z": -0.03925616558200796
+      }
+    },
+    "m_chest": {
+      "g": "m",
+      "n": "Chest",
+      "l": "Every Monday, in every gym on earth.",
+      "yaw": -10,
+      "z": 0.42,
+      "at": [
+        0,
+        1.29
+      ],
+      "s": [
+        [
+          "Clavicular head of pectoralis",
+          "Upper chest",
+          "Incline presses."
+        ],
+        [
+          "Sternocostal head of pectoralis",
+          "Middle chest",
+          "Presses and push-ups."
+        ],
+        [
+          "Abdominal part of pectoralis",
+          "Lower chest",
+          "Dips."
+        ]
+      ],
+      "w": "It pushes things away from you and brings your arms together in front.",
+      "ex": [
+        "077",
+        "075",
+        "055",
+        "080",
+        "056",
+        "042",
+        "048",
+        "054"
+      ],
+      "st": [
+        "Doorway stretch",
+        "Forearm on the door frame, step through, 20 seconds each side."
+      ],
+      "no": [
+        [
+          "Elbows straight out to the sides",
+          "Keep them about 45 degrees from your body."
+        ],
+        [
+          "Bouncing the bar off your ribs",
+          "Lower it like it is made of glass."
+        ],
+        [
+          "Chest every day, back never",
+          "That is how you get round shoulders."
+        ]
+      ],
+      "p": "chest",
+      "ids": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          38
+        ],
+        [
+          1,
+          39
+        ],
+        [
+          1,
+          335
+        ],
+        [
+          1,
+          336
+        ]
+      ],
+      "mid": {
+        "x": 0.10433231208833955,
+        "y": 0.4510454014424355,
+        "z": 0.05615953465974364
+      }
+    },
+    "m_biceps": {
+      "g": "m",
+      "n": "Biceps",
+      "l": "“Show me your muscles.” This is the one everybody shows.",
+      "yaw": -14,
+      "z": 0.36,
+      "at": [
+        0.19,
+        1.19
+      ],
+      "s": [
+        [
+          "Long head of biceps brachii",
+          "Long head",
+          "The peak you see from the side."
+        ],
+        [
+          "Short head of biceps brachii",
+          "Short head",
+          "Makes the arm thick from the front."
+        ],
+        [
+          "Brachialis",
+          "Brachialis",
+          "Sits under the biceps and pushes it up."
+        ]
+      ],
+      "w": "It bends your elbow and turns your palm up. Every pull for your back trains it too.",
+      "ex": [
+        "224",
+        "227",
+        "220",
+        "261",
+        "211",
+        "239",
+        "095"
+      ],
+      "st": [
+        "Wall stretch",
+        "Palm on a wall behind you, arm straight, turn away, 20 seconds."
+      ],
+      "no": [
+        [
+          "Swinging your back",
+          "Stand against a wall and try again."
+        ],
+        [
+          "Dropping the weight",
+          "The slow way down builds just as much."
+        ],
+        [
+          "Curls five days a week",
+          "It needs rest days to grow."
+        ]
+      ],
+      "p": "elbow",
+      "ids": [
+        [
+          1,
+          30
+        ],
+        [
+          1,
+          31
+        ],
+        [
+          1,
+          173
+        ],
+        [
+          1,
+          174
+        ],
+        [
+          1,
+          304
+        ],
+        [
+          1,
+          305
+        ]
+      ],
+      "mid": {
+        "x": 0.2030900497065515,
+        "y": 0.35233467125466894,
+        "z": -0.01779214407390694
+      }
+    },
+    "m_triceps": {
+      "g": "m",
+      "n": "Triceps",
+      "l": "Two thirds of your arm. You were training the other third.",
+      "yaw": 152,
+      "z": 0.36,
+      "at": [
+        0.19,
+        1.2
+      ],
+      "s": [
+        [
+          "Long head of triceps",
+          "Long head",
+          "The big one, runs up to the shoulder blade."
+        ],
+        [
+          "Lateral head of triceps",
+          "Outer head",
+          "The horseshoe."
+        ],
+        [
+          "Medial head of triceps",
+          "Inner head",
+          "Works in every press."
+        ]
+      ],
+      "w": "It straightens your elbow. Want bigger arms? Start here, not with curls.",
+      "ex": [
+        "188",
+        "162",
+        "202",
+        "204",
+        "192",
+        "206",
+        "199",
+        "180"
+      ],
+      "st": [
+        "Behind the head",
+        "Hand between your shoulder blades, pull the elbow gently, 20 seconds."
+      ],
+      "no": [
+        [
+          "Elbows flying out",
+          "Keep them still, only the forearm moves."
+        ],
+        [
+          "Deep bench dips",
+          "90 degrees at the elbow is low enough."
+        ],
+        [
+          "Going heavy on day one",
+          "Elbow tendons get used to it slowly."
+        ]
+      ],
+      "p": "elbow",
+      "ids": [
+        [
+          1,
+          158
+        ],
+        [
+          1,
+          159
+        ],
+        [
+          1,
+          177
+        ],
+        [
+          1,
+          178
+        ],
+        [
+          1,
+          195
+        ],
+        [
+          1,
+          196
+        ]
+      ],
+      "mid": {
+        "x": 0.19540606328734644,
+        "y": 0.35515627327064675,
+        "z": -0.05673924874928263
+      }
+    },
+    "m_forearms": {
+      "g": "m",
+      "n": "Forearms",
+      "l": "The jar opens or it does not. This is why.",
+      "yaw": -12,
+      "z": 0.36,
+      "at": [
+        0.26,
+        0.98
+      ],
+      "s": [
+        [
+          "Brachioradialis",
+          "Brachioradialis",
+          "The thick one on top."
+        ],
+        [
+          "Flexor carpi|Palmaris longus",
+          "Wrist benders",
+          "They close your grip."
+        ],
+        [
+          "Extensor carpi radialis|Extensor digitorum",
+          "Wrist lifters",
+          "Your mouse works them all day."
+        ]
+      ],
+      "w": "They bend your wrist, turn your hand and close your fingers. Grip starts here.",
+      "ex": [
+        "257",
+        "251",
+        "227",
+        "241",
+        "087",
+        "005"
+      ],
+      "st": [
+        "Wrist stretch",
+        "Arm straight, pull the fingers back, then down. 20 seconds each."
+      ],
+      "no": [
+        [
+          "Straps for everything",
+          "Let your grip work at least on the light sets."
+        ],
+        [
+          "Fast wrist flicks",
+          "Slow, small moves."
+        ],
+        [
+          "Training through elbow pain",
+          "That is how tennis elbow starts."
+        ]
+      ],
+      "p": "elbow",
+      "ids": [
+        [
+          1,
+          32
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          1,
+          68
+        ],
+        [
+          1,
+          69
+        ],
+        [
+          1,
+          70
+        ],
+        [
+          1,
+          71
+        ],
+        [
+          1,
+          74
+        ],
+        [
+          1,
+          75
+        ],
+        [
+          1,
+          76
+        ],
+        [
+          1,
+          77
+        ],
+        [
+          1,
+          78
+        ],
+        [
+          1,
+          79
+        ],
+        [
+          1,
+          98
+        ],
+        [
+          1,
+          99
+        ],
+        [
+          1,
+          237
+        ],
+        [
+          1,
+          238
+        ]
+      ],
+      "mid": {
+        "x": 0.2270653125515087,
+        "y": -0.04891545924512174,
+        "z": -0.0037657755707056016
+      }
+    },
+    "m_abs": {
+      "g": "m",
+      "n": "Abs",
+      "l": "You already have a six-pack. It is just shy.",
+      "yaw": -8,
+      "z": 0.44,
+      "at": [
+        0,
+        1.09
+      ],
+      "hide": "External abdominal oblique",
+      "s": [
+        [
+          "Rectus abdominis",
+          "Rectus abdominis",
+          "One long muscle from ribs to hips."
+        ],
+        [
+          "Linea alba",
+          "Linea alba",
+          "The line down the middle."
+        ],
+        [
+          "!Serratus anterior",
+          "Serratus",
+          "The fingers on your ribs."
+        ]
+      ],
+      "w": "It bends you forward and keeps your spine steady when you lift. Crunches make it stronger. Food decides if you see it.",
+      "ex": [
+        "291",
+        "287",
+        "021",
+        "296",
+        "284",
+        "027",
+        "286"
+      ],
+      "st": [
+        "Cobra",
+        "Face down, push your chest up on your hands, hips stay on the floor, 15 seconds."
+      ],
+      "no": [
+        [
+          "Pulling your head",
+          "Hands beside it, never behind it."
+        ],
+        [
+          "A hundred fast crunches",
+          "Twelve slow ones beat them."
+        ],
+        [
+          "Crunches to lose belly fat",
+          "You cannot choose where fat goes from."
+        ]
+      ],
+      "p": "belly",
+      "ids": [
+        [
+          1,
+          172
+        ],
+        [
+          1,
+          269
+        ],
+        [
+          1,
+          270
+        ]
+      ],
+      "mid": {
+        "x": 0.03741376186009518,
+        "y": 0.2455605163948364,
+        "z": 0.09704140471569596
+      }
+    },
+    "m_obliques": {
+      "g": "m",
+      "n": "Obliques",
+      "l": "Every twist, every laugh, every sneeze.",
+      "yaw": -52,
+      "z": 0.46,
+      "at": [
+        0,
+        1.12
+      ],
+      "s": [
+        [
+          "External abdominal oblique",
+          "External oblique",
+          "Turns you and bends you sideways."
+        ],
+        [
+          "Serratus anterior",
+          "Serratus",
+          "The fingers on your ribs."
+        ],
+        [
+          "!Rectus abdominis",
+          "Abs",
+          "Their neighbour."
+        ]
+      ],
+      "w": "They turn your body, bend it sideways and hold you steady when you carry a bag in one hand.",
+      "ex": [
+        "113",
+        "284",
+        "289",
+        "208",
+        "294",
+        "293"
+      ],
+      "st": [
+        "Side reach",
+        "Stand, one arm over your head, lean to the other side, 20 seconds."
+      ],
+      "no": [
+        [
+          "Weights in both hands on side bends",
+          "They cancel each other. Use one."
+        ],
+        [
+          "Fast twisting with weight",
+          "Slow turns only."
+        ],
+        [
+          "Holding your breath",
+          "Breathe out on the hard part."
+        ]
+      ],
+      "p": "back",
+      "ids": [
+        [
+          1,
+          90
+        ],
+        [
+          1,
+          91
+        ],
+        [
+          1,
+          298
+        ],
+        [
+          1,
+          299
+        ]
+      ],
+      "mid": {
+        "x": 0.09194879607059349,
+        "y": 0.32043774860247237,
+        "z": 0.024168534982550425
+      }
+    },
+    "m_lats": {
+      "g": "m",
+      "n": "Lats",
+      "l": "The V shape. This is where it comes from.",
+      "yaw": 160,
+      "z": 0.5,
+      "at": [
+        0,
+        1.22
+      ],
+      "s": [
+        [
+          "Latissimus dorsi",
+          "Latissimus",
+          "The widest muscle you have."
+        ],
+        [
+          "Teres major",
+          "Teres major",
+          "Its little helper."
+        ],
+        [
+          "!Transverse part of trapezius",
+          "Middle traps",
+          "Work in every row."
+        ]
+      ],
+      "w": "It pulls your arms down and back. Pull-ups, rows, climbing over a fence.",
+      "ex": [
+        "087",
+        "086",
+        "098",
+        "095",
+        "025",
+        "026",
+        "092"
+      ],
+      "st": [
+        "Door hang",
+        "Hold a door frame, sit back, feel your side open, 20 seconds."
+      ],
+      "no": [
+        [
+          "Pulling behind your neck",
+          "Bring the bar to your chest."
+        ],
+        [
+          "Pulling with your hands",
+          "Think about your elbows going down."
+        ],
+        [
+          "Rows with a round back",
+          "Flat back or less weight."
+        ]
+      ],
+      "p": "upback",
+      "ids": [
+        [
+          1,
+          160
+        ],
+        [
+          1,
+          161
+        ],
+        [
+          1,
+          371
+        ],
+        [
+          1,
+          372
+        ]
+      ],
+      "mid": {
+        "x": 0.08789858406520272,
+        "y": 0.31180509506451964,
+        "z": -0.07088004322064043
+      }
+    },
+    "m_lowback": {
+      "g": "m",
+      "n": "Lower back muscles",
+      "l": "They hold you up. Give them a reason.",
+      "yaw": 172,
+      "z": 0.46,
+      "at": [
+        0,
+        1.1
+      ],
+      "hide": "Latissimus|trapezius|Serratus posterior|Rhomboid",
+      "s": [
+        [
+          "Longissimus thoracis",
+          "Longissimus",
+          "Runs along the whole spine."
+        ],
+        [
+          "Iliocostalis lumborum",
+          "Iliocostalis",
+          "The outer rope."
+        ],
+        [
+          "Multifidus lumborum|Quadratus lumborum",
+          "Deep ones",
+          "Small, close to the bones, always on."
+        ]
+      ],
+      "w": "They straighten you up and keep you straight. Strong ones make every bag, child and box lighter.",
+      "ex": [
+        "105",
+        "109",
+        "104",
+        "107",
+        "103",
+        "099",
+        "101"
+      ],
+      "st": [
+        "Child pose",
+        "Sit on your heels, arms forward, forehead down, 30 seconds."
+      ],
+      "no": [
+        [
+          "Round back under weight",
+          "If it bends, the weight is too big."
+        ],
+        [
+          "Leaning far back at the top",
+          "Stand tall and stop there."
+        ],
+        [
+          "Training it with fresh pain",
+          "First calm it down, then make it strong."
+        ]
+      ],
+      "p": "back",
+      "ids": [
+        [
+          1,
+          134
+        ],
+        [
+          1,
+          135
+        ],
+        [
+          1,
+          183
+        ],
+        [
+          1,
+          184
+        ],
+        [
+          1,
+          203
+        ],
+        [
+          1,
+          204
+        ],
+        [
+          1,
+          263
+        ],
+        [
+          1,
+          264
+        ]
+      ],
+      "mid": {
+        "x": 0.041279441974505976,
+        "y": 0.25141664626221727,
+        "z": -0.06869209531970337
+      }
+    },
+    "m_glutes": {
+      "g": "m",
+      "n": "Glutes",
+      "l": "The biggest muscle in your body, and you are sitting on it.",
+      "yaw": 155,
+      "z": 0.42,
+      "at": [
+        0,
+        0.93
+      ],
+      "s": [
+        [
+          "Gluteus maximus",
+          "Gluteus maximus",
+          "Stairs, sprints, standing up."
+        ],
+        [
+          "Gluteus medius",
+          "Gluteus medius",
+          "Keeps your hips level."
+        ],
+        [
+          "!Iliotibial tract",
+          "Side band",
+          "Runs down to your knee."
+        ]
+      ],
+      "w": "It pushes you up and forward. When it is lazy, your lower back and knees do its job.",
+      "ex": [
+        "109",
+        "129",
+        "137",
+        "130",
+        "152",
+        "107",
+        "112",
+        "156"
+      ],
+      "st": [
+        "Figure four",
+        "On your back, ankle on the other knee, pull the leg to you, 20 seconds."
+      ],
+      "no": [
+        [
+          "Bending your lower back at the top",
+          "Squeeze the bum, ribs down."
+        ],
+        [
+          "Half squats",
+          "Go as deep as your knees feel good."
+        ],
+        [
+          "Knees falling in",
+          "Push them out over your toes."
+        ]
+      ],
+      "p": "hip",
+      "ids": [
+        [
+          1,
+          116
+        ],
+        [
+          1,
+          117
+        ],
+        [
+          1,
+          118
+        ],
+        [
+          1,
+          119
+        ]
+      ],
+      "mid": {
+        "x": 0.10144979018571504,
+        "y": 0.03330650832737028,
+        "z": -0.044568355559185674
+      }
+    },
+    "m_hipflex": {
+      "g": "m",
+      "n": "Hip flexors",
+      "l": "You sit, they shrink, your back complains.",
+      "yaw": -16,
+      "z": 0.42,
+      "at": [
+        0,
+        0.99
+      ],
+      "hide": "Rectus abdominis|abdominal oblique|Linea alba|Pyramidalis|Inguinal|Sartorius|Rectus femoris|Tensor|Iliopectineal",
+      "s": [
+        [
+          "Psoas major",
+          "Psoas",
+          "Ties your spine to your leg."
+        ],
+        [
+          "Iliacus",
+          "Iliacus",
+          "Fills the inside of your hip."
+        ],
+        [
+          "!Quadratus lumborum",
+          "Quadratus lumborum",
+          "Their neighbour at the back."
+        ]
+      ],
+      "w": "They lift your knee. Every step, every stair, every kick. Sitting keeps them short all day.",
+      "ex": [
+        "021",
+        "287",
+        "296",
+        "284",
+        "115",
+        "137"
+      ],
+      "st": [
+        "Kneeling stretch",
+        "One knee on the floor, other foot in front, push the hips forward, 30 seconds each side. This one matters more than the exercises."
+      ],
+      "no": [
+        [
+          "Leg raises with a hollow back",
+          "Press your lower back into the floor."
+        ],
+        [
+          "Eight hours in a chair",
+          "Stand up every half an hour."
+        ],
+        [
+          "Stretching by leaning back",
+          "Tuck your hips under instead."
+        ]
+      ],
+      "p": "hip",
+      "ids": [
+        [
+          1,
+          130
+        ],
+        [
+          1,
+          131
+        ],
+        [
+          1,
+          257
+        ],
+        [
+          1,
+          258
+        ]
+      ],
+      "mid": {
+        "x": 0.06348711464698743,
+        "y": 0.09035292780026793,
+        "z": 0.0039380898408691205
+      }
+    },
+    "m_quads": {
+      "g": "m",
+      "n": "Quads",
+      "l": "Four muscles, one job: get you off the toilet.",
+      "yaw": -12,
+      "z": 0.56,
+      "at": [
+        0,
+        0.68
+      ],
+      "s": [
+        [
+          "Rectus femoris",
+          "Rectus femoris",
+          "The one down the middle."
+        ],
+        [
+          "Vastus lateralis",
+          "Outer quad",
+          "The biggest of the four."
+        ],
+        [
+          "Vastus medialis",
+          "Teardrop",
+          "Looks after your kneecap."
+        ]
+      ],
+      "w": "They straighten your knee. Strong quads are the best thing you can do for old knees.",
+      "ex": [
+        "155",
+        "130",
+        "115",
+        "129",
+        "121",
+        "137",
+        "122",
+        "127",
+        "142"
+      ],
+      "st": [
+        "Heel to bum",
+        "Stand, hold one foot behind you, knees together, 20 seconds."
+      ],
+      "no": [
+        [
+          "Knees falling in",
+          "Send them the same way as your toes."
+        ],
+        [
+          "Heels coming up",
+          "Sit back more, or go less deep."
+        ],
+        [
+          "Locking your knees on leg press",
+          "Keep them a little soft."
+        ]
+      ],
+      "p": "knee",
+      "ids": [
+        [
+          1,
+          271
+        ],
+        [
+          1,
+          272
+        ],
+        [
+          1,
+          393
+        ],
+        [
+          1,
+          394
+        ],
+        [
+          1,
+          395
+        ],
+        [
+          1,
+          396
+        ]
+      ],
+      "mid": {
+        "x": 0.10256361796620833,
+        "y": -0.24331065049173267,
+        "z": 0.013935406918119906
+      }
+    },
+    "m_hams": {
+      "g": "m",
+      "n": "Hamstrings",
+      "l": "The back of your leg. You meet it when you sprint for a bus.",
+      "yaw": 166,
+      "z": 0.56,
+      "at": [
+        0,
+        0.66
+      ],
+      "s": [
+        [
+          "Long head of biceps femoris|Short head of biceps femoris",
+          "Biceps femoris",
+          "Yes, your leg has a biceps too."
+        ],
+        [
+          "Semitendinosus",
+          "Semitendinosus",
+          "The long cord behind your knee."
+        ],
+        [
+          "Semimembranosus",
+          "Semimembranosus",
+          "The deep, flat one."
+        ]
+      ],
+      "w": "They bend your knee and pull your leg back. They are also the brakes when you run.",
+      "ex": [
+        "109",
+        "111",
+        "116",
+        "107",
+        "118",
+        "117",
+        "119",
+        "120"
+      ],
+      "st": [
+        "Straight leg reach",
+        "Heel on a chair, back straight, lean forward, 20 seconds."
+      ],
+      "no": [
+        [
+          "Sprinting cold",
+          "Five minutes of easy running first."
+        ],
+        [
+          "Only training the front of your legs",
+          "One exercise for the back for every one for the front."
+        ],
+        [
+          "Round back on deadlifts",
+          "Hips go back, back stays flat."
+        ]
+      ],
+      "p": "thigh",
+      "ids": [
+        [
+          1,
+          175
+        ],
+        [
+          1,
+          176
+        ],
+        [
+          1,
+          291
+        ],
+        [
+          1,
+          292
+        ],
+        [
+          1,
+          296
+        ],
+        [
+          1,
+          297
+        ],
+        [
+          1,
+          306
+        ],
+        [
+          1,
+          307
+        ]
+      ],
+      "mid": {
+        "x": 0.07104258287706346,
+        "y": -0.2730101019759396,
+        "z": -0.04526700290651726
+      }
+    },
+    "m_adductors": {
+      "g": "m",
+      "n": "Inner thigh",
+      "l": "You find out it exists the day after football.",
+      "yaw": -6,
+      "z": 0.48,
+      "at": [
+        0,
+        0.74
+      ],
+      "s": [
+        [
+          "Adductor longus|Adductor brevis",
+          "Adductors",
+          "Pull your legs together."
+        ],
+        [
+          "Gracilis",
+          "Gracilis",
+          "The long thin one."
+        ],
+        [
+          "Adductor magnus",
+          "Adductor magnus",
+          "The big one behind them."
+        ]
+      ],
+      "w": "They pull your legs together and keep you steady on one leg.",
+      "ex": [
+        "152",
+        "115",
+        "160",
+        "157",
+        "135"
+      ],
+      "st": [
+        "Butterfly",
+        "Sit, soles together, let your knees sink, 30 seconds."
+      ],
+      "no": [
+        [
+          "Going wide on day one",
+          "A bit wider each week."
+        ],
+        [
+          "Bouncing in the stretch",
+          "Just hold it."
+        ],
+        [
+          "Skipping it before football",
+          "A few side lunges are enough."
+        ]
+      ],
+      "p": "thigh",
+      "ids": [
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          22
+        ],
+        [
+          1,
+          23
+        ],
+        [
+          1,
+          122
+        ],
+        [
+          1,
+          123
+        ]
+      ],
+      "mid": {
+        "x": 0.052755120730654775,
+        "y": -0.1881933801864483,
+        "z": -0.00258739914823179
+      }
+    },
+    "m_calves": {
+      "g": "m",
+      "n": "Calves",
+      "l": "Your second heart. They pump blood back up with every step.",
+      "yaw": 166,
+      "z": 0.5,
+      "at": [
+        0,
+        0.3
+      ],
+      "s": [
+        [
+          "gastrocnemius",
+          "Gastrocnemius",
+          "The two bumps you can see."
+        ],
+        [
+          "Soleus",
+          "Soleus",
+          "Under it, works whenever you stand."
+        ],
+        [
+          "Calcaneal tendon",
+          "Achilles tendon",
+          "Your spring."
+        ]
+      ],
+      "w": "They push you off the ground. They work all day already, so give them slow, full moves.",
+      "ex": [
+        "274",
+        "275",
+        "276",
+        "270"
+      ],
+      "st": [
+        "Wall stretch",
+        "Hands on a wall, one leg back, heel down, 20 seconds. Then bend the knee a little for the deeper one."
+      ],
+      "no": [
+        [
+          "Bouncing",
+          "Two seconds up, two seconds down."
+        ],
+        [
+          "Half the way",
+          "Heel below the step, then all the way up."
+        ],
+        [
+          "Jumping into running after months off",
+          "Add a little every week."
+        ]
+      ],
+      "p": "calf",
+      "ids": [
+        [
+          1,
+          36
+        ],
+        [
+          1,
+          37
+        ],
+        [
+          1,
+          156
+        ],
+        [
+          1,
+          157
+        ],
+        [
+          1,
+          193
+        ],
+        [
+          1,
+          194
+        ],
+        [
+          1,
+          308
+        ],
+        [
+          1,
+          309
+        ]
+      ],
+      "mid": {
+        "x": 0.08242389078728647,
+        "y": -0.5558178003646066,
+        "z": -0.067064014875691
+      }
+    },
+    "m_shins": {
+      "g": "m",
+      "n": "Shins",
+      "l": "The muscle that stops you from tripping over a carpet.",
+      "yaw": -18,
+      "z": 0.5,
+      "at": [
+        0,
+        0.3
+      ],
+      "s": [
+        [
+          "Tibialis anterior",
+          "Tibialis anterior",
+          "Lifts your foot."
+        ],
+        [
+          "Extensor digitorum longus",
+          "Toe lifter",
+          "Look at your foot and wiggle."
+        ],
+        [
+          "Fibularis longus",
+          "Fibularis",
+          "Protects your ankle from rolling."
+        ]
+      ],
+      "w": "They lift your foot and slow it down when you land. Runners who skip them meet shin splints.",
+      "ex": [
+        "280",
+        "270"
+      ],
+      "st": [
+        "Kneel on your feet",
+        "Tops of your feet on the floor, sit back gently, 15 seconds."
+      ],
+      "no": [
+        [
+          "Hard surfaces every day",
+          "Mix in grass or a track."
+        ],
+        [
+          "Old running shoes",
+          "They stop softening the hit."
+        ],
+        [
+          "Running through shin pain",
+          "Two weeks off beat two months off."
+        ]
+      ],
+      "p": "calf",
+      "ids": [
+        [
+          1,
+          76
+        ],
+        [
+          1,
+          77
+        ],
+        [
+          1,
+          94
+        ],
+        [
+          1,
+          95
+        ],
+        [
+          1,
+          375
+        ],
+        [
+          1,
+          376
+        ]
+      ],
+      "mid": {
+        "x": 0.1056671045901563,
+        "y": -0.6118345562263057,
+        "z": -0.028382147689913644
+      }
+    },
+    "o_brain": {
+      "g": "o",
+      "n": "Brain",
+      "l": "It is reading its own manual right now.",
+      "yaw": -62,
+      "z": 0.32,
+      "at": [
+        0,
+        1.63
+      ],
+      "hide": "(Frontal|Parietal|Temporal|Occipital|Sphenoid|Zygomatic) bone",
+      "m": "gyr|lobule|pole|cerebell|Pons|Midbrain|Medulla|Insula",
+      "s": [
+        [
+          "frontal gyrus|Orbital gyri|Straight gyrus|frontopolar",
+          "Front",
+          "Plans, focus, and the text you should not send."
+        ],
+        [
+          "semilunar|cerebellum|quadrangular|Biventral|Gracile lobule",
+          "Cerebellum",
+          "Balance and every smooth move."
+        ],
+        [
+          "Pons|Medulla|Midbrain",
+          "Brain stem",
+          "Breathing, even when you forget."
+        ]
+      ],
+      "w": "It runs everything, day and night. It cannot feel pain itself, so a headache comes from what is around it.",
+      "h": [
+        [
+          "Hits to the head",
+          "Bikes, scooters, football. A concussion counts even if you did not pass out."
+        ],
+        [
+          "High blood pressure",
+          "One of the roads to a stroke, and you feel nothing."
+        ],
+        [
+          "Months of bad sleep",
+          "Your focus and mood go first."
+        ]
+      ],
+      "c": [
+        [
+          "Sleep 7 to 9 hours",
+          "Same time every day, also on Sunday."
+        ],
+        [
+          "Move",
+          "150 minutes a week, brisk walking counts."
+        ],
+        [
+          "Check your blood pressure",
+          "It takes two minutes at a pharmacy."
+        ],
+        [
+          "Wear the helmet",
+          "It is ugly. It works."
+        ]
+      ],
+      "r": "Face dropped on one side, cannot lift both arms, speech is slurred. Even if it went away. Or a sudden, extremely painful headache, a seizure, confusion.",
+      "y": "Headache with vision problems or vomiting, or one that gets worse when you cough or bend down.",
+      "v": "You get headaches regularly, or treating them yourself does not help.",
+      "src": [
+        "stroke",
+        "head",
+        "concuss",
+        "sleep"
+      ],
+      "p": "head",
+      "ids": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          2,
+          34
+        ],
+        [
+          2,
+          35
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          2,
+          37
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          2,
+          40
+        ],
+        [
+          2,
+          41
+        ],
+        [
+          2,
+          131
+        ],
+        [
+          2,
+          132
+        ],
+        [
+          2,
+          144
+        ],
+        [
+          2,
+          145
+        ],
+        [
+          2,
+          146
+        ],
+        [
+          2,
+          147
+        ],
+        [
+          2,
+          148
+        ],
+        [
+          2,
+          149
+        ],
+        [
+          2,
+          152
+        ],
+        [
+          2,
+          153
+        ],
+        [
+          2,
+          190
+        ],
+        [
+          2,
+          191
+        ],
+        [
+          2,
+          192
+        ],
+        [
+          2,
+          193
+        ],
+        [
+          2,
+          204
+        ],
+        [
+          2,
+          205
+        ],
+        [
+          2,
+          206
+        ],
+        [
+          2,
+          234
+        ],
+        [
+          2,
+          235
+        ],
+        [
+          2,
+          236
+        ],
+        [
+          2,
+          237
+        ],
+        [
+          2,
+          241
+        ],
+        [
+          2,
+          242
+        ],
+        [
+          2,
+          245
+        ],
+        [
+          2,
+          246
+        ],
+        [
+          2,
+          264
+        ],
+        [
+          2,
+          265
+        ],
+        [
+          2,
+          274
+        ],
+        [
+          2,
+          275
+        ],
+        [
+          2,
+          276
+        ],
+        [
+          2,
+          277
+        ],
+        [
+          2,
+          278
+        ],
+        [
+          2,
+          279
+        ],
+        [
+          2,
+          280
+        ],
+        [
+          2,
+          281
+        ],
+        [
+          2,
+          284
+        ],
+        [
+          2,
+          285
+        ],
+        [
+          2,
+          291
+        ],
+        [
+          2,
+          292
+        ],
+        [
+          2,
+          297
+        ],
+        [
+          2,
+          298
+        ],
+        [
+          2,
+          299
+        ],
+        [
+          2,
+          316
+        ],
+        [
+          2,
+          317
+        ],
+        [
+          2,
+          320
+        ],
+        [
+          2,
+          321
+        ],
+        [
+          2,
+          326
+        ],
+        [
+          2,
+          327
+        ],
+        [
+          2,
+          371
+        ],
+        [
+          2,
+          372
+        ],
+        [
+          2,
+          375
+        ],
+        [
+          2,
+          376
+        ],
+        [
+          2,
+          377
+        ],
+        [
+          2,
+          378
+        ],
+        [
+          2,
+          381
+        ],
+        [
+          2,
+          382
+        ],
+        [
+          2,
+          383
+        ],
+        [
+          2,
+          384
+        ],
+        [
+          2,
+          385
+        ],
+        [
+          2,
+          386
+        ],
+        [
+          2,
+          387
+        ],
+        [
+          2,
+          388
+        ],
+        [
+          2,
+          390
+        ],
+        [
+          2,
+          391
+        ],
+        [
+          2,
+          396
+        ],
+        [
+          2,
+          397
+        ],
+        [
+          2,
+          400
+        ],
+        [
+          2,
+          401
+        ],
+        [
+          2,
+          413
+        ],
+        [
+          2,
+          414
+        ],
+        [
+          2,
+          417
+        ],
+        [
+          2,
+          418
+        ],
+        [
+          2,
+          419
+        ],
+        [
+          2,
+          420
+        ],
+        [
+          2,
+          425
+        ],
+        [
+          2,
+          426
+        ],
+        [
+          2,
+          476
+        ],
+        [
+          2,
+          477
+        ]
+      ],
+      "mid": {
+        "x": 0.019255986874955992,
+        "y": 0.7405063916840756,
+        "z": -0.02476467858749237
+      }
+    },
+    "o_eyes": {
+      "g": "o",
+      "n": "Eyes",
+      "l": "Two small cameras. No spare parts.",
+      "yaw": -26,
+      "z": 0.22,
+      "at": [
+        0,
+        1.585
+      ],
+      "hide": "(Frontal|Parietal|Temporal|Sphenoid|Occipital) bone|cells of ethmoid|Ethmoid|gyr|lobule|pole|Insula|Tentorium|Pons|Midbrain|Medulla|erebell|peduncle|tract$|tract\\.",
+      "m": "eyeball|Iris|Optic nerve|Optic chiasm",
+      "s": [
+        [
+          "Posterior segment of eyeball",
+          "Eyeball",
+          "About as big as a ping-pong ball. Most of it is hidden."
+        ],
+        [
+          "Iris",
+          "Iris",
+          "Opens and closes to let light in."
+        ],
+        [
+          "Optic nerve|Optic chiasm",
+          "Optic nerve",
+          "The cable to your brain."
+        ]
+      ],
+      "w": "They catch light, the optic nerve carries it, and your brain makes the picture.",
+      "h": [
+        [
+          "Smoking",
+          "Raises the risk of cataracts and can harm the optic nerve."
+        ],
+        [
+          "Sun",
+          "Without glasses, also on cloudy days."
+        ],
+        [
+          "Diabetes nobody checks",
+          "It quietly damages the back of the eye."
+        ]
+      ],
+      "c": [
+        [
+          "20-20-20",
+          "Every 20 minutes look at something 20 feet (6 metres) away for 20 seconds."
+        ],
+        [
+          "Sunglasses with full UV protection",
+          "Look for 99 to 100% UVA and UVB."
+        ],
+        [
+          "Eye exam",
+          "Many eye diseases have no signs early on."
+        ],
+        [
+          "Clean hands before contact lenses",
+          "Every single time."
+        ]
+      ],
+      "r": "You suddenly cannot see with one or both eyes, or you get sudden, severe eye pain.",
+      "y": "Flashing lights, a dark shadow moving over your view, double vision, or a red and painful eye.",
+      "v": "Reading, TV or faces are getting harder to see. An optician can check it.",
+      "src": [
+        "nei",
+        "vision"
+      ],
+      "p": "head",
+      "ids": [
+        [
+          2,
+          484
+        ],
+        [
+          2,
+          485
+        ],
+        [
+          2,
+          486
+        ],
+        [
+          2,
+          487
+        ],
+        [
+          2,
+          488
+        ],
+        [
+          2,
+          489
+        ],
+        [
+          2,
+          494
+        ],
+        [
+          2,
+          495
+        ]
+      ],
+      "mid": {
+        "x": 0.024362515608769116,
+        "y": 0.7358296267570011,
+        "z": 0.05632528365545329
+      }
+    },
+    "o_teeth": {
+      "g": "o",
+      "n": "Teeth and gums",
+      "l": "The only bones-looking thing you have to clean yourself.",
+      "yaw": -24,
+      "z": 0.2,
+      "at": [
+        0,
+        1.525
+      ],
+      "m": "(Upper|Lower) .*(incisor|canine|molar|premolar)|Gingiva|Tongue",
+      "s": [
+        [
+          "(Upper|Lower) .*(incisor|canine)",
+          "Front teeth",
+          "Cut and tear."
+        ],
+        [
+          "(Upper|Lower) .*(molar|premolar)",
+          "Back teeth",
+          "Grind. The gaps between them rot first."
+        ],
+        [
+          "Gingiva",
+          "Gums",
+          "Blood on the brush is a message."
+        ]
+      ],
+      "w": "They start digestion, and healthy gums keep them in place.",
+      "h": [
+        [
+          "Sugar, all day long",
+          "Small sips and snacks are worse than one dessert."
+        ],
+        [
+          "Skipping the evening brush",
+          "That is the important one."
+        ],
+        [
+          "Ignoring blood",
+          "Bleeding gums are an early sign of gum disease."
+        ]
+      ],
+      "c": [
+        [
+          "Twice a day, 2 minutes",
+          "Fluoride toothpaste, at least 1,350 ppm."
+        ],
+        [
+          "Clean between your teeth",
+          "The brush does not get in there."
+        ],
+        [
+          "Small brush head",
+          "It reaches the back ones."
+        ],
+        [
+          "See a dentist before it hurts",
+          "It is always cheaper."
+        ]
+      ],
+      "y": "Very sore, swollen gums, teeth getting loose, ulcers or red patches, or a lump in your mouth or on your lip.",
+      "v": "Your gums bleed when you brush, they are painful, or your breath is bad for no reason.",
+      "yt": "See a dentist fast if",
+      "vt": "Book a dentist if",
+      "src": [
+        "teeth",
+        "gum"
+      ],
+      "p": "jaw",
+      "ids": [
+        [
+          2,
+          208
+        ],
+        [
+          2,
+          209
+        ],
+        [
+          2,
+          210
+        ],
+        [
+          2,
+          211
+        ],
+        [
+          2,
+          212
+        ],
+        [
+          2,
+          213
+        ],
+        [
+          2,
+          214
+        ],
+        [
+          2,
+          215
+        ],
+        [
+          2,
+          216
+        ],
+        [
+          2,
+          217
+        ],
+        [
+          2,
+          218
+        ],
+        [
+          2,
+          219
+        ],
+        [
+          2,
+          220
+        ],
+        [
+          2,
+          221
+        ],
+        [
+          2,
+          412
+        ],
+        [
+          2,
+          437
+        ],
+        [
+          2,
+          438
+        ],
+        [
+          2,
+          439
+        ],
+        [
+          2,
+          440
+        ],
+        [
+          2,
+          441
+        ],
+        [
+          2,
+          442
+        ],
+        [
+          2,
+          443
+        ],
+        [
+          2,
+          444
+        ],
+        [
+          2,
+          445
+        ],
+        [
+          2,
+          446
+        ],
+        [
+          2,
+          447
+        ],
+        [
+          2,
+          448
+        ],
+        [
+          2,
+          449
+        ],
+        [
+          2,
+          450
+        ],
+        [
+          2,
+          483
+        ]
+      ],
+      "mid": {
+        "x": 0.015863603992314634,
+        "y": 0.67223227194682,
+        "z": 0.06714445091650716
+      }
+    },
+    "o_tonsils": {
+      "g": "o",
+      "n": "Tonsils",
+      "l": "Two guards at the door. Sometimes they lose the fight.",
+      "yaw": -34,
+      "z": 0.22,
+      "at": [
+        0,
+        1.54
+      ],
+      "hide": "Mandible|(Upper|Lower) .*(incisor|canine|molar)|Gingiva|Maxilla|(Zygomatic|Palatine|Temporal|Sphenoid) bone|Parotid|Submandibular",
+      "m": "Palatine tonsil|Epiglottis|Tongue",
+      "s": [
+        [
+          "Palatine tonsil",
+          "Tonsils",
+          "One on each side of your throat."
+        ],
+        [
+          "!Tongue",
+          "Tongue",
+          "All muscle."
+        ],
+        [
+          "Epiglottis",
+          "Epiglottis",
+          "The lid that keeps food out of your lungs."
+        ]
+      ],
+      "w": "They catch germs that come in through your mouth. When they get infected themselves, it hurts to swallow.",
+      "h": [
+        [
+          "Colds and flu",
+          "Most sore tonsils start there."
+        ],
+        [
+          "Shared cups and close coughing",
+          "The infections travel, the tonsils do not."
+        ]
+      ],
+      "c": [
+        [
+          "Rest and cool drinks",
+          "It usually gets better in a few days."
+        ],
+        [
+          "Warm salt water",
+          "Half a teaspoon in a glass, gargle, spit it out. Not for small children."
+        ],
+        [
+          "Wash your hands",
+          "After coughing and sneezing."
+        ]
+      ],
+      "r": "You cannot swallow, speak or breathe well, cannot open your mouth, or a bad sore throat quickly gets worse.",
+      "y": "Spots of pus on your tonsils, or it is too painful to eat or drink.",
+      "v": "It is not gone within a week, or it keeps coming back.",
+      "src": [
+        "tonsil"
+      ],
+      "p": "neck",
+      "ids": [
+        [
+          2,
+          412
+        ],
+        [
+          2,
+          482
+        ],
+        [
+          2,
+          490
+        ],
+        [
+          2,
+          491
+        ]
+      ],
+      "mid": {
+        "x": 0.004498275609626417,
+        "y": 0.6523728755752692,
+        "z": 0.029899640280878947
+      }
+    },
+    "o_thyroid": {
+      "g": "o",
+      "n": "Thyroid",
+      "l": "A small butterfly that sets the speed of everything.",
+      "yaw": -14,
+      "z": 0.22,
+      "at": [
+        0,
+        1.465
+      ],
+      "hide": "Submandibular",
+      "m": "Thyroid gland",
+      "s": [
+        [
+          "Thyroid gland",
+          "Thyroid gland",
+          "Makes the hormones that set your pace."
+        ],
+        [
+          "!Thyroid cartilage",
+          "Adam’s apple",
+          "Sits right above it."
+        ],
+        [
+          "!Trachea",
+          "Windpipe",
+          "Right behind it."
+        ]
+      ],
+      "w": "It makes hormones that tell your body how fast to run. Too few and you slow down. Too many and you race.",
+      "h": [
+        [
+          "Your own immune system",
+          "It can attack the gland by mistake."
+        ],
+        [
+          "Waiting for years",
+          "The signs are easy to blame on age, stress or winter."
+        ]
+      ],
+      "c": [
+        [
+          "Know the slow signs",
+          "Very tired, always cold, gaining weight, dry skin, low mood."
+        ],
+        [
+          "Know the fast signs",
+          "Nervous, shaky, hot, racing heart, losing weight, bad sleep."
+        ],
+        [
+          "Ask for a blood test",
+          "That is how it is found. You cannot train a thyroid."
+        ]
+      ],
+      "v": "A few of these signs fit you, or your neck looks swollen at the front.",
+      "src": [
+        "thyr",
+        "thyro"
+      ],
+      "p": "neck",
+      "ids": [
+        [
+          2,
+          500
+        ]
+      ],
+      "mid": {
+        "x": 0.000044929101515178374,
+        "y": 0.6103074179171144,
+        "z": 0.011449887800936285
+      }
+    },
+    "o_heart": {
+      "g": "o",
+      "n": "Heart",
+      "l": "It has not taken one day off since before you were born.",
+      "yaw": -14,
+      "z": 0.32,
+      "ribs": 1,
+      "at": [
+        0.01,
+        1.265
+      ],
+      "hide": "lobe of|bronch",
+      "m": "ventricle|atrium|coronary|interventricular|Pulmonary trunk|pulmonary trunk",
+      "s": [
+        [
+          "Left ventricle|Right ventricle",
+          "Ventricles",
+          "The two big pumps."
+        ],
+        [
+          "coronary|interventricular",
+          "Coronary arteries",
+          "They feed the heart itself. A heart attack happens here."
+        ],
+        [
+          "Ascending aorta|Aortic arch",
+          "Aorta",
+          "The main pipe out."
+        ]
+      ],
+      "w": "A pump the size of your fist. It is a muscle, so it gets stronger when you use it.",
+      "h": [
+        [
+          "Smoking",
+          ""
+        ],
+        [
+          "High blood pressure and cholesterol",
+          "You feel neither of them."
+        ],
+        [
+          "A lot of alcohol, often",
+          ""
+        ],
+        [
+          "No movement at all",
+          "The heart is a muscle too."
+        ]
+      ],
+      "c": [
+        [
+          "150 minutes a week",
+          "Fast walking, bike, dancing. Or 75 minutes of something hard."
+        ],
+        [
+          "Strength twice a week",
+          "All the big muscles. They are in the Muscles tab."
+        ],
+        [
+          "Salt under 6 g a day",
+          "About one level teaspoon, and most of it is already in the food you buy."
+        ],
+        [
+          "Know your blood pressure",
+          "Especially after 40."
+        ]
+      ],
+      "r": "Chest pain or pressure that does not go away, pain that spreads to your arm, neck, jaw or back, or you sweat, feel sick or cannot breathe well. While you wait, sit down and rest. Aspirin 300 mg, if you have it and are not allergic.",
+      "v": "Chest pain comes and goes, or went away and still worries you.",
+      "src": [
+        "hattack",
+        "chest",
+        "chd",
+        "adult",
+        "salt"
+      ],
+      "p": "chest",
+      "ids": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          196
+        ],
+        [
+          2,
+          198
+        ],
+        [
+          2,
+          203
+        ],
+        [
+          2,
+          302
+        ],
+        [
+          2,
+          308
+        ],
+        [
+          2,
+          313
+        ],
+        [
+          2,
+          349
+        ],
+        [
+          2,
+          351
+        ],
+        [
+          2,
+          354
+        ]
+      ],
+      "mid": {
+        "x": 0.028099521316653754,
+        "y": 0.42497827282434775,
+        "z": 0.03270525786883633
+      }
+    },
+    "o_vessels": {
+      "g": "o",
+      "n": "Arteries",
+      "l": "High pressure in here feels like nothing. That is the problem.",
+      "yaw": -10,
+      "z": 1,
+      "at": [
+        0,
+        1.18
+      ],
+      "hide": "lobe of|bronch|Jejunum|colon|Duodenum|Stomach|Liver|Pancreas|Gallbladder|appendix|Spleen|Oesophagus|Urinary|ventricle|atrium|coronary|interventricular|vena cava|ulmonary|Kidney|Suprarenal|Ureter",
+      "m": "aort|artery|Brachiocephalic trunk",
+      "s": [
+        [
+          "aort|Aort",
+          "Aorta",
+          "The biggest pipe you have."
+        ],
+        [
+          "carotid",
+          "Carotid arteries",
+          "You feel your pulse here. They feed your brain."
+        ],
+        [
+          "iliac|Femoral",
+          "Leg arteries",
+          "Down through the groin to your legs."
+        ]
+      ],
+      "w": "They carry blood from your heart to every corner. Healthy ones are soft. High pressure and smoke make them stiff and narrow.",
+      "h": [
+        [
+          "High blood pressure",
+          "Usually no signs at all."
+        ],
+        [
+          "Smoking",
+          ""
+        ],
+        [
+          "Too much salt",
+          "More than 6 g a day."
+        ]
+      ],
+      "c": [
+        [
+          "Measure it",
+          "Many pharmacies do it free after 40. It is the only way to know."
+        ],
+        [
+          "Move every day",
+          "Walking to work counts."
+        ],
+        [
+          "Less ready-made food",
+          "That is where most of the salt hides."
+        ]
+      ],
+      "r": "Chest pain that does not go away, or the signs of a stroke: a dropped face, a weak arm, slurred speech.",
+      "y": "Headaches or blurred vision often. Or one leg is swollen, throbbing and changed colour, it can be a blood clot.",
+      "v": "You are over 40 and do not know your blood pressure.",
+      "src": [
+        "bp",
+        "salt",
+        "stroke",
+        "dvt"
+      ],
+      "p": "chest",
+      "ids": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          45
+        ],
+        [
+          2,
+          46
+        ],
+        [
+          2,
+          101
+        ],
+        [
+          2,
+          102
+        ],
+        [
+          2,
+          103
+        ],
+        [
+          2,
+          104
+        ],
+        [
+          2,
+          197
+        ],
+        [
+          2,
+          198
+        ],
+        [
+          2,
+          201
+        ],
+        [
+          2,
+          307
+        ],
+        [
+          2,
+          308
+        ],
+        [
+          2,
+          309
+        ],
+        [
+          2,
+          313
+        ],
+        [
+          2,
+          351
+        ],
+        [
+          2,
+          408
+        ]
+      ],
+      "mid": {
+        "x": 0.035646586031933096,
+        "y": 0.3858641752348082,
+        "z": 0.03337211413224555
+      }
+    },
+    "o_lungs": {
+      "g": "o",
+      "n": "Lungs",
+      "l": "About 20,000 breaths today. You noticed maybe three.",
+      "yaw": 0,
+      "z": 0.42,
+      "at": [
+        0,
+        1.27
+      ],
+      "m": "lobe of|bronch|Trachea",
+      "s": [
+        [
+          "lobe of (left|right) lung",
+          "Lungs",
+          "Three parts on the right, two on the left. The heart needs space."
+        ],
+        [
+          "Trachea",
+          "Windpipe",
+          "Splits in two behind your heart."
+        ],
+        [
+          "bronch",
+          "Bronchi",
+          "The branches."
+        ]
+      ],
+      "w": "They swap used air for fresh oxygen, breath after breath.",
+      "h": [
+        [
+          "Smoking",
+          "Nothing else comes close."
+        ],
+        [
+          "Dust and fumes at work",
+          "Wear the mask they gave you."
+        ],
+        [
+          "A cough you got used to",
+          "Three weeks is the limit."
+        ]
+      ],
+      "c": [
+        [
+          "Quit smoking",
+          "The best thing you can do here, at any age."
+        ],
+        [
+          "Get out of breath on purpose",
+          "Stairs, bike, football, a few times a week."
+        ],
+        [
+          "Air the room",
+          "Especially when you cook or paint."
+        ]
+      ],
+      "r": "You struggle to breathe, cannot get words out, your lips turn blue or grey, or your chest is tight or heavy.",
+      "y": "You cough up blood.",
+      "v": "You cough for 3 weeks or more, you get out of breath from easy things, or chest infections keep coming back.",
+      "src": [
+        "copd",
+        "lung"
+      ],
+      "p": "chest",
+      "ids": [
+        [
+          2,
+          140
+        ],
+        [
+          2,
+          141
+        ],
+        [
+          2,
+          199
+        ],
+        [
+          2,
+          200
+        ],
+        [
+          2,
+          202
+        ],
+        [
+          2,
+          247
+        ],
+        [
+          2,
+          350
+        ],
+        [
+          2,
+          352
+        ],
+        [
+          2,
+          353
+        ],
+        [
+          2,
+          379
+        ],
+        [
+          2,
+          380
+        ],
+        [
+          2,
+          415
+        ]
+      ],
+      "mid": {
+        "x": -0.0019941303934610916,
+        "y": 0.4527277155220509,
+        "z": 0.0006762169889516372
+      }
+    },
+    "o_diaphragm": {
+      "g": "o",
+      "n": "Diaphragm",
+      "l": "The muscle behind every breath, laugh and hiccup.",
+      "yaw": -16,
+      "z": 0.44,
+      "at": [
+        0,
+        1.17
+      ],
+      "hide": "lobe of|bronch|ventricle|atrium|coronary|interventricular|ulmonary",
+      "m": "Diaphragm",
+      "s": [
+        [
+          "Diaphragm",
+          "Diaphragm",
+          "A dome between your chest and belly."
+        ],
+        [
+          "!Aortic arch|Thoracic aorta",
+          "Aorta",
+          "Passes right through it."
+        ],
+        [
+          "!Oesophagus",
+          "Food pipe",
+          "Has its own hole too."
+        ]
+      ],
+      "w": "It moves down and your lungs fill. It moves up and they empty. When it twitches, you hiccup.",
+      "h": [
+        [
+          "Eating very fast",
+          ""
+        ],
+        [
+          "Fizzy drinks and alcohol",
+          "Classic hiccup starters."
+        ],
+        [
+          "Shallow breathing all day",
+          "Your shoulders do its job and get stiff."
+        ]
+      ],
+      "c": [
+        [
+          "Belly breathing",
+          "Hand on your belly. Breathe in, the hand goes up. 5 slow breaths."
+        ],
+        [
+          "Stop hiccups",
+          "Sip ice-cold water, hold your breath for a moment, or pull your knees to your chest. Nothing works for everyone."
+        ]
+      ],
+      "r": "You are struggling to breathe.",
+      "v": "Hiccups last longer than 48 hours or come back very often.",
+      "src": [
+        "hicc"
+      ],
+      "p": "chest",
+      "ids": [
+        [
+          2,
+          481
+        ]
+      ],
+      "mid": {
+        "x": -0.0030428431203755255,
+        "y": 0.31681961750722604,
+        "z": 0.00436546749241583
+      }
+    },
+    "o_gullet": {
+      "g": "o",
+      "n": "Food pipe",
+      "l": "Heartburn has nothing to do with your heart. It is this.",
+      "yaw": -38,
+      "z": 0.44,
+      "at": [
+        0,
+        1.32
+      ],
+      "hide": "lobe of|bronch|ventricle|atrium|coronary|interventricular|ulmonary|vena cava|Liver|Trachea|Aortic arch|Ascending aorta|Thoracic aorta|Brachioc|subclavian|carotid",
+      "m": "Oesophagus",
+      "s": [
+        [
+          "Oesophagus",
+          "Food pipe",
+          "Pushes food down, even if you stand on your head."
+        ],
+        [
+          "Stomach",
+          "Stomach",
+          "Its acid belongs here, not up there."
+        ],
+        [
+          "!Vertebra T[5-7]",
+          "Spine",
+          "Sits right behind it."
+        ]
+      ],
+      "w": "A soft tube from your throat to your stomach. When acid comes back up, it burns.",
+      "h": [
+        [
+          "Eating right before bed",
+          ""
+        ],
+        [
+          "Coffee, alcohol, chocolate, fatty or spicy food",
+          "Find your own trigger, you do not need to drop all of them."
+        ],
+        [
+          "Tight belts and smoking",
+          ""
+        ]
+      ],
+      "c": [
+        [
+          "Stop eating 3 to 4 hours before bed",
+          ""
+        ],
+        [
+          "Raise the head of your bed",
+          "10 to 20 cm, with wood or books under the legs. More pillows do not do it."
+        ],
+        [
+          "Smaller meals",
+          ""
+        ]
+      ],
+      "r": "Chest pain that does not go away or spreads. Do not guess if it is heartburn.",
+      "y": "It is difficult to swallow, or there is blood in your vomit.",
+      "v": "You have heartburn most days, food gets stuck, or you lose weight for no reason.",
+      "src": [
+        "burn",
+        "indig",
+        "chest"
+      ],
+      "p": "chest",
+      "ids": [
+        [
+          2,
+          503
+        ]
+      ],
+      "mid": {
+        "x": 0.0049246180755653235,
+        "y": 0.47948756092227995,
+        "z": -0.014790712980698117
+      }
+    },
+    "o_stomach": {
+      "g": "o",
+      "n": "Stomach",
+      "l": "A bag of acid that forgives you a lot.",
+      "yaw": -8,
+      "z": 0.32,
+      "at": [
+        0.04,
+        1.16
+      ],
+      "hide": "lobe of|Transverse colon",
+      "m": "Stomach",
+      "s": [
+        [
+          "Stomach",
+          "Stomach",
+          "Mixes food with acid."
+        ],
+        [
+          "Duodenum",
+          "Duodenum",
+          "The first piece of bowel. Ulcers like it."
+        ],
+        [
+          "!Pancreas",
+          "Pancreas",
+          "Hides behind it."
+        ]
+      ],
+      "w": "It mixes your food with acid and lets it out in small portions.",
+      "h": [
+        [
+          "Ibuprofen and similar painkillers",
+          "Taken for a long time or in high doses, they can cause ulcers."
+        ],
+        [
+          "A germ called H. pylori",
+          "The other big reason. Doctors can test for it."
+        ],
+        [
+          "Smoking, alcohol, stress meals",
+          "They make indigestion worse."
+        ]
+      ],
+      "c": [
+        [
+          "Do not live on painkillers",
+          "Ask a pharmacist what is safe for your stomach."
+        ],
+        [
+          "Slow down",
+          "Smaller meals, not right before bed."
+        ],
+        [
+          "Notice patterns",
+          "Write down what you ate when it hurts."
+        ]
+      ],
+      "r": "You vomit blood or something like ground coffee, your poo is black and sticky, or the pain is sudden and severe.",
+      "y": "Pain gets worse, you feel full after a few bites, or you lose weight without trying.",
+      "v": "Indigestion does not go away or the pain keeps coming back.",
+      "src": [
+        "ulcer",
+        "indig",
+        "belly"
+      ],
+      "p": "belly",
+      "ids": [
+        [
+          2,
+          370
+        ]
+      ],
+      "mid": {
+        "x": 0.04402757609564291,
+        "y": 0.3019200854485841,
+        "z": 0.04199965637586584
+      }
+    },
+    "o_liver": {
+      "g": "o",
+      "n": "Liver",
+      "l": "It cleans up after your weekend and never complains. That is the trap.",
+      "yaw": 4,
+      "z": 0.36,
+      "at": [
+        -0.03,
+        1.16
+      ],
+      "hide": "lobe of|Transverse colon",
+      "m": "Liver",
+      "s": [
+        [
+          "Liver",
+          "Liver",
+          "The biggest organ inside you."
+        ],
+        [
+          "!Gallbladder",
+          "Gallbladder",
+          "Stores what the liver makes."
+        ],
+        [
+          "!Stomach",
+          "Stomach",
+          "Its neighbour."
+        ]
+      ],
+      "w": "It cleans your blood, stores energy and makes the juice that breaks down fat.",
+      "h": [
+        [
+          "Alcohol",
+          ""
+        ],
+        [
+          "A lot of extra weight",
+          "It can fill your liver with fat, no alcohol needed."
+        ],
+        [
+          "Hepatitis",
+          "A virus. For some types there is a vaccine."
+        ]
+      ],
+      "c": [
+        [
+          "14 units a week at most",
+          "That is 6 pints of beer or 10 small glasses of wine, spread over 3 days or more."
+        ],
+        [
+          "Have dry days",
+          "Several every week."
+        ],
+        [
+          "Walk it off",
+          "Losing extra weight takes the load off your liver."
+        ],
+        [
+          "No detox teas",
+          "It already is the detox."
+        ]
+      ],
+      "r": "Yellow skin or eyes together with strong belly pain or fever.",
+      "y": "Your skin or the whites of your eyes look yellow.",
+      "v": "You feel sick, itchy or tired for weeks, or you drink a lot and want to know. Early on there are usually no signs.",
+      "src": [
+        "liver",
+        "alc",
+        "gall"
+      ],
+      "p": "belly",
+      "ids": [
+        [
+          2,
+          207
+        ]
+      ],
+      "mid": {
+        "x": -0.02487946823453487,
+        "y": 0.326305700782335,
+        "z": 0.035114909060692576
+      }
+    },
+    "o_gall": {
+      "g": "o",
+      "n": "Gallbladder",
+      "l": "A small green bag that hates your second burger.",
+      "yaw": -4,
+      "z": 0.26,
+      "hide": "lobe of|Liver|Transverse colon|Stomach",
+      "m": "Gallbladder",
+      "s": [
+        [
+          "Gallbladder",
+          "Gallbladder",
+          "Squeezes out bile when you eat fat."
+        ],
+        [
+          "!Duodenum",
+          "Duodenum",
+          "Where the bile goes."
+        ],
+        [
+          "!Pancreas",
+          "Pancreas",
+          "Shares the exit. That is why stones can hurt it too."
+        ]
+      ],
+      "w": "It stores bile from your liver and lets it out when you eat fat. Small stones can form inside. Most people never notice them.",
+      "h": [
+        [
+          "Extra weight",
+          "Raises the chance of stones."
+        ],
+        [
+          "A stone stuck in the exit",
+          "Then it hurts for real."
+        ]
+      ],
+      "c": [
+        [
+          "Keep a healthy weight",
+          ""
+        ],
+        [
+          "Know the pain",
+          "Upper belly, on the right or in the middle, longer than half an hour."
+        ],
+        [
+          "You can live without it",
+          "If it causes trouble, it is often taken out."
+        ]
+      ],
+      "r": "Sudden, severe belly pain, pain that goes to your back with vomiting, fever, or yellow skin or eyes.",
+      "y": "Belly pain lasts longer than 30 minutes.",
+      "src": [
+        "gall"
+      ],
+      "p": "belly",
+      "ids": [
+        [
+          2,
+          130
+        ]
+      ],
+      "mid": {
+        "x": -0.0477986704631179,
+        "y": 0.27448814406114463,
+        "z": 0.05596187046053363
+      },
+      "at": [
+        -0.0477986704631179,
+        1.1344881440611445
+      ]
+    },
+    "o_pancreas": {
+      "g": "o",
+      "n": "Pancreas",
+      "l": "Handles all your sugar. All of it.",
+      "yaw": -6,
+      "z": 0.28,
+      "hide": "lobe of|Liver|Transverse colon|Stomach|Jejunum",
+      "m": "Pancreas",
+      "s": [
+        [
+          "Pancreas",
+          "Pancreas",
+          "Makes insulin and the juice that breaks down food."
+        ],
+        [
+          "!Duodenum",
+          "Duodenum",
+          "The pancreas empties into it."
+        ],
+        [
+          "!Spleen",
+          "Spleen",
+          "At its tail."
+        ]
+      ],
+      "w": "It does two jobs. It breaks down food, and it makes insulin, the key that lets sugar into your cells.",
+      "h": [
+        [
+          "A lot of alcohol",
+          "One of the main reasons it gets inflamed."
+        ],
+        [
+          "Gallstones",
+          "The other one."
+        ],
+        [
+          "Extra weight and no movement",
+          "The road to type 2 diabetes."
+        ]
+      ],
+      "c": [
+        [
+          "Walk",
+          "Your muscles use up sugar when they work."
+        ],
+        [
+          "Keep a healthy weight",
+          ""
+        ],
+        [
+          "Get your sugar checked",
+          "Type 2 diabetes often has no clear signs."
+        ]
+      ],
+      "r": "Sudden, severe belly pain that spreads to your back, a fast heartbeat or trouble breathing.",
+      "y": "Strong belly pain that does not go away, or belly pain with fever.",
+      "v": "You are always thirsty, pee a lot, feel very tired, lose weight without trying, or cuts heal slowly.",
+      "src": [
+        "pancr",
+        "t2"
+      ],
+      "p": "belly",
+      "ids": [
+        [
+          2,
+          318
+        ]
+      ],
+      "mid": {
+        "x": 0.004613757898831474,
+        "y": 0.26108037292957303,
+        "z": 0.025283578397107445
+      },
+      "at": [
+        0.004613757898831474,
+        1.121080372929573
+      ]
+    },
+    "o_spleen": {
+      "g": "o",
+      "n": "Spleen",
+      "l": "The organ nobody can point to. Left side, behind your ribs.",
+      "yaw": 150,
+      "z": 0.3,
+      "hide": "lobe of|Liver",
+      "m": "Spleen",
+      "s": [
+        [
+          "Spleen",
+          "Spleen",
+          "As big as your fist."
+        ],
+        [
+          "!Descending colon",
+          "Large bowel",
+          "Makes a turn right here."
+        ],
+        [
+          "!Kidney",
+          "Kidney",
+          "Just below."
+        ]
+      ],
+      "w": "It cleans old blood cells and helps you fight germs. You can live without it, the liver takes over a lot.",
+      "h": [
+        [
+          "A hard hit to the left side",
+          "Bike handlebars, football, a car crash."
+        ],
+        [
+          "Some infections",
+          "They make it bigger and easier to tear."
+        ]
+      ],
+      "c": [
+        [
+          "Take left-side hits seriously",
+          "It can tear straight away, or weeks later."
+        ],
+        [
+          "No contact sport with a swollen spleen",
+          "Your doctor tells you when it is safe."
+        ],
+        [
+          "No spleen? Keep your vaccines up to date",
+          "You catch infections more easily."
+        ]
+      ],
+      "r": "After a hit: pain behind your left ribs, dizziness and a fast heartbeat.",
+      "v": "You feel full fast, or have a dull pain behind your left ribs.",
+      "src": [
+        "spleen"
+      ],
+      "p": "belly",
+      "ids": [
+        [
+          2,
+          369
+        ]
+      ],
+      "mid": {
+        "x": 0.08583084862441459,
+        "y": 0.2996059868563997,
+        "z": -0.006628791861696803
+      },
+      "at": [
+        0.08583084862441459,
+        1.1596059868563997
+      ]
+    },
+    "o_kidneys": {
+      "g": "o",
+      "n": "Kidneys",
+      "l": "They wash your whole blood many times a day. You gave them two coffees.",
+      "yaw": 168,
+      "z": 0.36,
+      "at": [
+        0,
+        1.09
+      ],
+      "m": "Kidney|Ureter",
+      "hide": "lobe of|Liver",
+      "s": [
+        [
+          "Kidney",
+          "Kidneys",
+          "Higher than you think, half under your ribs."
+        ],
+        [
+          "Ureter",
+          "Ureters",
+          "A stone gets stuck here. People compare it to giving birth."
+        ],
+        [
+          "!Suprarenal",
+          "Adrenal glands",
+          "They sit on top like hats."
+        ]
+      ],
+      "w": "They filter your blood, keep the water and salt you need and turn the rest into pee.",
+      "h": [
+        [
+          "High blood pressure and diabetes",
+          "The two big ones."
+        ],
+        [
+          "Painkillers like ibuprofen for months",
+          ""
+        ],
+        [
+          "Not drinking",
+          "Stones love it."
+        ]
+      ],
+      "c": [
+        [
+          "Look at your pee",
+          "Pale yellow is right. That is about 6 to 8 glasses a day."
+        ],
+        [
+          "Had a stone before?",
+          "Then 2.5 to 3 litres a day, with a bit of lemon juice."
+        ],
+        [
+          "Check your blood pressure",
+          "It protects your kidneys too."
+        ]
+      ],
+      "y": "Severe pain in your side or back, or that pain with fever or shivering.",
+      "v": "Swollen ankles, tired for weeks, blood in your pee. Early kidney disease has no signs, a blood and urine test finds it.",
+      "src": [
+        "stone",
+        "ckd",
+        "water"
+      ],
+      "p": "back",
+      "ids": [
+        [
+          2,
+          501
+        ],
+        [
+          2,
+          502
+        ],
+        [
+          2,
+          504
+        ],
+        [
+          2,
+          505
+        ]
+      ],
+      "mid": {
+        "x": 0.056810672753132306,
+        "y": 0.2369134685653461,
+        "z": -0.017062407563929047
+      }
+    },
+    "o_adrenals": {
+      "g": "o",
+      "n": "Adrenal glands",
+      "l": "Two tiny hats on your kidneys. They make you jump.",
+      "yaw": 168,
+      "z": 0.24,
+      "at": [
+        0,
+        1.155
+      ],
+      "hide": "lobe of|Liver|Spleen|Stomach|Pancreas",
+      "m": "Suprarenal",
+      "s": [
+        [
+          "Suprarenal",
+          "Adrenal glands",
+          "Adrenaline and cortisol come from here."
+        ],
+        [
+          "!Kidney",
+          "Kidneys",
+          "They only share the address."
+        ],
+        [
+          "!Abdominal aorta",
+          "Aorta",
+          "Brings them blood."
+        ]
+      ],
+      "w": "They make adrenaline for emergencies, cortisol for hard days, and a hormone that keeps your salt and blood pressure right.",
+      "h": [
+        [
+          "Your own immune system",
+          "In Addison’s disease it damages the glands. It is rare."
+        ],
+        [
+          "Stopping steroid tablets suddenly",
+          "Never do it without your doctor."
+        ]
+      ],
+      "c": [
+        [
+          "Sleep and rest",
+          "The real answer to stress."
+        ],
+        [
+          "Skip “adrenal fatigue” pills",
+          "If you are tired all the time, ask for real tests."
+        ],
+        [
+          "On steroid medicine?",
+          "Carry the emergency card with you."
+        ]
+      ],
+      "r": "You have Addison’s disease and suddenly get much worse: very dizzy, severe belly pain, fast heartbeat.",
+      "v": "Very tired for a long time, losing weight and appetite, and patches of your skin get darker.",
+      "src": [
+        "addis"
+      ],
+      "p": "back",
+      "ids": [
+        [
+          2,
+          498
+        ],
+        [
+          2,
+          499
+        ]
+      ],
+      "mid": {
+        "x": 0.04851577772911805,
+        "y": 0.3034057243546443,
+        "z": -0.026032023479355806
+      }
+    },
+    "o_smallbowel": {
+      "g": "o",
+      "n": "Small bowel",
+      "l": "About 6 metres of tube, folded behind your belly button.",
+      "yaw": 0,
+      "z": 0.38,
+      "at": [
+        0,
+        1.02
+      ],
+      "hide": "Transverse colon|lobe of",
+      "m": "Jejunum|Duodenum",
+      "s": [
+        [
+          "Jejunum",
+          "Small bowel",
+          "Almost everything you eat gets into your blood here."
+        ],
+        [
+          "Duodenum",
+          "Duodenum",
+          "The first 25 centimetres."
+        ],
+        [
+          "!Ascending colon|Descending colon",
+          "Large bowel",
+          "The frame around it."
+        ]
+      ],
+      "w": "It takes the good stuff out of your food and passes it into your blood.",
+      "h": [
+        [
+          "Gluten, if you have coeliac disease",
+          "Your body then attacks its own bowel. Wheat, barley and rye."
+        ],
+        [
+          "Guessing",
+          "Cutting out gluten before a test can hide the answer."
+        ]
+      ],
+      "c": [
+        [
+          "Eat plants of all colours",
+          "Beans, oats, nuts, fruit."
+        ],
+        [
+          "Keep a food diary",
+          "Two weeks show more than any app."
+        ],
+        [
+          "Ask for the coeliac test",
+          "It starts with a blood test, and you must still be eating gluten."
+        ]
+      ],
+      "r": "Sudden, severe belly pain, or you cannot poo or fart at all.",
+      "y": "Diarrhoea or vomiting does not stop after a few days, or there is blood in your poo.",
+      "v": "You are often bloated, have diarrhoea or a stomach ache after bread or pasta.",
+      "src": [
+        "coel",
+        "belly"
+      ],
+      "p": "belly",
+      "ids": [
+        [
+          2,
+          95
+        ],
+        [
+          2,
+          183
+        ]
+      ],
+      "mid": {
+        "x": 0.0008954333117459158,
+        "y": 0.14754883377283312,
+        "z": 0.04775436377791906
+      }
+    },
+    "o_largebowel": {
+      "g": "o",
+      "n": "Large bowel",
+      "l": "Eat 30 grams of fibre a day. You eat about 20.",
+      "yaw": 0,
+      "z": 0.44,
+      "at": [
+        0,
+        1.03
+      ],
+      "hide": "Jejunum|lobe of",
+      "m": "colon",
+      "s": [
+        [
+          "Ascending colon|Transverse colon",
+          "Up and across",
+          "Takes the water back."
+        ],
+        [
+          "Descending colon|Sigmoid colon",
+          "Down and out",
+          "The waiting room."
+        ],
+        [
+          "appendix",
+          "Appendix",
+          "The small dead end."
+        ]
+      ],
+      "w": "It takes the water out of what is left, feeds billions of friendly bacteria and gets rid of the rest.",
+      "h": [
+        [
+          "Too little fibre",
+          "Most adults get only two thirds of what they need."
+        ],
+        [
+          "Holding it in",
+          "Go when you feel it."
+        ],
+        [
+          "Sitting all day",
+          "A daily walk really helps."
+        ]
+      ],
+      "c": [
+        [
+          "30 g of fibre",
+          "Oats, beans, wholemeal bread, fruit with the skin."
+        ],
+        [
+          "Drink enough",
+          "Fibre needs water."
+        ],
+        [
+          "Feet on a low stool",
+          "Knees above hips. Sounds silly, works."
+        ],
+        [
+          "Look before you flush",
+          "It is the cheapest health check there is."
+        ]
+      ],
+      "r": "Bleeding that does not stop, or a lot of blood or big clots.",
+      "y": "Your poo is black or dark red, or you have bloody diarrhoea.",
+      "v": "Your poo changed and stays changed, there is blood, a lump, or you lose weight without trying. Doctors hear this every day.",
+      "src": [
+        "bowel",
+        "fibre",
+        "constip"
+      ],
+      "p": "belly",
+      "ids": [
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          74
+        ],
+        [
+          2,
+          366
+        ],
+        [
+          2,
+          416
+        ]
+      ],
+      "mid": {
+        "x": 0.003051067966316974,
+        "y": 0.09135762049988924,
+        "z": -0.013351968212482883
+      }
+    },
+    "o_appendix": {
+      "g": "o",
+      "n": "Appendix",
+      "l": "Does almost nothing for 30 years. Then ruins your Friday.",
+      "yaw": -6,
+      "z": 0.26,
+      "hide": "Jejunum",
+      "m": "appendix",
+      "s": [
+        [
+          "appendix",
+          "Appendix",
+          "As long as your finger, on the lower right."
+        ],
+        [
+          "!Ascending colon",
+          "Large bowel",
+          "It hangs from its beginning."
+        ],
+        [
+          "!Ureter",
+          "Ureter",
+          "A kidney stone here can feel the same."
+        ]
+      ],
+      "w": "A small dead-end tube. Nobody knows exactly what it is for, and taking it out does no harm.",
+      "h": [
+        [
+          "Something blocks it",
+          "It swells, and it can burst."
+        ],
+        [
+          "Waiting it out",
+          "This is the one you do not wait with."
+        ]
+      ],
+      "c": [
+        [
+          "Know the pattern",
+          "Pain starts around your belly button, then moves to the lower right and stays there."
+        ],
+        [
+          "The cough test",
+          "It gets worse when you cough, walk or press on it."
+        ],
+        [
+          "Do not cover it up",
+          "If the pain keeps growing, get checked first."
+        ]
+      ],
+      "r": "Severe belly pain, or belly pain with confusion, blotchy or very pale skin, or trouble breathing.",
+      "y": "Belly pain that slowly gets worse or moves to the lower right. Today, not tomorrow.",
+      "src": [
+        "append"
+      ],
+      "p": "belly",
+      "ids": [
+        [
+          2,
+          240
+        ],
+        [
+          2,
+          452
+        ]
+      ],
+      "mid": {
+        "x": -0.05380719796042232,
+        "y": 0.09714119563646176,
+        "z": 0.008977286539715457
+      },
+      "at": [
+        -0.05380719796042232,
+        0.9571411956364617
+      ]
+    },
+    "o_bladder": {
+      "g": "o",
+      "n": "Bladder",
+      "l": "It says “now”. You say “after this episode”.",
+      "yaw": -8,
+      "z": 0.3,
+      "at": [
+        0,
+        0.9
+      ],
+      "hide": "Jejunum|Sigmoid colon|Pubic symphysis|Hip bone",
+      "m": "Urinary bladder",
+      "s": [
+        [
+          "Urinary bladder",
+          "Bladder",
+          "Stretches like a balloon."
+        ],
+        [
+          "Ureter",
+          "Ureters",
+          "Bring pee down from the kidneys."
+        ],
+        [
+          "!Sacrum",
+          "Tailbone",
+          "The back wall."
+        ]
+      ],
+      "w": "It stores your pee until you find a toilet. The muscles under it, your pelvic floor, keep the door closed.",
+      "h": [
+        [
+          "Bacteria from the outside",
+          "Women get infections more often, their tube is shorter."
+        ],
+        [
+          "Smoking",
+          "Coughing pushes on the door all day."
+        ],
+        [
+          "Drinking too little",
+          "Strong pee makes it angry."
+        ]
+      ],
+      "c": [
+        [
+          "Pelvic floor, men too",
+          "Squeeze as if you stop pee and gas. Hold 2 seconds, relax, 10 times. Build up to 10 seconds."
+        ],
+        [
+          "Give it a few months",
+          "That is how long it takes to feel the difference."
+        ],
+        [
+          "Drink until your pee is pale yellow",
+          ""
+        ]
+      ],
+      "r": "You cannot pee at all. Or someone with a urine infection is confused or very sleepy.",
+      "y": "It burns when you pee and you have a fever, or you are a man, or over 65.",
+      "v": "It burns or smells and your pee is cloudy, or you leak. It is common and it can be treated.",
+      "vt": "Ask a pharmacist or doctor if",
+      "src": [
+        "uti",
+        "pelvic",
+        "belly"
+      ],
+      "p": "belly",
+      "ids": [
+        [
+          2,
+          451
+        ]
+      ],
+      "mid": {
+        "x": 0.0005289793027461403,
+        "y": -0.005571221390735243,
+        "z": -0.009944380881885687
+      }
+    },
+    "o_nerves": {
+      "g": "o",
+      "n": "Spinal cord and nerves",
+      "l": "The main cable. Everything you feel goes through it.",
+      "yaw": 165,
+      "z": 0.95,
+      "at": [
+        0,
+        1.16
+      ],
+      "hide": "Vertebra|Intervertebral|Atlas|Axis|Sacrum|lobe of|Kidney|Liver|Spleen|Oesophagus|aort|Aort|colon|ventricle|atrium|coronary|interventricular|Jejunum|Duodenum|Pancreas|Gallbladder|vena|ulmonary|artery|Urinary|Ureter|Brachioc|appendix|Suprarenal|Scapula|Coccyx|bronch|Trachea|Stomach",
+      "m": "spinal cord|Spinal dura|Cauda|Sciatic|spinal nerve|plexus|nerve",
+      "s": [
+        [
+          "spinal cord|Spinal dura",
+          "Spinal cord",
+          "As thick as your little finger."
+        ],
+        [
+          "Cauda equina",
+          "Horse tail",
+          "That is really what the name means."
+        ],
+        [
+          "Sciatic nerve",
+          "Sciatic nerve",
+          "The longest and thickest nerve you have."
+        ]
+      ],
+      "w": "It carries orders from your brain and brings back every touch. Pull your hand off a hot pan, and the cord decided it before you did.",
+      "h": [
+        [
+          "Diving into shallow water",
+          "And driving without a seat belt."
+        ],
+        [
+          "A slipped disc",
+          "It can press on a nerve, then pain shoots down your leg or arm."
+        ]
+      ],
+      "c": [
+        [
+          "Strong back, strong belly",
+          "They protect the cable. Look in the Muscles tab."
+        ],
+        [
+          "Move often",
+          "Nerves do not like one position for hours."
+        ],
+        [
+          "Sciatica? Keep walking",
+          "It usually gets better in 4 to 6 weeks."
+        ]
+      ],
+      "r": "Weak or numb in both legs, numb around your genitals or bottom, or you cannot pee or hold it.",
+      "y": "Your hands get clumsy, or your balance got worse since your neck started to hurt.",
+      "v": "Tingling, numbness or shooting pain does not get better after a few weeks.",
+      "src": [
+        "sciat",
+        "neck"
+      ],
+      "p": "back",
+      "ids": [
+        [
+          2,
+          488
+        ],
+        [
+          2,
+          489
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          3,
+          22
+        ],
+        [
+          3,
+          23
+        ],
+        [
+          3,
+          24
+        ],
+        [
+          3,
+          25
+        ],
+        [
+          3,
+          26
+        ],
+        [
+          3,
+          27
+        ],
+        [
+          3,
+          28
+        ],
+        [
+          3,
+          29
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          3,
+          31
+        ],
+        [
+          3,
+          32
+        ],
+        [
+          3,
+          33
+        ],
+        [
+          3,
+          34
+        ],
+        [
+          3,
+          35
+        ],
+        [
+          3,
+          36
+        ],
+        [
+          3,
+          37
+        ],
+        [
+          3,
+          38
+        ],
+        [
+          3,
+          39
+        ],
+        [
+          3,
+          40
+        ],
+        [
+          3,
+          41
+        ],
+        [
+          3,
+          42
+        ],
+        [
+          3,
+          43
+        ],
+        [
+          3,
+          44
+        ],
+        [
+          3,
+          45
+        ],
+        [
+          3,
+          46
+        ],
+        [
+          3,
+          47
+        ],
+        [
+          3,
+          48
+        ],
+        [
+          3,
+          49
+        ],
+        [
+          3,
+          50
+        ],
+        [
+          3,
+          51
+        ],
+        [
+          3,
+          52
+        ],
+        [
+          3,
+          53
+        ],
+        [
+          3,
+          54
+        ],
+        [
+          3,
+          55
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          3,
+          57
+        ],
+        [
+          3,
+          58
+        ],
+        [
+          3,
+          59
+        ],
+        [
+          3,
+          60
+        ],
+        [
+          3,
+          61
+        ],
+        [
+          3,
+          62
+        ],
+        [
+          3,
+          63
+        ],
+        [
+          3,
+          64
+        ],
+        [
+          3,
+          65
+        ],
+        [
+          3,
+          66
+        ],
+        [
+          3,
+          67
+        ],
+        [
+          3,
+          68
+        ],
+        [
+          3,
+          69
+        ],
+        [
+          3,
+          70
+        ],
+        [
+          3,
+          71
+        ],
+        [
+          3,
+          72
+        ],
+        [
+          3,
+          73
+        ],
+        [
+          3,
+          74
+        ],
+        [
+          3,
+          75
+        ],
+        [
+          3,
+          76
+        ],
+        [
+          3,
+          77
+        ],
+        [
+          3,
+          78
+        ],
+        [
+          3,
+          79
+        ],
+        [
+          3,
+          80
+        ],
+        [
+          3,
+          81
+        ],
+        [
+          3,
+          82
+        ],
+        [
+          3,
+          83
+        ],
+        [
+          3,
+          84
+        ],
+        [
+          3,
+          85
+        ],
+        [
+          3,
+          86
+        ],
+        [
+          3,
+          87
+        ],
+        [
+          3,
+          88
+        ],
+        [
+          3,
+          89
+        ],
+        [
+          3,
+          90
+        ],
+        [
+          3,
+          91
+        ],
+        [
+          3,
+          92
+        ],
+        [
+          3,
+          93
+        ],
+        [
+          3,
+          94
+        ],
+        [
+          3,
+          95
+        ],
+        [
+          3,
+          96
+        ],
+        [
+          3,
+          97
+        ],
+        [
+          3,
+          98
+        ],
+        [
+          3,
+          99
+        ],
+        [
+          3,
+          100
+        ],
+        [
+          3,
+          101
+        ],
+        [
+          3,
+          102
+        ],
+        [
+          3,
+          103
+        ],
+        [
+          3,
+          104
+        ],
+        [
+          3,
+          105
+        ],
+        [
+          3,
+          106
+        ],
+        [
+          3,
+          107
+        ],
+        [
+          3,
+          108
+        ],
+        [
+          3,
+          109
+        ],
+        [
+          3,
+          110
+        ],
+        [
+          3,
+          111
+        ],
+        [
+          3,
+          112
+        ],
+        [
+          3,
+          113
+        ],
+        [
+          3,
+          114
+        ],
+        [
+          3,
+          115
+        ],
+        [
+          3,
+          116
+        ],
+        [
+          3,
+          117
+        ],
+        [
+          3,
+          118
+        ],
+        [
+          3,
+          119
+        ],
+        [
+          3,
+          120
+        ],
+        [
+          3,
+          121
+        ],
+        [
+          3,
+          122
+        ],
+        [
+          3,
+          123
+        ],
+        [
+          3,
+          124
+        ],
+        [
+          3,
+          125
+        ],
+        [
+          3,
+          126
+        ],
+        [
+          3,
+          127
+        ],
+        [
+          3,
+          128
+        ],
+        [
+          3,
+          129
+        ],
+        [
+          3,
+          130
+        ],
+        [
+          3,
+          131
+        ],
+        [
+          3,
+          132
+        ],
+        [
+          3,
+          133
+        ],
+        [
+          3,
+          134
+        ],
+        [
+          3,
+          135
+        ],
+        [
+          3,
+          136
+        ],
+        [
+          3,
+          137
+        ],
+        [
+          3,
+          138
+        ],
+        [
+          3,
+          139
+        ],
+        [
+          3,
+          140
+        ],
+        [
+          3,
+          141
+        ],
+        [
+          3,
+          142
+        ],
+        [
+          3,
+          143
+        ],
+        [
+          3,
+          144
+        ],
+        [
+          3,
+          145
+        ],
+        [
+          3,
+          146
+        ],
+        [
+          3,
+          147
+        ],
+        [
+          3,
+          148
+        ],
+        [
+          3,
+          149
+        ],
+        [
+          3,
+          150
+        ],
+        [
+          3,
+          151
+        ],
+        [
+          3,
+          152
+        ],
+        [
+          3,
+          153
+        ],
+        [
+          3,
+          154
+        ],
+        [
+          3,
+          155
+        ],
+        [
+          3,
+          156
+        ],
+        [
+          3,
+          157
+        ],
+        [
+          3,
+          158
+        ]
+      ],
+      "mid": {
+        "x": 0.0615349819716154,
+        "y": 0.2684519067314392,
+        "z": -0.0128140388675583
+      }
+    },
+    "o_bones": {
+      "g": "o",
+      "n": "Bones",
+      "l": "Alive, 206 of them, and they get stronger when you jump.",
+      "yaw": -24,
+      "z": 1.55,
+      "at": [
+        0,
+        0.98
+      ],
+      "show": 1,
+      "hide": "lobe of|Liver|Stomach|Jejunum|colon|Duodenum|Pancreas|Spleen|Kidney|Suprarenal|Ureter|Urinary|Gallbladder|aort|Aort|artery|ventricle|atrium|coronary|vena cava|ulmonary|bronch|Oesophagus|Brachiocephalic|interventricular|appendix|Thyroid gland|Trachea",
+      "m": "Femur|Tibia|Fibula|Patella|Humerus|Radius|Ulna|Hip bone|Scapula|Clavicle|rib|sternum|Vertebra|bone|Sacrum|Mandible|Maxilla|phalanx|Calcaneus|Talus",
+      "s": [
+        [
+          "Femur",
+          "Thigh bone",
+          "The longest and strongest one."
+        ],
+        [
+          "Vertebra L|Vertebra T1[0-2]",
+          "Spine",
+          "Weak bones break here first, sometimes without a fall."
+        ],
+        [
+          "Hip bone",
+          "Hip",
+          "The break everyone is afraid of when they are old."
+        ]
+      ],
+      "w": "They hold you up, protect your organs and make your blood. Your body rebuilds them all the time, so they listen to how you live.",
+      "h": [
+        [
+          "Too little calcium and vitamin D",
+          ""
+        ],
+        [
+          "Smoking and too much alcohol",
+          ""
+        ],
+        [
+          "Menopause and age",
+          "Bones get thinner, and you feel nothing until one breaks."
+        ]
+      ],
+      "c": [
+        [
+          "Load them",
+          "Stairs, jumping, dancing, weights. Swimming alone does not do it."
+        ],
+        [
+          "Calcium from food",
+          "Milk, yoghurt, cheese, green vegetables."
+        ],
+        [
+          "Vitamin D",
+          "Sun in summer, a supplement in winter."
+        ],
+        [
+          "Train your balance",
+          "Stand on one leg while you brush your teeth."
+        ]
+      ],
+      "r": "Severe pain after a fall or an injury.",
+      "y": "The pain after a fall does not get better.",
+      "v": "You are getting shorter, your back is rounding, or you broke a bone after a small fall.",
+      "src": [
+        "osteo"
+      ],
+      "p": "hip",
+      "ids": [
+        [
+          1,
+          92
+        ],
+        [
+          1,
+          93
+        ],
+        [
+          1,
+          94
+        ],
+        [
+          1,
+          95
+        ],
+        [
+          1,
+          96
+        ],
+        [
+          1,
+          97
+        ],
+        [
+          1,
+          320
+        ],
+        [
+          1,
+          321
+        ],
+        [
+          1,
+          375
+        ],
+        [
+          1,
+          376
+        ],
+        [
+          1,
+          377
+        ],
+        [
+          1,
+          378
+        ],
+        [
+          1,
+          387
+        ],
+        [
+          1,
+          388
+        ],
+        [
+          1,
+          389
+        ],
+        [
+          1,
+          390
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          2,
+          42
+        ],
+        [
+          2,
+          43
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          2,
+          50
+        ],
+        [
+          2,
+          51
+        ],
+        [
+          2,
+          52
+        ],
+        [
+          2,
+          53
+        ],
+        [
+          2,
+          54
+        ],
+        [
+          2,
+          55
+        ],
+        [
+          2,
+          56
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          2,
+          58
+        ],
+        [
+          2,
+          59
+        ],
+        [
+          2,
+          60
+        ],
+        [
+          2,
+          61
+        ],
+        [
+          2,
+          62
+        ],
+        [
+          2,
+          63
+        ],
+        [
+          2,
+          64
+        ],
+        [
+          2,
+          65
+        ],
+        [
+          2,
+          66
+        ],
+        [
+          2,
+          67
+        ],
+        [
+          2,
+          68
+        ],
+        [
+          2,
+          70
+        ],
+        [
+          2,
+          71
+        ],
+        [
+          2,
+          75
+        ],
+        [
+          2,
+          76
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          2,
+          78
+        ],
+        [
+          2,
+          79
+        ],
+        [
+          2,
+          80
+        ],
+        [
+          2,
+          81
+        ],
+        [
+          2,
+          82
+        ],
+        [
+          2,
+          83
+        ],
+        [
+          2,
+          84
+        ],
+        [
+          2,
+          85
+        ],
+        [
+          2,
+          86
+        ],
+        [
+          2,
+          87
+        ],
+        [
+          2,
+          88
+        ],
+        [
+          2,
+          89
+        ],
+        [
+          2,
+          90
+        ],
+        [
+          2,
+          91
+        ],
+        [
+          2,
+          92
+        ],
+        [
+          2,
+          93
+        ],
+        [
+          2,
+          94
+        ],
+        [
+          2,
+          96
+        ],
+        [
+          2,
+          97
+        ],
+        [
+          2,
+          98
+        ],
+        [
+          2,
+          99
+        ],
+        [
+          2,
+          100
+        ],
+        [
+          2,
+          105
+        ],
+        [
+          2,
+          106
+        ],
+        [
+          2,
+          107
+        ],
+        [
+          2,
+          108
+        ],
+        [
+          2,
+          109
+        ],
+        [
+          2,
+          110
+        ],
+        [
+          2,
+          111
+        ],
+        [
+          2,
+          112
+        ],
+        [
+          2,
+          113
+        ],
+        [
+          2,
+          114
+        ],
+        [
+          2,
+          115
+        ],
+        [
+          2,
+          116
+        ],
+        [
+          2,
+          117
+        ],
+        [
+          2,
+          118
+        ],
+        [
+          2,
+          119
+        ],
+        [
+          2,
+          120
+        ],
+        [
+          2,
+          121
+        ],
+        [
+          2,
+          122
+        ],
+        [
+          2,
+          123
+        ],
+        [
+          2,
+          124
+        ],
+        [
+          2,
+          125
+        ],
+        [
+          2,
+          126
+        ],
+        [
+          2,
+          127
+        ],
+        [
+          2,
+          128
+        ],
+        [
+          2,
+          129
+        ],
+        [
+          2,
+          133
+        ],
+        [
+          2,
+          134
+        ],
+        [
+          2,
+          135
+        ],
+        [
+          2,
+          136
+        ],
+        [
+          2,
+          137
+        ],
+        [
+          2,
+          138
+        ],
+        [
+          2,
+          139
+        ],
+        [
+          2,
+          142
+        ],
+        [
+          2,
+          143
+        ],
+        [
+          2,
+          154
+        ],
+        [
+          2,
+          155
+        ],
+        [
+          2,
+          184
+        ],
+        [
+          2,
+          185
+        ],
+        [
+          2,
+          186
+        ],
+        [
+          2,
+          187
+        ],
+        [
+          2,
+          222
+        ],
+        [
+          2,
+          223
+        ],
+        [
+          2,
+          226
+        ],
+        [
+          2,
+          227
+        ],
+        [
+          2,
+          228
+        ],
+        [
+          2,
+          229
+        ],
+        [
+          2,
+          230
+        ],
+        [
+          2,
+          231
+        ],
+        [
+          2,
+          243
+        ],
+        [
+          2,
+          244
+        ],
+        [
+          2,
+          248
+        ],
+        [
+          2,
+          249
+        ],
+        [
+          2,
+          250
+        ],
+        [
+          2,
+          251
+        ],
+        [
+          2,
+          252
+        ],
+        [
+          2,
+          253
+        ],
+        [
+          2,
+          254
+        ],
+        [
+          2,
+          255
+        ],
+        [
+          2,
+          256
+        ],
+        [
+          2,
+          257
+        ],
+        [
+          2,
+          258
+        ],
+        [
+          2,
+          259
+        ],
+        [
+          2,
+          260
+        ],
+        [
+          2,
+          261
+        ],
+        [
+          2,
+          262
+        ],
+        [
+          2,
+          263
+        ],
+        [
+          2,
+          266
+        ],
+        [
+          2,
+          267
+        ],
+        [
+          2,
+          269
+        ],
+        [
+          2,
+          270
+        ],
+        [
+          2,
+          271
+        ],
+        [
+          2,
+          272
+        ],
+        [
+          2,
+          273
+        ],
+        [
+          2,
+          282
+        ],
+        [
+          2,
+          283
+        ],
+        [
+          2,
+          286
+        ],
+        [
+          2,
+          287
+        ],
+        [
+          2,
+          288
+        ],
+        [
+          2,
+          289
+        ],
+        [
+          2,
+          290
+        ],
+        [
+          2,
+          293
+        ],
+        [
+          2,
+          294
+        ],
+        [
+          2,
+          300
+        ],
+        [
+          2,
+          310
+        ],
+        [
+          2,
+          311
+        ],
+        [
+          2,
+          312
+        ],
+        [
+          2,
+          314
+        ],
+        [
+          2,
+          315
+        ],
+        [
+          2,
+          319
+        ],
+        [
+          2,
+          328
+        ],
+        [
+          2,
+          329
+        ],
+        [
+          2,
+          330
+        ],
+        [
+          2,
+          331
+        ],
+        [
+          2,
+          332
+        ],
+        [
+          2,
+          333
+        ],
+        [
+          2,
+          334
+        ],
+        [
+          2,
+          335
+        ],
+        [
+          2,
+          336
+        ],
+        [
+          2,
+          337
+        ],
+        [
+          2,
+          338
+        ],
+        [
+          2,
+          339
+        ],
+        [
+          2,
+          340
+        ],
+        [
+          2,
+          341
+        ],
+        [
+          2,
+          342
+        ],
+        [
+          2,
+          343
+        ],
+        [
+          2,
+          344
+        ],
+        [
+          2,
+          345
+        ],
+        [
+          2,
+          346
+        ],
+        [
+          2,
+          347
+        ],
+        [
+          2,
+          348
+        ],
+        [
+          2,
+          355
+        ],
+        [
+          2,
+          356
+        ],
+        [
+          2,
+          357
+        ],
+        [
+          2,
+          358
+        ],
+        [
+          2,
+          359
+        ],
+        [
+          2,
+          360
+        ],
+        [
+          2,
+          361
+        ],
+        [
+          2,
+          362
+        ],
+        [
+          2,
+          363
+        ],
+        [
+          2,
+          364
+        ],
+        [
+          2,
+          365
+        ],
+        [
+          2,
+          367
+        ],
+        [
+          2,
+          368
+        ],
+        [
+          2,
+          392
+        ],
+        [
+          2,
+          393
+        ],
+        [
+          2,
+          394
+        ],
+        [
+          2,
+          395
+        ],
+        [
+          2,
+          398
+        ],
+        [
+          2,
+          399
+        ],
+        [
+          2,
+          402
+        ],
+        [
+          2,
+          403
+        ],
+        [
+          2,
+          404
+        ],
+        [
+          2,
+          405
+        ],
+        [
+          2,
+          406
+        ],
+        [
+          2,
+          407
+        ],
+        [
+          2,
+          410
+        ],
+        [
+          2,
+          411
+        ],
+        [
+          2,
+          421
+        ],
+        [
+          2,
+          422
+        ],
+        [
+          2,
+          423
+        ],
+        [
+          2,
+          424
+        ],
+        [
+          2,
+          427
+        ],
+        [
+          2,
+          428
+        ],
+        [
+          2,
+          429
+        ],
+        [
+          2,
+          430
+        ],
+        [
+          2,
+          431
+        ],
+        [
+          2,
+          432
+        ],
+        [
+          2,
+          433
+        ],
+        [
+          2,
+          434
+        ],
+        [
+          2,
+          435
+        ],
+        [
+          2,
+          436
+        ],
+        [
+          2,
+          453
+        ],
+        [
+          2,
+          454
+        ],
+        [
+          2,
+          455
+        ],
+        [
+          2,
+          456
+        ],
+        [
+          2,
+          457
+        ],
+        [
+          2,
+          458
+        ],
+        [
+          2,
+          459
+        ],
+        [
+          2,
+          460
+        ],
+        [
+          2,
+          461
+        ],
+        [
+          2,
+          462
+        ],
+        [
+          2,
+          463
+        ],
+        [
+          2,
+          464
+        ],
+        [
+          2,
+          465
+        ],
+        [
+          2,
+          466
+        ],
+        [
+          2,
+          467
+        ],
+        [
+          2,
+          468
+        ],
+        [
+          2,
+          469
+        ],
+        [
+          2,
+          470
+        ],
+        [
+          2,
+          471
+        ],
+        [
+          2,
+          472
+        ],
+        [
+          2,
+          473
+        ],
+        [
+          2,
+          474
+        ],
+        [
+          2,
+          479
+        ],
+        [
+          2,
+          480
+        ],
+        [
+          3,
+          65
+        ],
+        [
+          3,
+          66
+        ],
+        [
+          3,
+          150
+        ],
+        [
+          3,
+          151
+        ],
+        [
+          3,
+          154
+        ],
+        [
+          3,
+          155
+        ]
+      ],
+      "mid": {
+        "x": 0.06410145708795133,
+        "y": 0.28104497562450464,
+        "z": -0.006620743328646453
+      }
+    }
+  },
+  "EX": {
+    "101": [
+      "Good morning",
+      "Light bar on your upper back. Push the hips back, chest down, stand up.",
+      "g"
+    ],
+    "103": [
+      "Back extension",
+      "Hips on the pad. Lower with a straight back, come up to a straight line.",
+      "g"
+    ],
+    "104": [
+      "Ball back extension",
+      "Belly on a ball. Lift your chest until your back is straight, no higher.",
+      "h"
+    ],
+    "105": [
+      "Superman",
+      "Face down. Lift arms and legs a little off the floor, hold 3 seconds.",
+      "h"
+    ],
+    "107": [
+      "Dumbbell deadlift",
+      "Push your hips back, keep the weights close to your legs, stand up tall.",
+      "d"
+    ],
+    "109": [
+      "Glute bridge",
+      "On your back, feet flat. Lift your hips and squeeze for 2 seconds at the top.",
+      "h"
+    ],
+    "111": [
+      "Standing leg curl",
+      "Hold a wall. Bend one knee and bring the heel to your bum.",
+      "h"
+    ],
+    "112": [
+      "Cable kickback",
+      "Strap on one ankle. Push the leg back without bending your lower back.",
+      "g"
+    ],
+    "113": [
+      "Side plank",
+      "Forearm on the floor, body in one line. Hold 20 seconds, then lift and lower your hips.",
+      "h"
+    ],
+    "115": [
+      "Lunge",
+      "Big step forward, both knees bend, push back. Front heel stays down.",
+      "d"
+    ],
+    "116": [
+      "Flutter kicks",
+      "Face down, legs straight. Small fast kicks from the hip.",
+      "h"
+    ],
+    "117": [
+      "Lying leg curl",
+      "Face down, heels to your bum, slow on the way back.",
+      "g"
+    ],
+    "118": [
+      "Romanian deadlift",
+      "Knees slightly bent, push your hips back until the back of your thighs pulls, stand up.",
+      "g"
+    ],
+    "119": [
+      "Seated leg curl",
+      "Sit, push the pad down and under you.",
+      "g"
+    ],
+    "120": [
+      "Standing leg curl",
+      "One leg at a time on the machine.",
+      "g"
+    ],
+    "121": [
+      "Walking lunge",
+      "Lunge after lunge across the room.",
+      "d"
+    ],
+    "122": [
+      "Barbell squat",
+      "Bar on your upper back. Knees go the same way as your toes. Use the safety bars.",
+      "g"
+    ],
+    "127": [
+      "Leg press",
+      "Lower until your knees are at 90 degrees. Do not lock them at the top.",
+      "g"
+    ],
+    "129": [
+      "Back lunge",
+      "Step back instead. Easier on the knees.",
+      "d"
+    ],
+    "130": [
+      "Dumbbell squat",
+      "Weights at your sides. Sit down between your heels, chest up, stand.",
+      "d"
+    ],
+    "135": [
+      "Cable leg pull-in",
+      "Strap on one ankle. Pull the leg across in front of the other.",
+      "g"
+    ],
+    "137": [
+      "Step-up",
+      "Whole foot on a bench or stair. Stand up on it with one leg.",
+      "d"
+    ],
+    "142": [
+      "Leg extension",
+      "Straighten your knees, hold a second, lower slowly.",
+      "g"
+    ],
+    "152": [
+      "Wide dumbbell squat",
+      "Feet wide, toes out, one weight between your legs.",
+      "d"
+    ],
+    "155": [
+      "Band squat",
+      "Stand on the band, handles at your shoulders. Squat as if there is a chair behind you.",
+      "h"
+    ],
+    "156": [
+      "Machine, legs out",
+      "Push your knees apart. This trains the side of your bum.",
+      "g"
+    ],
+    "157": [
+      "Machine, legs in",
+      "Squeeze your knees together, open slowly.",
+      "g"
+    ],
+    "160": [
+      "Wide barbell squat",
+      "Wide stance, toes out. Go down only as far as your knees stay over your feet.",
+      "g"
+    ],
+    "162": [
+      "Bench dip",
+      "Hands on a chair behind you. Bend your elbows to 90 degrees, push up. Keep your back close to the chair.",
+      "h"
+    ],
+    "180": [
+      "Lying barbell extension",
+      "Lie down, lower the bar towards your forehead, press it up. Start very light.",
+      "g"
+    ],
+    "188": [
+      "Close push-up",
+      "Hands under your chest, elbows brush your sides.",
+      "h"
+    ],
+    "192": [
+      "Seated kickback",
+      "Sit and bend forward, both arms at once. Only your forearms move.",
+      "d"
+    ],
+    "199": [
+      "Overhead cable extension",
+      "Hand behind your head, cable from below. Straighten your arm up.",
+      "g"
+    ],
+    "202": [
+      "Towel extension",
+      "A friend holds the towel behind your head. Straighten your arms while they resist.",
+      "h"
+    ],
+    "204": [
+      "Kickback",
+      "Bend over, upper arm level with your back. Straighten the elbow and squeeze.",
+      "d"
+    ],
+    "206": [
+      "Rope pushdown",
+      "Elbows locked at your sides. Push down and pull the rope apart at the end.",
+      "g"
+    ],
+    "208": [
+      "Side bend on a ball",
+      "Side on a ball, feet against a wall. Lift your upper body sideways.",
+      "h"
+    ],
+    "211": [
+      "Barbell curl",
+      "Stand still. If your back swings, the bar is too heavy.",
+      "g"
+    ],
+    "220": [
+      "Concentration curl",
+      "Sit, elbow against your inner thigh. One arm at a time, no cheating possible.",
+      "d"
+    ],
+    "224": [
+      "Dumbbell curl",
+      "Elbows stay at your sides. Curl up, turn the palms to you, lower slowly.",
+      "d"
+    ],
+    "227": [
+      "Hammer curl",
+      "Same curl with palms facing each other. Thicker upper arm and forearm.",
+      "d"
+    ],
+    "239": [
+      "Preacher curl",
+      "Arms rest on the pad. Do not drop the weight at the bottom.",
+      "g"
+    ],
+    "241": [
+      "Plate curl",
+      "Hold a weight plate by its edges and curl it. Your grip does the work.",
+      "g"
+    ],
+    "251": [
+      "Zottman curl",
+      "Curl up with palms up, turn your hands, lower with palms down.",
+      "d"
+    ],
+    "257": [
+      "Reverse curl",
+      "Palms face down. It feels twice as heavy, and that is normal.",
+      "d"
+    ],
+    "261": [
+      "Band curl",
+      "Stand on the band and curl one arm after the other.",
+      "h"
+    ],
+    "270": [
+      "Ankle circles",
+      "Lift one foot, draw slow circles both ways.",
+      "h"
+    ],
+    "274": [
+      "Band calf raise",
+      "Stand on the band, go up on your toes, hold 2 seconds.",
+      "h"
+    ],
+    "275": [
+      "Donkey calf raise",
+      "Lean on a table. Up on your toes as high as you can, heels down slowly.",
+      "h"
+    ],
+    "276": [
+      "Seated calf raise",
+      "Toes on a step, weight on your knee. Trains the deep calf muscle.",
+      "d"
+    ],
+    "280": [
+      "Toe lifts",
+      "Heels on a step or the floor, lift your toes as high as you can. Works without the machine too.",
+      "g"
+    ],
+    "284": [
+      "Bicycle",
+      "Elbow to the opposite knee, switch sides slowly. Slow is what makes it hard.",
+      "h"
+    ],
+    "286": [
+      "Bar rollout",
+      "From your knees, roll the bar forward and pull it back. Hard one. Start with a short roll.",
+      "g"
+    ],
+    "287": [
+      "Hip raise",
+      "On your back, knees bent. Roll your hips off the floor towards your chest.",
+      "h"
+    ],
+    "289": [
+      "Cross crunch",
+      "Lift one shoulder towards the opposite knee.",
+      "h"
+    ],
+    "291": [
+      "Crunch",
+      "Lift only your shoulder blades. Hands beside your head, never pull on your neck.",
+      "h"
+    ],
+    "293": [
+      "Decline twist crunch",
+      "Feet hooked, come up and turn to one side.",
+      "g"
+    ],
+    "294": [
+      "Dumbbell side bend",
+      "One weight in one hand. Bend towards it, come back up.",
+      "d"
+    ],
+    "296": [
+      "Ball pull-in",
+      "Hands on the floor, shins on a ball. Pull your knees to your chest.",
+      "h"
+    ],
+    "077": [
+      "Push-up",
+      "Body straight like a plank. Lower until your chest almost touches the floor, push back up.",
+      "h"
+    ],
+    "075": [
+      "Feet-up push-up",
+      "Feet on a chair or bench. Same push-up, and the top of your chest does more of it.",
+      "h"
+    ],
+    "055": [
+      "Dumbbell bench press",
+      "Lie down, dumbbells beside your chest. Press them up, lower for two slow counts.",
+      "d"
+    ],
+    "080": [
+      "Incline dumbbell press",
+      "Bench set to about 30 degrees. Press up and slightly in. Hits the upper chest.",
+      "d"
+    ],
+    "056": [
+      "Dumbbell fly",
+      "Elbows a little bent and locked there. Open wide like a hug, then close it.",
+      "d"
+    ],
+    "042": [
+      "Bench press",
+      "Feet on the floor, shoulder blades squeezed. Bar to mid chest, press up. Have someone watch you.",
+      "g"
+    ],
+    "048": [
+      "Cable crossover",
+      "Lean in a little. Pull both handles down and across until your hands meet.",
+      "g"
+    ],
+    "054": [
+      "Dips",
+      "Lean forward, lower until your elbows are at 90 degrees, press up. Skip it if your shoulders complain.",
+      "g"
+    ],
+    "018": [
+      "Side raise",
+      "Lift both arms out to the side, up to shoulder height. Go light, no swinging.",
+      "d"
+    ],
+    "033": [
+      "Front raise",
+      "Lift the weights in front of you to shoulder height, lower slowly.",
+      "d"
+    ],
+    "032": [
+      "Rear raise",
+      "Bend over, rest your head on a bench. Lift the weights out like wings.",
+      "d"
+    ],
+    "037": [
+      "Lying rear raise",
+      "Face down on a bench. Lift one straight arm out to the side and lower it slowly.",
+      "d"
+    ],
+    "020": [
+      "Band pull-out",
+      "Band at chest height. Pull your straight arm out and back until it is level with your body.",
+      "h"
+    ],
+    "019": [
+      "Ball circles on a wall",
+      "Press a ball into the wall with a straight arm and draw small circles.",
+      "h"
+    ],
+    "035": [
+      "Seated cable rear raise",
+      "Cables down low, sit and lean forward. Lift your arms out to the side.",
+      "g"
+    ],
+    "034": [
+      "Cable turn-in",
+      "Elbow glued to your side, bent 90 degrees. Turn the forearm in towards your belly.",
+      "g"
+    ],
+    "005": [
+      "Dumbbell shrug",
+      "Lift your shoulders straight up to your ears, hold a second, let them down.",
+      "d"
+    ],
+    "030": [
+      "Barbell shrug",
+      "The same shrug with a bar. Never roll your shoulders.",
+      "g"
+    ],
+    "028": [
+      "Wide barbell row",
+      "Bend over with a flat back, wide grip. Pull the bar to your chest, elbows out.",
+      "g"
+    ],
+    "001": [
+      "Neck press, front and back",
+      "Hands on your head. Press the head into them, do not let it move. Hold 5 seconds.",
+      "h"
+    ],
+    "002": [
+      "Neck press, sideways",
+      "One hand on the side of your head. Press against it, no movement. Hold 5 seconds.",
+      "h"
+    ],
+    "087": [
+      "Pull-up",
+      "Hang with straight arms, pull until your chin passes the bar. Too hard? Step off a chair and only lower yourself.",
+      "g"
+    ],
+    "086": [
+      "Body row",
+      "Lie under a low bar, body straight. Pull your chest to the bar.",
+      "g"
+    ],
+    "025": [
+      "Seated cable row",
+      "Sit tall. Pull the handle to your belly and squeeze your shoulder blades.",
+      "g"
+    ],
+    "098": [
+      "Lat pulldown",
+      "Wide grip. Pull the bar down to the top of your chest, never behind your neck.",
+      "g"
+    ],
+    "095": [
+      "Underhand pulldown",
+      "Palms facing you. Pull to the chest, elbows down along your sides.",
+      "g"
+    ],
+    "092": [
+      "Straight-arm pushdown",
+      "Arms almost straight the whole time. Push the bar from your eyes to your thighs.",
+      "g"
+    ],
+    "026": [
+      "Underhand barbell row",
+      "Flat back, palms forward. Pull the bar to your belly.",
+      "g"
+    ],
+    "021": [
+      "Leg raise",
+      "Legs up, then lower them slowly. Stop where your lower back starts to lift.",
+      "h"
+    ],
+    "027": [
+      "Belly draw-in",
+      "On all fours. Pull your belly button to your spine, hold 5 seconds, keep breathing.",
+      "h"
+    ],
+    "099": [
+      "Deadlift",
+      "Flat back, bar against your shins. Push the floor away. Learn it light, ideally with a coach.",
+      "g"
+    ]
+  },
+  "PAIN": {
+    "neck": {
+      "w": "Usually a muscle that got tired or strained from one position. Most new neck pain settles within a few weeks.",
+      "d": [
+        [
+          "Move it every hour",
+          "Small, slow turns. Do not wear a collar."
+        ],
+        [
+          "Warm or cold",
+          "Whatever feels better, wrapped in a towel."
+        ],
+        [
+          "Phone up, not head down",
+          "Bring the screen to your eyes."
+        ]
+      ],
+      "e": [
+        [
+          "Small nod",
+          "Sit tall, shoulders back. Nod your chin down, only the head moves. Hold, relax."
+        ],
+        [
+          "Ear to shoulder",
+          "Slowly to the right, then to the left. The shoulder stays down."
+        ],
+        [
+          "Shoulder blade squeeze",
+          "Pull them back and down, hold 5 seconds."
+        ]
+      ],
+      "k": [
+        [
+          "Screen at eye level",
+          "A stack of books is enough."
+        ],
+        [
+          "Get up every half an hour",
+          ""
+        ],
+        [
+          "One pillow",
+          "High pillows bend your neck all night."
+        ]
+      ],
+      "r": "It started after a serious accident, or you suddenly cannot move your arms or legs.",
+      "y": "Clumsy hands, weakness or numbness that gets worse, trouble with balance, or a severe headache with it.",
+      "v": "It hurts for weeks and does not get better, or you also feel ill.",
+      "src": [
+        "neck",
+        "cneck"
+      ],
+      "t": [
+        "m_neck",
+        "m_traps"
+      ]
+    },
+    "head": {
+      "w": "Most headaches come from tight muscles, little sleep, dehydration or too much screen. They pass on their own.",
+      "d": [
+        [
+          "Drink water",
+          ""
+        ],
+        [
+          "Lie down in a dark, quiet room",
+          "Especially if light and noise hurt."
+        ],
+        [
+          "Loosen up",
+          "Relax your jaw, drop your shoulders."
+        ],
+        [
+          "One painkiller, on time",
+          "Paracetamol or ibuprofen, if they are safe for you. Many days in a row can cause headaches themselves."
+        ]
+      ],
+      "e": [
+        [
+          "Temple massage",
+          "Small circles for one minute, teeth apart."
+        ],
+        [
+          "Neck stretch",
+          "Ear to shoulder, 20 seconds each side."
+        ],
+        [
+          "Eye break",
+          "20 seconds looking far away."
+        ]
+      ],
+      "k": [
+        [
+          "Regular sleep and meals",
+          ""
+        ],
+        [
+          "Less alcohol",
+          ""
+        ],
+        [
+          "Write it down",
+          "When, what you ate, how you slept. The pattern shows up fast."
+        ]
+      ],
+      "r": "It is sudden and extremely painful, or comes with a seizure, a weak or numb face or body, confusion, vision loss, a stiff neck with fever, or after a hit to the head.",
+      "y": "Vision or eye problems, vomiting, worse when you cough or bend, or a sore scalp and jaw pain when you eat.",
+      "v": "You get them regularly, or they get worse.",
+      "src": [
+        "head"
+      ],
+      "t": [
+        "o_brain",
+        "m_neck"
+      ]
+    },
+    "jaw": {
+      "w": "You probably clench or grind your teeth, often at night. The muscle and the small joint in front of your ear get sore.",
+      "d": [
+        [
+          "Soft food",
+          "Pasta, omelettes, soup."
+        ],
+        [
+          "Ice or heat",
+          "In a towel, whichever feels better."
+        ],
+        [
+          "Teeth apart",
+          "Lips closed, teeth not touching. All day."
+        ]
+      ],
+      "e": [
+        [
+          "Massage",
+          "Two fingers on the hard muscle at your cheek, slow circles."
+        ],
+        [
+          "Small opening",
+          "Tongue on the roof of your mouth, open a little, close."
+        ]
+      ],
+      "k": [
+        [
+          "No gum, no pen caps, no nails",
+          ""
+        ],
+        [
+          "Do not yawn wide",
+          "Put a fist under your chin."
+        ],
+        [
+          "Ask your dentist about a night guard",
+          ""
+        ]
+      ],
+      "y": "You cannot eat or drink, your jaw locks, or the side of your head or scalp is tender.",
+      "v": "It clicks and hurts, or it does not get better at home.",
+      "src": [
+        "jaw"
+      ],
+      "t": [
+        "o_teeth"
+      ]
+    },
+    "shoulder": {
+      "w": "Often one of the four small muscles around the joint is irritated. It takes time, but it usually gets better with movement.",
+      "d": [
+        [
+          "Keep it moving",
+          "Gently. Resting it completely makes it stiff."
+        ],
+        [
+          "Ice or heat",
+          "Up to 20 minutes, in a towel."
+        ],
+        [
+          "Sleep with a pillow",
+          "Under the sore arm."
+        ]
+      ],
+      "e": [
+        [
+          "Hands up together",
+          "Clasp your hands, let the good arm lift the sore one over your head."
+        ],
+        [
+          "Climb the wall",
+          "Walk your fingers up a wall and down again."
+        ],
+        [
+          "Turn out",
+          "Elbow at your side, bent. Turn the forearm out with a stick in both hands."
+        ],
+        [
+          "Side-lying turn",
+          "Lie on your good side, towel under the elbow, lift a light weight."
+        ]
+      ],
+      "k": [
+        [
+          "Do the moves for 6 to 8 weeks",
+          "Even when it feels better."
+        ],
+        [
+          "Train the back of your shoulder",
+          ""
+        ],
+        [
+          "No heavy weights over your head for now",
+          ""
+        ]
+      ],
+      "r": "The shoulder pain comes with chest pain, sweating or trouble breathing.",
+      "y": "You cannot move your arm, it changed shape, it is numb, hot or cold, or it started after a fall.",
+      "v": "It gets worse, or it is no better after 2 weeks.",
+      "src": [
+        "shoulder",
+        "cshoulder"
+      ],
+      "t": [
+        "m_shoulders",
+        "m_traps"
+      ]
+    },
+    "chest": {
+      "w": "Most chest pain is not a heart attack. It can be a muscle, heartburn, or a panic attack. You cannot tell from a website, so check the red box first.",
+      "d": [
+        [
+          "Pain right now?",
+          "Read the red box above. If one thing fits, call."
+        ],
+        [
+          "Hurts when you press or move",
+          "Often a muscle or a rib. Rest it for a few days."
+        ],
+        [
+          "Burns after food",
+          "Often heartburn. Look at the food pipe."
+        ]
+      ],
+      "e": [],
+      "k": [
+        [
+          "150 minutes of movement a week",
+          ""
+        ],
+        [
+          "Know your blood pressure",
+          ""
+        ],
+        [
+          "Stop smoking",
+          ""
+        ]
+      ],
+      "v": "The pain comes and goes, or went away and still worries you.",
+      "src": [
+        "chest",
+        "hattack"
+      ],
+      "t": [
+        "o_heart",
+        "o_gullet",
+        "m_chest"
+      ]
+    },
+    "upback": {
+      "w": "The muscles between your shoulder blades were stretched over a desk for hours. They are tired, and usually nothing is broken.",
+      "d": [
+        [
+          "Stand up",
+          "Ten minutes of walking."
+        ],
+        [
+          "Heat",
+          "A warm pack in a towel for 20 minutes."
+        ],
+        [
+          "Tennis ball",
+          "Between you and the wall, roll slowly."
+        ]
+      ],
+      "e": [
+        [
+          "Shoulder blade squeeze",
+          "Hold 5 seconds, 10 times."
+        ],
+        [
+          "Open the book",
+          "Lie on your side, knees bent, open the top arm to the other side."
+        ],
+        [
+          "Hug yourself",
+          "Round your upper back and breathe in."
+        ]
+      ],
+      "k": [
+        [
+          "Screen higher, chair closer",
+          ""
+        ],
+        [
+          "Two pulls for every push",
+          "Rows and pull-downs."
+        ],
+        [
+          "Change your position often",
+          "The next position is the best one."
+        ]
+      ],
+      "r": "It came suddenly with chest pain, or you struggle to breathe.",
+      "y": "You have a fever or feel ill, or it started after an accident.",
+      "v": "It does not go away in a few weeks, it is worse at night, or you lose weight without trying. Pain that stays between the shoulders should be checked.",
+      "src": [
+        "back",
+        "lung"
+      ],
+      "t": [
+        "m_traps",
+        "m_lats"
+      ]
+    },
+    "belly": {
+      "w": "Mostly gas, food, constipation or a bug, and it goes away in a day or two. Where it hurts is a clue.",
+      "d": [
+        [
+          "Drink in small sips",
+          ""
+        ],
+        [
+          "Warmth",
+          "A warm bottle in a towel on your belly."
+        ],
+        [
+          "Easy food",
+          "Rice, toast, bananas, when you feel like it."
+        ],
+        [
+          "Watch where it goes",
+          "Pain that moves to the lower right needs a doctor today."
+        ]
+      ],
+      "e": [
+        [
+          "Walk for 10 minutes",
+          "It gets gas moving."
+        ],
+        [
+          "Knees to chest",
+          "On your back, hug them, breathe."
+        ]
+      ],
+      "k": [
+        [
+          "Eat slower",
+          ""
+        ],
+        [
+          "30 g of fibre a day",
+          "Add it slowly."
+        ],
+        [
+          "Wash your hands",
+          "Half of all stomach bugs end there."
+        ]
+      ],
+      "r": "It is sudden and severe, you vomit blood or something like ground coffee, your poo is black and sticky, you cannot pee, poo or fart, or you struggle to breathe.",
+      "y": "It suddenly gets much worse, you are pregnant, there is blood in your poo, or vomiting or diarrhoea lasts for days.",
+      "v": "Pain or bloating keeps coming back, or you feel a lump.",
+      "src": [
+        "belly",
+        "append"
+      ],
+      "t": [
+        "o_stomach",
+        "o_appendix",
+        "o_largebowel"
+      ]
+    },
+    "elbow": {
+      "w": "The tendons that lift your wrist got overloaded. Mouse, tools, a weekend of painting. It is slow to heal, but it heals.",
+      "d": [
+        [
+          "Stop what makes it worse",
+          "For a while, or do less of it."
+        ],
+        [
+          "Cold or warm pack",
+          "20 minutes, every 2 to 3 hours."
+        ],
+        [
+          "Gel",
+          "An anti-inflammatory gel on the sore spot, if it is safe for you."
+        ]
+      ],
+      "e": [
+        [
+          "Wrist down stretch",
+          "Arm straight, bend the wrist down with the other hand, 20 seconds."
+        ],
+        [
+          "Wrist lift",
+          "Forearm on a table, palm down, light weight. Lift, lower slowly."
+        ],
+        [
+          "Hammer turn",
+          "Hold a hammer, turn your palm up and down."
+        ]
+      ],
+      "k": [
+        [
+          "Change your mouse hand sometimes",
+          ""
+        ],
+        [
+          "Lift with palms up",
+          ""
+        ],
+        [
+          "Stronger forearms",
+          "Slowly, once the pain is gone."
+        ]
+      ],
+      "y": "The elbow is hot, swollen or changed shape, or you cannot move it after a fall.",
+      "v": "It still hurts after 2 weeks of rest and care.",
+      "src": [
+        "elbow",
+        "celbow"
+      ],
+      "t": [
+        "m_forearms"
+      ]
+    },
+    "wrist": {
+      "w": "Tingling in the thumb and first fingers means the nerve in your wrist is squeezed. A dull ache after typing is usually just overuse.",
+      "d": [
+        [
+          "Rest it from typing",
+          ""
+        ],
+        [
+          "Ice",
+          "20 minutes in a towel, every 2 to 3 hours."
+        ],
+        [
+          "Splint at night",
+          "Keeps the wrist straight. It can take up to 6 weeks to help."
+        ],
+        [
+          "Take off your rings",
+          "If the hand is swollen."
+        ]
+      ],
+      "e": [
+        [
+          "Wrist bends",
+          "Slowly up and down, 10 times."
+        ],
+        [
+          "Fist and fan",
+          "Make a fist, then spread your fingers wide."
+        ],
+        [
+          "Thumb touch",
+          "Touch every fingertip with your thumb."
+        ]
+      ],
+      "k": [
+        [
+          "Straight wrists when you type",
+          ""
+        ],
+        [
+          "Phone in both hands",
+          ""
+        ],
+        [
+          "Short breaks",
+          "Every half an hour."
+        ]
+      ],
+      "r": "The bone sticks out, or your hand is numb, blue or cold after an injury.",
+      "y": "You heard a snap, cannot move it or hold things, it changed shape, or you have a fever with it.",
+      "v": "No better after 2 weeks, or the tingling stays.",
+      "src": [
+        "wrist",
+        "carpal"
+      ],
+      "t": [
+        "m_forearms"
+      ]
+    },
+    "hip": {
+      "w": "Muscles and tendons around the hip get tight from sitting and sore from sudden sport. In older age it can be worn cartilage.",
+      "d": [
+        [
+          "Keep walking",
+          "Shorter, slower."
+        ],
+        [
+          "Ice",
+          "20 minutes in a towel, every 2 to 3 hours."
+        ],
+        [
+          "Soft shoes",
+          "With a thick sole."
+        ]
+      ],
+      "e": [
+        [
+          "Bridge",
+          "On your back, lift your hips, 10 times."
+        ],
+        [
+          "Figure four",
+          "Ankle on the other knee, pull the leg to you."
+        ],
+        [
+          "Kneeling hip stretch",
+          "Hips forward, 30 seconds each side."
+        ]
+      ],
+      "k": [
+        [
+          "Stand up every half an hour",
+          ""
+        ],
+        [
+          "Strong glutes",
+          "Twice a week."
+        ],
+        [
+          "Lose extra weight if you have some",
+          "Every kilo counts for the joint."
+        ]
+      ],
+      "r": "Severe pain after a fall, you cannot stand on the leg, or it is numb after an injury.",
+      "y": "Sudden severe pain without an injury, a hot swollen hip, or hip pain with fever.",
+      "v": "It stops your day or your sleep, lasts over 2 weeks, or your hip is stiff for more than 30 minutes every morning.",
+      "src": [
+        "hip"
+      ],
+      "t": [
+        "m_glutes",
+        "m_hipflex"
+      ]
+    },
+    "thigh": {
+      "w": "Usually a pulled muscle. A small one heals in days, a big one needs weeks.",
+      "d": [
+        [
+          "Stop and rest",
+          "For the first 2 to 3 days."
+        ],
+        [
+          "Ice",
+          "20 minutes in a towel, every 2 to 3 hours."
+        ],
+        [
+          "Bandage and leg up",
+          ""
+        ],
+        [
+          "No heat, no massage, no alcohol",
+          "For the first days."
+        ]
+      ],
+      "e": [
+        [
+          "Gentle bends",
+          "After a few days, bend and straighten the knee without pain."
+        ],
+        [
+          "Bridge",
+          "When walking feels normal again."
+        ],
+        [
+          "Light stretch",
+          "Never into pain."
+        ]
+      ],
+      "k": [
+        [
+          "Warm up before you sprint",
+          ""
+        ],
+        [
+          "Train the back of the leg",
+          "Not only the front."
+        ],
+        [
+          "Come back slowly",
+          "Too early is how it tears again."
+        ]
+      ],
+      "r": "You heard a crack, or the leg is numb, cold or a strange shape.",
+      "y": "It hurts to stand or walk, there is a lot of swelling or bruising, or one leg is swollen and throbbing without an injury.",
+      "v": "It does not get better at home.",
+      "src": [
+        "ham",
+        "strain",
+        "dvt"
+      ],
+      "t": [
+        "m_hams",
+        "m_quads",
+        "m_adductors"
+      ]
+    },
+    "knee": {
+      "w": "Overuse, a twist, or cartilage that got older. Painless clicking is normal.",
+      "d": [
+        [
+          "Take the load off",
+          "No long standing, no deep squats today."
+        ],
+        [
+          "Ice",
+          "20 minutes in a towel, every 2 to 3 hours."
+        ],
+        [
+          "Painkillers",
+          "Paracetamol or ibuprofen gel, if they are safe for you."
+        ]
+      ],
+      "e": [
+        [
+          "Straight leg lift",
+          "On your back, lift one straight leg 10 to 15 cm and hold."
+        ],
+        [
+          "Sit to stand",
+          "From a chair, slowly, without hands."
+        ],
+        [
+          "Step up",
+          "One low step, the knee stays behind your toes."
+        ],
+        [
+          "Hamstring stretch",
+          "Sit, straighten one leg, back straight."
+        ]
+      ],
+      "k": [
+        [
+          "Strong thighs",
+          "The best knee protection there is."
+        ],
+        [
+          "Lose extra weight if you have some",
+          ""
+        ],
+        [
+          "New running shoes in time",
+          ""
+        ]
+      ],
+      "r": "You heard a crack, or the knee has changed shape after an injury.",
+      "y": "You cannot stand on it, it locks or gives way, it is very swollen, or it is hot and you have a fever.",
+      "v": "It does not get better within a few weeks.",
+      "src": [
+        "knee",
+        "cknee"
+      ],
+      "t": [
+        "m_quads",
+        "m_hams"
+      ]
+    },
+    "calf": {
+      "w": "A cramp is a muscle that will not let go. A sore shin after running is usually shin splints from too much, too soon.",
+      "d": [
+        [
+          "Cramp now",
+          "Pull your toes to you and hold. Then rub the muscle."
+        ],
+        [
+          "Sore shin",
+          "Rest from running, ice for 20 minutes in a towel."
+        ],
+        [
+          "Swap the sport",
+          "Bike or swimming until it calms down."
+        ]
+      ],
+      "e": [
+        [
+          "Wall stretch",
+          "Hands on the wall, heel down. Hold, repeat for 5 minutes, 3 times a day."
+        ],
+        [
+          "Heel raises",
+          "Slowly up and down, when it no longer hurts."
+        ],
+        [
+          "Ankle circles",
+          "Both ways."
+        ]
+      ],
+      "k": [
+        [
+          "Stretch before bed",
+          "It can mean fewer night cramps."
+        ],
+        [
+          "Run on softer ground",
+          ""
+        ],
+        [
+          "Add distance slowly",
+          ""
+        ]
+      ],
+      "r": "Your leg is swollen and painful and you have chest pain or trouble breathing.",
+      "y": "One calf is swollen, throbbing, warm or changed colour. It can be a blood clot.",
+      "v": "Cramps wake you up often, last over 10 minutes, or your shin does not get better.",
+      "src": [
+        "cramp",
+        "shin",
+        "dvt"
+      ],
+      "t": [
+        "m_calves",
+        "m_shins"
+      ]
+    },
+    "foot": {
+      "w": "Sharp pain in the heel with the first steps of the day is usually plantar fasciitis. After a twist it is usually a sprain.",
+      "d": [
+        [
+          "Rest and raise it",
+          ""
+        ],
+        [
+          "Ice",
+          "20 minutes in a towel, every 2 to 3 hours."
+        ],
+        [
+          "Good shoes, also at home",
+          "No flip-flops, no bare feet on hard floors."
+        ],
+        [
+          "Soft insoles or heel pads",
+          ""
+        ]
+      ],
+      "e": [
+        [
+          "Ball roll",
+          "Tennis ball under the arch, heel to toes, 2 minutes."
+        ],
+        [
+          "Towel stretch",
+          "Sit, towel around the front of your foot, pull to you."
+        ],
+        [
+          "Wall stretch",
+          "Heel down, 20 seconds, both legs."
+        ],
+        [
+          "Toe curls",
+          "Bend and relax your toes."
+        ]
+      ],
+      "k": [
+        [
+          "Stretch your calves",
+          "Tight calves pull on the heel."
+        ],
+        [
+          "Lose extra weight if you have some",
+          ""
+        ],
+        [
+          "Change old shoes",
+          ""
+        ]
+      ],
+      "r": "You heard a crack, the foot points the wrong way, or it is numb, blue or cold.",
+      "y": "You cannot walk or stand on your toes, or the ankle changed shape.",
+      "v": "No better after 2 weeks, tingling, or you have diabetes and your foot hurts.",
+      "src": [
+        "heel",
+        "ankle",
+        "strain",
+        "cfoot"
+      ],
+      "t": [
+        "m_calves"
+      ]
+    }
+  },
+  "SRC": {
+    "flex": [
+      "NHS, strength and flexibility",
+      "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/"
+    ],
+    "adult": [
+      "NHS, activity for adults",
+      "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+    ],
+    "strength": [
+      "NHS, strength exercises",
+      "https://www.nhs.uk/live-well/exercise/strength-exercises/"
+    ],
+    "head": [
+      "NHS, headaches",
+      "https://www.nhs.uk/symptoms/headaches/"
+    ],
+    "concuss": [
+      "NHS, head injury",
+      "https://www.nhs.uk/conditions/head-injury-and-concussion/"
+    ],
+    "stroke": [
+      "NHS, stroke",
+      "https://www.nhs.uk/conditions/stroke/symptoms/"
+    ],
+    "sleep": [
+      "NHS, insomnia",
+      "https://www.nhs.uk/conditions/insomnia/"
+    ],
+    "vision": [
+      "NHS, vision loss",
+      "https://www.nhs.uk/conditions/vision-loss/"
+    ],
+    "nei": [
+      "US National Eye Institute",
+      "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/keep-your-eyes-healthy"
+    ],
+    "teeth": [
+      "NHS, clean teeth",
+      "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+    ],
+    "gum": [
+      "NHS, gum disease",
+      "https://www.nhs.uk/conditions/gum-disease/"
+    ],
+    "tonsil": [
+      "NHS, tonsillitis",
+      "https://www.nhs.uk/conditions/tonsillitis/"
+    ],
+    "thyr": [
+      "NHS, underactive thyroid",
+      "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/"
+    ],
+    "thyro": [
+      "NHS, overactive thyroid",
+      "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/"
+    ],
+    "chest": [
+      "NHS, chest pain",
+      "https://www.nhs.uk/symptoms/chest-pain/"
+    ],
+    "hattack": [
+      "NHS, heart attack",
+      "https://www.nhs.uk/conditions/heart-attack/"
+    ],
+    "chd": [
+      "NHS, heart disease",
+      "https://www.nhs.uk/conditions/coronary-heart-disease/"
+    ],
+    "bp": [
+      "NHS, blood pressure",
+      "https://www.nhs.uk/conditions/high-blood-pressure/"
+    ],
+    "salt": [
+      "NHS, salt",
+      "https://www.nhs.uk/live-well/eat-well/food-types/salt-in-your-diet/"
+    ],
+    "dvt": [
+      "NHS, blood clots in the leg",
+      "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+    ],
+    "copd": [
+      "NHS, COPD",
+      "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
+    ],
+    "lung": [
+      "NHS, lung cancer signs",
+      "https://www.nhs.uk/conditions/lung-cancer/symptoms/"
+    ],
+    "hicc": [
+      "NHS, hiccups",
+      "https://www.nhs.uk/symptoms/hiccups/"
+    ],
+    "burn": [
+      "NHS, heartburn",
+      "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+    ],
+    "indig": [
+      "NHS, indigestion",
+      "https://www.nhs.uk/conditions/indigestion/"
+    ],
+    "ulcer": [
+      "NHS, stomach ulcer",
+      "https://www.nhs.uk/conditions/stomach-ulcer/"
+    ],
+    "belly": [
+      "NHS, stomach ache",
+      "https://www.nhs.uk/symptoms/stomach-ache/"
+    ],
+    "liver": [
+      "NHS, liver disease",
+      "https://www.nhs.uk/conditions/liver-disease/"
+    ],
+    "alc": [
+      "NHS, alcohol units",
+      "https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/"
+    ],
+    "gall": [
+      "NHS, gallstones",
+      "https://www.nhs.uk/conditions/gallstones/"
+    ],
+    "pancr": [
+      "NHS, acute pancreatitis",
+      "https://www.nhs.uk/conditions/acute-pancreatitis/"
+    ],
+    "t2": [
+      "NHS, type 2 diabetes",
+      "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/"
+    ],
+    "spleen": [
+      "NHS, spleen",
+      "https://www.nhs.uk/tests-and-treatments/spleen-problems-and-spleen-removal/"
+    ],
+    "ckd": [
+      "NHS, kidney disease",
+      "https://www.nhs.uk/conditions/kidney-disease/"
+    ],
+    "stone": [
+      "NHS, kidney stones",
+      "https://www.nhs.uk/conditions/kidney-stones/"
+    ],
+    "water": [
+      "NHS, water",
+      "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/"
+    ],
+    "addis": [
+      "NHS, Addison’s disease",
+      "https://www.nhs.uk/conditions/addisons-disease/"
+    ],
+    "coel": [
+      "NHS, coeliac disease",
+      "https://www.nhs.uk/conditions/coeliac-disease/"
+    ],
+    "fibre": [
+      "NHS, fibre",
+      "https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/"
+    ],
+    "constip": [
+      "NHS, constipation",
+      "https://www.nhs.uk/conditions/constipation/"
+    ],
+    "bowel": [
+      "NHS, bowel cancer signs",
+      "https://www.nhs.uk/conditions/bowel-cancer/symptoms/"
+    ],
+    "append": [
+      "NHS, appendicitis",
+      "https://www.nhs.uk/conditions/appendicitis/"
+    ],
+    "uti": [
+      "NHS, urine infections",
+      "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+    ],
+    "pelvic": [
+      "NHS, stop leaks",
+      "https://www.nhs.uk/conditions/urinary-incontinence/10-ways-to-stop-leaks/"
+    ],
+    "osteo": [
+      "NHS, osteoporosis",
+      "https://www.nhs.uk/conditions/osteoporosis/"
+    ],
+    "sciat": [
+      "NHS, sciatica",
+      "https://www.nhs.uk/conditions/sciatica/"
+    ],
+    "back": [
+      "NHS, back pain",
+      "https://www.nhs.uk/conditions/back-pain/"
+    ],
+    "neck": [
+      "NHS inform, neck problems",
+      "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/neck-problems/"
+    ],
+    "jaw": [
+      "NHS, jaw pain",
+      "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/"
+    ],
+    "shoulder": [
+      "NHS, shoulder pain",
+      "https://www.nhs.uk/symptoms/shoulder-pain/"
+    ],
+    "elbow": [
+      "NHS, tennis elbow",
+      "https://www.nhs.uk/conditions/tennis-elbow/"
+    ],
+    "wrist": [
+      "NHS, wrist pain",
+      "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/"
+    ],
+    "carpal": [
+      "NHS, carpal tunnel",
+      "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
+    ],
+    "hip": [
+      "NHS, hip pain",
+      "https://www.nhs.uk/symptoms/hip-pain/"
+    ],
+    "ham": [
+      "NHS, hamstring injury",
+      "https://www.nhs.uk/conditions/hamstring-injury/"
+    ],
+    "strain": [
+      "NHS, sprains and strains",
+      "https://www.nhs.uk/conditions/sprains-and-strains/"
+    ],
+    "knee": [
+      "NHS, knee pain",
+      "https://www.nhs.uk/symptoms/knee-pain/"
+    ],
+    "cramp": [
+      "NHS, leg cramps",
+      "https://www.nhs.uk/conditions/leg-cramps/"
+    ],
+    "shin": [
+      "NHS, shin splints",
+      "https://www.nhs.uk/conditions/shin-splints/"
+    ],
+    "heel": [
+      "NHS, plantar fasciitis",
+      "https://www.nhs.uk/conditions/plantar-fasciitis/"
+    ],
+    "ankle": [
+      "NHS, ankle pain",
+      "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/"
+    ],
+    "cback": [
+      "CSP videos, back",
+      "https://www.csp.org.uk/conditions/back-pain/video-exercises-back-pain"
+    ],
+    "cneck": [
+      "CSP videos, neck",
+      "https://www.csp.org.uk/conditions/neck-pain/video-exercises-neck-pain"
+    ],
+    "cshoulder": [
+      "CSP videos, shoulder",
+      "https://www.csp.org.uk/conditions/shoulder-pain/video-exercises-shoulder-pain"
+    ],
+    "celbow": [
+      "CSP videos, elbow",
+      "https://www.csp.org.uk/conditions/elbow-pain/video-exercises-elbow-pain"
+    ],
+    "cknee": [
+      "CSP videos, knee",
+      "https://www.csp.org.uk/conditions/knee-pain/video-exercises-knee-pain"
+    ],
+    "cfoot": [
+      "CSP videos, foot",
+      "https://www.csp.org.uk/conditions/foot-pain/video-exercises-foot-pain"
+    ]
+  },
+  "GUIDE": {
+    "back": "<h3>What is going on</h3><p>Most of the time it is a pulled muscle, and it often gets better on its own within a few weeks. Sometimes a slipped disc or a trapped nerve joins in.</p>\n<h3>Do this today</h3><ul><li><b>Keep moving</b>Walk, do your normal day. Staying in bed for a long time makes it slower.</li><li><b>Cold, then warm</b>An ice pack in a towel for swelling. A heat pack in a towel for a stiff, cramping back.</li><li><b>Painkillers</b>Anti-inflammatory ones like ibuprofen can help, but they are not for everyone. Ask a pharmacist first.</li></ul>\n<h3>Moves that calm it down</h3><ul><li><b>Knee to chest</b>Lie on your back, knees bent. Pull one knee in with your hands under the thigh, let go, repeat.</li><li><b>Pelvic tilt</b>Same position. Press your lower back flat into the floor, then arch it a little, then rest in the middle.</li><li><b>Heel slide</b>Tighten your belly and slide one foot out until the leg is straight. Your back must not move.</li><li><b>Front thigh stretch</b>Lie on your side, hold your top ankle and pull it back without arching.</li></ul><p>Slow, no pushing. Stop if the pain gets worse.</p>\n<h3>So it does not come back</h3><ul><li><b>Get up often</b>No chair fixes eight hours in a chair.</li><li><b>Walk, swim, yoga or pilates</b>Pick the one you will still do in March.</li><li><b>Make it strong</b>Bridges, side planks and light deadlifts, once the pain is gone.</li></ul>\n<h3>When to stop reading and go</h3><div class=\"al r\"><b>Call 911, 112 or 999 now</b>Pain, tingling or weakness in both legs. No feeling around your genitals. New trouble with peeing or pooing. Chest pain. Or it started after a serious accident.</div><div class=\"al y\"><b>See a doctor today</b>You feel hot, shivery or ill. Or strong pain started suddenly or gets worse fast.</div><div class=\"al w\"><b>Book a visit</b>No better after a few weeks. Worse at night. You lost weight without trying. There is a lump, or the pain sits between your shoulders.</div>\n<p class=\"src\">Source: <a href=\"https://www.nhs.uk/conditions/back-pain/\" target=\"_blank\" rel=\"noopener\">NHS, back pain</a>, reviewed March 2026. Moves: <a href=\"https://www.csp.org.uk/conditions/back-pain/video-exercises-back-pain\" target=\"_blank\" rel=\"noopener\">Chartered Society of Physiotherapy, with videos</a>. This page explains, it does not diagnose.</p>"
+  }
+}

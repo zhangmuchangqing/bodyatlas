@@ -1,0 +1,155 @@
+{
+  "files": {
+    "app.js": {
+      "bytes": 27575,
+      "sha256": "b4b8244d5630d863fc61cc740d6ddd210f356bf28746c73e00e1720f73d7e9bf"
+    },
+    "body.bin": {
+      "bytes": 3132939,
+      "sha256": "a3482dd732aa0069b3bc524c5aff7671eb119e523ec6f3dd03036658a1b756d7"
+    },
+    "guides.js": {
+      "bytes": 68450,
+      "sha256": "3f5cd60109c00ced2b939b7e4577517b2c65176f02f5628d0f70b535811d0935"
+    },
+    "index.html": {
+      "bytes": 19546,
+      "sha256": "58576b11709aec09f7d9810aa9a499e275a119db1350258aaa229d9e553dc186"
+    },
+    "original-index.html": {
+      "bytes": 19636,
+      "sha256": "334e0e03173161fd40ccbf6e474779b96d8e0e207428faae3b2f13b5c74bf16c"
+    },
+    "places.js": {
+      "bytes": 9680,
+      "sha256": "fbf32ee8b5ce90f17fceb1219486b7a3808c53f795ba8a9d670cedc21b97eae8"
+    },
+    "README.md": {
+      "bytes": 1006,
+      "sha256": "71707daa1c9a4899ce9bdbf81f14ab910b39460f7c5d6a3e955456260cb2d753"
+    }
+  },
+  "counts": {
+    "muscles": {
+      "count": 18,
+      "keys": [
+        "neck",
+        "traps",
+        "shoulders",
+        "chest",
+        "biceps",
+        "triceps",
+        "forearms",
+        "abs",
+        "obliques",
+        "lats",
+        "lowback",
+        "glutes",
+        "hipflex",
+        "quads",
+        "hams",
+        "adductors",
+        "calves",
+        "shins"
+      ]
+    },
+    "organs": {
+      "count": 23,
+      "keys": [
+        "brain",
+        "eyes",
+        "teeth",
+        "tonsils",
+        "thyroid",
+        "heart",
+        "vessels",
+        "lungs",
+        "diaphragm",
+        "gullet",
+        "stomach",
+        "liver",
+        "gall",
+        "pancreas",
+        "spleen",
+        "kidneys",
+        "adrenals",
+        "smallbowel",
+        "largebowel",
+        "appendix",
+        "bladder",
+        "nerves",
+        "bones"
+      ]
+    },
+    "pain_objects": {
+      "count": 14,
+      "keys": [
+        "neck",
+        "head",
+        "jaw",
+        "shoulder",
+        "chest",
+        "upback",
+        "belly",
+        "elbow",
+        "wrist",
+        "hip",
+        "thigh",
+        "knee",
+        "calf",
+        "foot"
+      ]
+    },
+    "pain_places": {
+      "count": 15,
+      "keys": [
+        "back",
+        "neck",
+        "head",
+        "jaw",
+        "shoulder",
+        "chest",
+        "upback",
+        "belly",
+        "elbow",
+        "wrist",
+        "hip",
+        "thigh",
+        "knee",
+        "calf",
+        "foot"
+      ]
+    },
+    "model": {
+      "gzip_bytes": 3132939,
+      "raw_bytes": 9350801,
+      "header_bytes": 42256,
+      "layers": [
+        {
+          "vertices": 61163,
+          "faces": 121981,
+          "components": 1,
+          "names": 1
+        },
+        {
+          "vertices": 100542,
+          "faces": 200478,
+          "components": 401,
+          "names": 401
+        },
+        {
+          "vertices": 146113,
+          "faces": 288733,
+          "components": 506,
+          "names": 506
+        },
+        {
+          "vertices": 25339,
+          "faces": 46120,
+          "components": 159,
+          "names": 159
+        }
+      ]
+    }
+  }
+}
