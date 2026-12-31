@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="在三维人体上查找常见疼痛、肌群训练、器官功能和需要及时就医的信号。">
+  <title>身体指南｜了解你的身体</title>
+  <link rel="icon" href="./public/mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./editorial/atlas.css">
+  <link rel="preload" href="./public/body.bin" as="fetch" crossorigin>
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./editorial/atlas-nav.js"></script>
+</head>
+<body>
+  <a class="skip" href="#chips">跳到部位列表</a>
+  <header class="ba-atlas-nav">
+    <a href="./#home" target="_top" class="ba-home"><img src="./editorial/symbol.svg" width="32" height="32" alt="">身体指南</a>
+    <button id="about-btn" aria-label="图谱使用说明">使用说明</button>
+    <nav class="mode-tabs" aria-label="内容分类">
+      <button data-mode="p" aria-pressed="true">疼痛指南</button>
+      <button data-mode="m" aria-pressed="false">肌肉系统</button>
+      <button data-mode="o" aria-pressed="false">器官系统</button>
+    </nav>
+    <button id="find" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>搜索指南</button>
+  </header>
+  <main>
+    <div class="ba-atlas-title"><h1>探索人体图谱。</h1><p>通过人体结构，认识肌肉、器官与身体各个部位。</p></div>
+    <div id="body-stage">
+      <canvas id="body-canvas" tabindex="0" aria-label="三维人体。拖动或按左右键旋转，也可用部位列表选择。"></canvas>
+      <div id="model-loading" role="status">正在加载人体模型…</div>
+      <div id="model-error" hidden role="status">三维模型暂不可用，仍可用部位列表阅读。<button id="retry">重新加载</button></div>
+      <div id="tip" hidden aria-hidden="true"></div>
+    </div>
+    <footer class="intro">
+      <strong>怎么锻炼，什么会伤害身体，什么时候该去看医生？</strong>
+      <p id="counts"></p>
+      <p>仅供科普，不能替代诊断。紧急时请拨打当地急救电话。</p>
+      <p>人体：<a href="https://www.z-anatomy.com/" target="_blank" rel="noopener">Z-Anatomy</a> 和 BodyParts3D，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
+    </footer>
+    <section class="selection-area ba-atlas-index" aria-labelledby="prompt"><p id="prompt"></p><div id="chips" tabindex="-1"></div></section>
+    <div class="ba-atlas-jump"><button id="ba-all" aria-expanded="false" aria-controls="chips">全部部位</button><a href="./#explore" target="_top">探索运动知识 ↓</a></div>
+    <noscript>请启用 JavaScript 以使用人体图谱与中文指南。</noscript>
+  </main>
+  <aside id="detail" aria-labelledby="detail-title" inert>
+    <div class="detail-back"><button id="back">返回人体</button><span id="category"></span></div>
+    <article id="article"></article>
+  </aside>
+  <dialog id="lookup" aria-labelledby="search-label">
+    <form id="search-form">
+      <label for="search" id="search-label">搜索指南</label>
+      <button class="dismiss" type="button" aria-label="关闭搜索">×</button>
+      <div class="field"><input type="search" id="search" autocomplete="off" placeholder="试试腰痛、肱二头肌、心脏" autofocus><button>搜索</button></div>
+    </form>
+    <p role="status" id="status"></p><div id="results"></div>
+  </dialog>
+  <dialog id="about" aria-labelledby="about-title">
+    <button class="dismiss" aria-label="关闭说明">×</button><h2 id="about-title">身体指南</h2>
+    <p>选择疼痛、肌肉或器官，点人体或部位名称，直接阅读。左右拖动可以查看背面。手机上可横滑底部列表，也可展开「全部部位」。</p>
+    <p>这是健康教育资料，不提供诊断。突发胸痛、呼吸困难、意识改变等紧急情况，请立即联系当地急救服务（中国大陆 120，美国 911，欧盟 112）。</p>
+    <p>中文整理自 <a href="https://bodyguide.tech/" target="_blank" rel="noopener">BodyGuide</a>。人体来自 Z-Anatomy 和 BodyParts3D，训练图来自 Greg Priday 的 Everkinetic。<a href="./CREDITS.md" target="_blank" rel="noopener">来源与许可</a></p>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,130 @@
+{
+  "browser": "Chrome/159.0.8154.113",
+  "files": {
+    "app.js": "6ef2378a76b5cacb34b0bac76614ffde1bd29f8a6be70c393ff5edb4a70becc5",
+    "anatomy.js": "2926d1181305da5ac856501b0f76431410fd432a96df0cff5b595b0a11d9072c",
+    "guides.js": "a5f4941189eeaa1fc275e4cad610ca352c893c3037540996aaa809442eec73ab",
+    "layers.js": "9a475a8d3ebce8fe8be80f9d71f078cd4ebb9e50b7109e43b2dc1c0f60bf181f",
+    "style.css": "fcf72244fd84188048f74ac969f58432f41781a601a2bf93e15ddf517cc673a4",
+    "public/body.bin": "a3482dd732aa0069b3bc524c5aff7671eb119e523ec6f3dd03036658a1b756d7",
+    "public/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+    "public/three.core.min.js": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+    "data/catalog.js": "08badf5d5653f261415fe69d40e0503171e13506963d76ca9d0abd7e90379b20",
+    "data/muscles.js": "61a9598943c6f58395e4f21f0d44ed0ae9f00ecbd3336cf66f2c48424403ac1c",
+    "data/organs.js": "22204706f9a7570ece5936741574d09dc932734ce31a74133501553d56257822",
+    "data/pain.js": "e159f772bb8f72d916f066fd8944dbcd6b79a06abd2868a9b06da2a496bec8d7",
+    "data/regions.js": "0bc85426a5cff338980b73bc21da3bd4cbb3f20a030c69efdc7cecd72bd96635",
+    "data/structures.js": "da83ef1bcb80958baaf05af0924150feb455fbe4e0494399d04fb369b253bac0"
+  },
+  "stage": "<div id=\"body-stage\">\r\n      <canvas id=\"body-canvas\" tabindex=\"0\" aria-label=\"三维人体。拖动或按左右键旋转，也可用部位列表选择。\"></canvas>\r\n      <div id=\"model-loading\" role=\"status\">正在加载人体模型…</div>\r\n      <div id=\"model-error\" hidden role=\"status\">三维模型暂不可用，仍可用部位列表阅读。<button id=\"retry\">重新加载</button></div>\r\n      <div id=\"tip\" hidden aria-hidden=\"true\"></div>\r\n    </div>",
+  "sizes": {
+    "320": [
+      0,
+      0,
+      320,
+      680,
+      320,
+      680,
+      320,
+      680
+    ],
+    "375": [
+      0,
+      0,
+      375,
+      812,
+      375,
+      812,
+      375,
+      812
+    ],
+    "390": [
+      0,
+      0,
+      390,
+      844,
+      390,
+      844,
+      390,
+      844
+    ],
+    "430": [
+      0,
+      0,
+      430,
+      932,
+      430,
+      932,
+      430,
+      932
+    ],
+    "768": [
+      0,
+      0,
+      768,
+      1024,
+      768,
+      1024,
+      768,
+      1024
+    ],
+    "1024": [
+      0,
+      0,
+      1024,
+      768,
+      1024,
+      768,
+      1024,
+      768
+    ],
+    "1280": [
+      0,
+      0,
+      1280,
+      800,
+      1280,
+      800,
+      1280,
+      800
+    ],
+    "1366": [
+      0,
+      0,
+      1366,
+      768,
+      1366,
+      768,
+      1366,
+      768
+    ],
+    "1440": [
+      0,
+      0,
+      1440,
+      900,
+      1440,
+      900,
+      1440,
+      900
+    ]
+  },
+  "picks": {
+    "76": "head",
+    "205": "chest",
+    "319": "belly"
+  },
+  "frames": [
+    "ff84c84ddbda35f1be0b5ca685e6d99876e94996823ca754f303b9ed827f43b3",
+    "e91a17f3843960c4855374978405dee24e274cac3d444e4bca84cb57416e8ad3",
+    "99c9681d33d68a44234d13bb906753e1f8c10924cd58cc18d7610b796e84c156",
+    "005c5d712741ad0948119ca525b6e5bda045ca2176314bbdc0c92260ceeeba35"
+  ],
+  "phonePick": "belly",
+  "errors": [],
+  "failure": [
+    true,
+    "三维模型暂不可用，仍可用部位列表阅读。重新加载"
+  ],
+  "offline": "chest"
+}

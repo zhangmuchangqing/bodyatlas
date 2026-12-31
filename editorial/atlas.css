@@ -1,0 +1,56 @@
+/* Only neighbouring controls in the atlas document. No inherited token overrides. */
+@font-face{font-family:AtlasSong;src:url(serif.woff) format('woff');font-weight:600;font-display:swap}
+.ba-atlas-nav,.ba-atlas-title,.ba-atlas-index,.ba-atlas-jump{color:#171717}
+.ba-atlas-nav .ba-home{display:flex;align-items:center;gap:9px;font-size:20px;font-weight:700;text-decoration:none;min-height:44px}
+.ba-atlas-nav #about-btn{font-size:14px;letter-spacing:0;font-weight:500;-webkit-text-stroke:0;text-decoration:underline;text-underline-offset:4px;padding-inline:8px}
+.ba-atlas-nav #find{background:#111;border-radius:2px;font-size:14px}
+.ba-atlas-nav .mode-tabs{background:#ffffffed;border-radius:3px;gap:0;padding:4px}
+.ba-atlas-nav .mode-tabs button{font-size:15px;font-weight:500;background:none;border-radius:1px;color:#171717}
+.ba-atlas-nav .mode-tabs button[aria-pressed=true]{background:#111;color:white;font-weight:700}
+.ba-atlas-title{position:absolute;top:23%;left:4%;width:28%;z-index:3;pointer-events:none}
+.ba-atlas-title h1{position:static;font:600 clamp(27px,3vw,44px)/1.35 AtlasSong,SimSun,serif;letter-spacing:0;-webkit-text-stroke:0;white-space:normal;height:auto}
+.ba-atlas-title p{font-size:15px;line-height:1.75;margin-top:15px;max-width:18em}
+.ba-atlas-index #chips{counter-reset:part}
+.ba-atlas-index #chips button{counter-increment:part;background:none;border-radius:0;text-align:left;line-height:1.45;font-weight:500}
+.ba-atlas-index #chips button:before{content:counter(part,decimal-leading-zero);font:12px Arial;margin-right:14px;color:#46525e;font-variant-numeric:tabular-nums}
+.ba-atlas-index #chips button:is(:hover,:focus-visible,[aria-current=true]),.ba-atlas-jump button[aria-expanded=true]{color:white;background:#111}
+.ba-atlas-index #chips button:is(:hover,:focus-visible,[aria-current=true]):before{color:white}
+.ba-atlas-jump{position:absolute;z-index:4;left:4%;bottom:24px;font-size:14px}
+.ba-atlas-jump a{display:inline-flex;min-height:42px;align-items:center;text-underline-offset:6px;font-weight:600}
+.ba-atlas-jump button{display:none}
+.reading :is(.ba-atlas-title,.ba-atlas-jump,.ba-atlas-nav #about-btn){display:none}
+.reading .ba-atlas-nav .ba-home{background:#fffe;padding:4px 10px}
+@media(min-width:821px){
+ .ba-atlas-nav{left:4%;right:4%}
+ .ba-atlas-index{width:clamp(252px,29vw,420px);right:4%;bottom:50%;transform:translateY(50%)}
+ .ba-atlas-index #prompt{font-size:14px;text-align:left;font-weight:600;margin-bottom:15px}
+ .ba-atlas-index #chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;max-height:60dvh;scrollbar-width:thin;align-items:stretch}
+ .ba-atlas-index #chips button{border-top:1px solid #17171736;padding:10px 4px;white-space:normal;display:flex;align-items:center;min-height:46px}
+ .ba-atlas-index #chips button:before{flex:none}
+ .ba-atlas-title ~ .intro{left:4%;bottom:100px;font-size:13px;width:26%}
+ .ba-atlas-title ~ .intro strong{font-size:16px}
+}
+@media(min-width:821px) and (max-width:1180px){
+ .ba-atlas-nav .mode-tabs{top:60px;right:0}
+ .ba-atlas-index{bottom:5vh;transform:none}.ba-atlas-index #chips{max-height:clamp(130px,100dvh - 195px,57dvh)}
+ .ba-atlas-index #chips button{font-size:14px}.ba-atlas-index #chips button:before{margin-right:7px}
+}
+@media(max-width:820px){
+ .ba-atlas-nav .ba-home{font-size:17px;gap:6px}.ba-atlas-nav .ba-home img{width:28px;height:28px}
+ .ba-atlas-nav #about-btn{font-size:13px;padding:0}
+ .ba-atlas-nav #find{padding:10px;width:42px;min-height:42px;justify-content:center;font-size:0;gap:0}
+ .ba-atlas-title{left:0;top:76px;width:100%;text-align:center;padding-inline:20px}
+ .ba-atlas-title h1{font-size:min(8vw,4dvh)}.ba-atlas-title p{margin:6px auto 0;font-size:14px;max-width:100%}
+ .ba-atlas-jump{display:flex;justify-content:space-between;left:16px;right:16px;bottom:calc(122px + var(--edge));font-size:13px;pointer-events:none}
+ .ba-atlas-jump>*{pointer-events:auto}
+ .ba-atlas-jump button{display:block;background:#fff;border-radius:2px;min-height:44px}
+ .ba-atlas-jump a{max-width:100px;text-align:right;padding:0 6px;background:#ffffffed;line-height:1.5;text-underline-offset:3px}
+ .ba-atlas-nav .mode-tabs button{min-height:44px;font-size:14px}
+ .ba-atlas-index #chips button{background:white;min-height:44px;padding:10px 12px;font-size:14px}
+ .ba-atlas-index #chips button:before{margin-right:6px}
+ .ba-atlas-index.ba-expanded{bottom:calc(var(--edge) + 182px);z-index:5;max-height:54dvh}
+ .ba-atlas-index.ba-expanded #chips{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;padding:6px 16px;max-height:min(52dvh,100dvh - 252px);scrollbar-width:thin}
+ .ba-atlas-index.ba-expanded #chips button{white-space:normal;min-height:44px}
+}
+@media(max-height:590px){.ba-atlas-title,.ba-atlas-index #prompt{display:none}.ba-atlas-jump{bottom:calc(121px + var(--edge))}}
+@media(min-width:821px) and (max-height:590px){.ba-atlas-jump{bottom:15px}.ba-atlas-title ~ .intro{display:none}}

@@ -1,60 +1,86 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="ba-page">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="在三维人体上查找常见疼痛、肌群训练、器官功能和需要及时就医的信号。">
-  <title>身体指南｜了解你的身体</title>
-  <link rel="icon" href="./public/mark.svg">
-  <link rel="stylesheet" href="./style.css">
-  <link rel="preload" href="./public/body.bin" as="fetch" crossorigin>
-  <script type="module" src="./app.js"></script>
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>身体指南 Body Atlas｜理解身体，探索运动。</title>
+  <meta name="description" content="通过交互式人体图谱、动作演示与运动科学读物，认识身体结构，理解训练和恢复。">
+  <link rel="icon" href="editorial/symbol.svg">
+  <link rel="preload" as="font" href="editorial/serif.woff" crossorigin>
+  <link rel="stylesheet" href="editorial/home.css">
+  <script type="module" src="editorial/home.js"></script>
 </head>
-<body>
-  <a class="skip" href="#chips">跳到部位列表</a>
-  <header>
-    <button id="about-btn" aria-label="身体指南，使用说明"><img src="./public/mark.svg" width="36" height="36" alt="">身体指南</button>
-    <nav class="mode-tabs" aria-label="内容分类">
-      <button data-mode="p" aria-pressed="true">哪里疼？</button>
-      <button data-mode="m" aria-pressed="false">肌肉</button>
-      <button data-mode="o" aria-pressed="false">器官</button>
-    </nav>
-    <button id="find" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>搜索指南</button>
-  </header>
-  <main>
-    <h1><span>了解你的</span><span>身体。</span></h1>
-    <div id="body-stage">
-      <canvas id="body-canvas" tabindex="0" aria-label="三维人体。拖动或按左右键旋转，也可用部位列表选择。"></canvas>
-      <div id="model-loading" role="status">正在加载人体模型…</div>
-      <div id="model-error" hidden role="status">三维模型暂不可用，仍可用部位列表阅读。<button id="retry">重新加载</button></div>
-      <div id="tip" hidden aria-hidden="true"></div>
+<body class="ba" id="home">
+  <a class="ba-skip" href="#content">跳到正文</a>
+  <svg class="ba-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol><symbol id="search-icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.4"/><path d="m15.5 15.5 6 6"/></symbol></svg>
+  <header class="ba-head">
+    <div class="ba-wrap ba-bar">
+      <a class="ba-logo" href="#home"><img src="editorial/symbol.svg" width="42" height="42" alt="">身体指南<span lang="en">Body Atlas</span></a>
+      <nav aria-label="主导航" id="ba-nav">
+        <a href="#home" aria-current="page">首页</a><a href="#atlas">人体图谱</a><a href="#movement">动作百科</a><a href="#science">运动科学</a><a href="#plans">训练计划</a><a href="#recovery">恢复与营养</a>
+      </nav>
+      <div class="ba-tools">
+        <button data-open="lookup" aria-label="搜索全站" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#search-icon"/></svg><span>搜索</span></button>
+        <button id="ba-toggle" aria-label="打开导航" aria-expanded="false" aria-controls="ba-nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 8h22M1 16h22"/></svg></button>
+      </div>
     </div>
-    <footer class="intro">
-      <strong>怎么锻炼，什么会伤害身体，什么时候该去看医生？</strong>
-      <p id="counts"></p>
-      <p>仅供科普，不能替代诊断。紧急时请拨打当地急救电话。</p>
-      <p>人体：<a href="https://www.z-anatomy.com/" target="_blank" rel="noopener">Z-Anatomy</a> 和 BodyParts3D，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
-    </footer>
-    <section class="selection-area" aria-labelledby="prompt"><p id="prompt"></p><div id="chips" tabindex="-1"></div></section>
-    <noscript>请启用 JavaScript 以使用人体图谱与中文指南。</noscript>
+  </header>
+  <main id="content">
+    <section class="ba-wrap ba-cover" aria-labelledby="ba-title">
+      <div class="ba-copy">
+        <p class="ba-signature" lang="en">ANATOMY · MOVEMENT · PERFORMANCE</p>
+        <h1 id="ba-title">理解身体，<br>探索运动。</h1>
+        <p class="ba-deck">从人体结构到运动表现，认识身体如何运作，理解科学训练的依据。</p>
+        <a class="ba-action" href="#atlas">探索人体图谱 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="ba-plates">
+        <figure class="ba-print"><img src="editorial/shoulder-1040.webp" srcset="editorial/shoulder-520.webp 520w, editorial/shoulder-1040.webp 1040w" sizes="(max-width:760px) 66vw, 440px" width="1040" height="1300" fetchpriority="high" alt="运动者俯身向前伸展，侧光勾勒出肩背与上臂的轮廓"></figure>
+        <figure class="ba-inset"><img src="editorial/motion-400.webp" srcset="editorial/motion-400.webp 400w, editorial/motion-800.webp 800w" sizes="(max-width:760px) 38vw, 260px" width="400" height="267" alt="运动者在训练垫上做登山跑"></figure>
+        <figure class="ba-study"><img src="editorial/arm.webp" width="550" height="523" alt="格雷解剖学肩胛骨与上臂后侧肌肉线稿"><figcaption lang="en">Fig. 412 <i></i> Gray’s Anatomy</figcaption></figure>
+      </div>
+    </section>
+    <section class="ba-intro" id="about">
+      <div class="ba-wrap"><h2>身体，是一套值得理解的系统。</h2><p>从肌肉、骨骼和器官，到动作模式、训练原理与身体恢复。我们以科学知识为基础，将人体认知与日常运动实践连接起来。</p></div>
+    </section>
+    <section id="atlas" aria-label="人体交互图谱">
+      <iframe id="atlas-frame" src="./atlas.html" title="探索人体图谱：疼痛、肌肉与器官" allow="fullscreen"></iframe>
+      <noscript>请启用 JavaScript 以查看三维人体和中文指南。</noscript>
+    </section>
+    <section class="ba-wrap ba-explore" id="explore">
+      <h2>探索运动知识</h2>
+      <div class="ba-grid">
+        <a class="ba-anatomy" href="#atlas"><figure><img src="editorial/back.webp" width="733" height="1156" loading="lazy" alt="格雷解剖学背部肌群后视图"></figure><h3>人体图谱 <svg aria-hidden="true"><use href="#arrow"/></svg></h3><p>从体表位置找到肌肉、器官与疼痛指南。</p></a>
+        <a class="ba-move" id="movement" href="#atlas" data-category="m"><figure><img src="editorial/lift-1080.webp" srcset="editorial/lift-540.webp 540w, editorial/lift-1080.webp 1080w" sizes="(max-width:760px) 95vw, 520px" width="1080" height="720" loading="lazy" alt="训练者手持杠铃做前蹲"></figure><h3>动作百科 <svg aria-hidden="true"><use href="#arrow"/></svg></h3><p>按肌群查找练习，查看动作示范和训练要点。</p></a>
+        <div class="ba-science" id="science"><h3>运动科学</h3><p>骨骼承担负荷，肌肉带动关节，心肺为运动提供支持。从这些结构的作用开始读。</p>
+          <a href="#atlas" data-guide="o_bones">骨骼与承重 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="#atlas" data-guide="o_lungs">肺与气体交换 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="#atlas" data-guide="o_heart">心脏与循环 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="ba-wrap ba-picks" id="featured" aria-labelledby="pick-title">
+      <h2 id="pick-title">精选内容</h2>
+      <a class="ba-row" href="#atlas" data-guide="m_quads"><small>肌肉与力量</small><div><h3>股四头肌</h3><p>从起身、上楼用到的伸膝动作，认识大腿前侧的肌群。</p></div><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="ba-row" href="#atlas" data-guide="o_diaphragm"><small>运动生理</small><div><h3>膈肌</h3><p>观察吸气与呼气时，胸腔和腹部之间的肌肉如何运动。</p></div><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="ba-row ba-ext" id="plans" href="https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/" target="_blank" rel="noopener"><small>训练计划</small><div><h3>从零开始跑 5 公里</h3><p>NHS 初跑者计划（英文）。从走跑交替开始，了解每周三次练习和休息日的安排。</p></div><svg aria-label="在新窗口打开外部资料"><use href="#arrow"/></svg></a>
+      <a class="ba-row ba-ext" id="recovery" href="https://medlineplus.gov/ency/article/002458.htm" target="_blank" rel="noopener"><small>恢复与营养</small><div><h3>营养与运动表现</h3><p>MedlinePlus 医学百科（英文）。了解运动类型、时长与能量、补水需求之间的关系。</p></div><svg aria-label="在新窗口打开外部资料"><use href="#arrow"/></svg></a>
+    </section>
   </main>
-  <aside id="detail" aria-labelledby="detail-title" inert>
-    <div class="detail-back"><button id="back">返回人体</button><span id="category"></span></div>
-    <article id="article"></article>
-  </aside>
-  <dialog id="lookup" aria-labelledby="search-label">
-    <form id="search-form">
-      <label for="search" id="search-label">搜索指南</label>
-      <button class="dismiss" type="button" aria-label="关闭搜索">×</button>
-      <div class="field"><input type="search" id="search" autocomplete="off" placeholder="试试腰痛、肱二头肌、心脏" autofocus><button>搜索</button></div>
-    </form>
-    <p role="status" id="status"></p><div id="results"></div>
+  <footer class="ba-footer">
+    <div class="ba-wrap">
+      <div class="ba-foot-top">
+        <div><a class="ba-logo" href="#home"><img src="editorial/symbol.svg" width="42" height="42" loading="lazy" alt="">身体指南<span lang="en">Body Atlas</span></a><p>理解身体，科学训练，探索运动。</p></div>
+        <nav aria-label="栏目"><a href="#atlas">人体图谱</a><a href="#movement">动作百科</a><a href="#science">运动科学</a><a href="#plans">训练计划</a><a href="#recovery">恢复与营养</a></nav>
+        <nav aria-label="网站信息"><a href="#about">关于我们</a><button data-open="about" aria-haspopup="dialog">使用说明</button><a href="./CREDITS.md">内容来源与许可</a><a href="#home">回到顶部 ↑</a></nav>
+      </div>
+      <p>健康与运动科学教育资料，不构成医学诊断或个体化医疗建议。如遇急症、严重疼痛或明显异常，请及时寻求专业医疗帮助。</p>
+      <p>中文图谱改编自 <a href="https://bodyguide.tech/">BodyGuide</a>。人体：Z-Anatomy 与 BodyParts3D。改编内容适用 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>，摄影与第三方材料按各自许可使用。</p>
+    </div>
+  </footer>
+  <dialog id="ba-lookup" aria-labelledby="ba-label">
+    <form role="search"><label id="ba-label" for="ba-query">搜索指南</label><button class="ba-dismiss" type="button" aria-label="关闭搜索">×</button><div><input id="ba-query" type="search" placeholder="试试腰痛、肱二头肌或深蹲" autocomplete="off" autofocus><button type="submit">搜索</button></div></form>
+    <p id="ba-status" role="status"></p><div id="ba-results"></div>
   </dialog>
-  <dialog id="about" aria-labelledby="about-title">
-    <button class="dismiss" aria-label="关闭说明">×</button><h2 id="about-title">身体指南</h2>
-    <p>选择疼痛、肌肉或器官，点人体或部位名称，直接阅读。左右拖动可以查看背面。手机上横滑底部列表可查看更多部位。</p>
-    <p>这是健康教育资料，不提供诊断。突发胸痛、呼吸困难、意识改变等紧急情况，请立即联系当地急救服务（中国大陆 120，美国 911，欧盟 112）。</p>
-    <p>中文整理自 <a href="https://bodyguide.tech/" target="_blank" rel="noopener">BodyGuide</a>。人体来自 Z-Anatomy 和 BodyParts3D，训练图来自 Greg Priday 的 Everkinetic。<a href="./CREDITS.md" target="_blank" rel="noopener">来源与许可</a></p>
-  </dialog>
+  <p role="alert" id="ba-error" hidden>暂时无法打开图谱。<a href="./atlas.html">单独打开人体图谱</a></p>
 </body>
 </html>
